@@ -191,14 +191,14 @@ const featuredFaqs = faqData.categories
           </h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {academicPartners.map((partner) => (
-              <div class="group rounded-2xl bg-white border border-border-200 overflow-hidden shadow-2xs hover:shadow-md hover:border-navy-700/30 transition-all flex flex-col">
+              <div class="group rounded-2xl bg-white border border-border-200 overflow-hidden shadow-2xs hover:-translate-y-0.5 hover:shadow-md hover:border-navy-700/30 transition-all duration-300 flex flex-col">
                 <div
                   class:list={[
-                    'h-28 px-5 py-4 flex items-center justify-center border-b border-border-200/70 grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300',
+                    'relative isolate h-28 px-5 py-4 flex items-center justify-center border-b border-border-200/70 transition-colors duration-300',
                     partner.bgTone === 'grey'
                       ? 'bg-[#C4C4C4]'
                       : partner.bgTone === 'navy'
-                        ? 'bg-[#14326E]'
+                        ? 'bg-[#303030] group-hover:bg-[#14326E]'
                         : 'bg-white',
                   ]}
                 >
@@ -207,8 +207,20 @@ const featuredFaqs = faqData.categories
                     alt={partner.name[locale]}
                     width="240"
                     height="96"
-                    class="max-h-18 w-auto max-w-full object-contain"
+                    class:list={[
+                      'max-h-18 w-auto max-w-full object-contain grayscale transition-all duration-300 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100 group-hover:opacity-100',
+                      partner.bgTone === 'grey'
+                        ? 'brightness-95 contrast-105'
+                        : 'contrast-110 opacity-90 sm:opacity-85',
+                    ]}
                     loading="lazy"
+                  />
+                  <span
+                    aria-hidden="true"
+                    class:list={[
+                      'pointer-events-none absolute inset-0 bg-navy-700 transition-opacity duration-300 group-hover:opacity-0',
+                      partner.bgTone === 'grey' ? 'mix-blend-color opacity-95' : 'mix-blend-screen opacity-95',
+                    ]}
                   />
                 </div>
                 <div class="p-4 flex-1">
@@ -231,14 +243,14 @@ const featuredFaqs = faqData.categories
           </h3>
           <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
             {enterprisePartners.map((partner) => (
-              <div class="group rounded-2xl bg-white border border-border-200 overflow-hidden shadow-2xs hover:shadow-md hover:border-navy-700/30 transition-all flex flex-col">
+              <div class="group rounded-2xl bg-white border border-border-200 overflow-hidden shadow-2xs hover:-translate-y-0.5 hover:shadow-md hover:border-navy-700/30 transition-all duration-300 flex flex-col">
                 <div
                   class:list={[
-                    'h-24 sm:h-28 px-4 py-3.5 flex items-center justify-center border-b border-border-200/70 grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300',
+                    'relative isolate h-24 sm:h-28 px-4 py-3.5 flex items-center justify-center border-b border-border-200/70 transition-colors duration-300',
                     partner.bgTone === 'grey'
                       ? 'bg-[#C4C4C4]'
                       : partner.bgTone === 'navy'
-                        ? 'bg-[#14326E]'
+                        ? 'bg-[#303030] group-hover:bg-[#14326E]'
                         : 'bg-white',
                   ]}
                 >
@@ -247,8 +259,20 @@ const featuredFaqs = faqData.categories
                     alt={partner.name[locale]}
                     width="240"
                     height="96"
-                    class="max-h-16 sm:max-h-18 w-auto max-w-full object-contain"
+                    class:list={[
+                      'max-h-16 sm:max-h-18 w-auto max-w-full object-contain grayscale transition-all duration-300 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100 group-hover:opacity-100',
+                      partner.bgTone === 'grey'
+                        ? 'brightness-95 contrast-105'
+                        : 'contrast-110 opacity-90 sm:opacity-85',
+                    ]}
                     loading="lazy"
+                  />
+                  <span
+                    aria-hidden="true"
+                    class:list={[
+                      'pointer-events-none absolute inset-0 bg-navy-700 transition-opacity duration-300 group-hover:opacity-0',
+                      partner.bgTone === 'grey' ? 'mix-blend-color opacity-95' : 'mix-blend-screen opacity-95',
+                    ]}
                   />
                 </div>
                 <div class="p-3.5 sm:p-4 flex-1">
