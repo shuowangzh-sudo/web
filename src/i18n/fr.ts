@@ -291,7 +291,7 @@ export const fr: Dictionary = {
     credentialsSlots: [
       {
         label: 'Entité juridique & licence officielle',
-        placeholder: '[À compléter : Raison sociale et n° de licence de services RH]',
+        placeholder: 'Hangzhou Guicai Digital Technology Co., Ltd. (杭州归才数字科技有限公司) · [N° de licence RH à compléter]',
       },
       {
         label: 'Équipe de conseil & spécialistes sectoriels',
@@ -442,7 +442,7 @@ export const fr: Dictionary = {
       {
         heading: '1. Responsable du traitement & Contact dédié',
         body: [
-          'Le responsable du traitement des données soumises sur ce site est Guicai Global Talent Solutions (Hangzhou, Zhejiang, Chine).',
+          'Le responsable du traitement des données soumises sur ce site est Guicai Global Talent Solutions, exploité par Hangzhou Guicai Digital Technology Co., Ltd. (杭州归才数字科技有限公司), dont le siège est à Hangzhou, Zhejiang, Chine.',
           'Pour toute question relative à la protection des données, retrait de consentement ou exercice de vos droits, contactez directement notre bureau dédié à l’adresse : contact@guicaitalent.com.',
         ],
       },

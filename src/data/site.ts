@@ -1,6 +1,8 @@
 export const SITE_CONFIG = {
   brandName: 'Guicai Global Talent Solutions',
   brandShort: 'Guicai Global',
+  legalEntityZh: '杭州归才数字科技有限公司',
+  legalEntityEn: 'Hangzhou Guicai Digital Technology Co., Ltd.',
   yearsExperience: 10,
   domain: 'https://www.guicaitalent.com',
   email: 'contact@guicaitalent.com',

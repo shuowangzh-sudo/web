@@ -291,7 +291,7 @@ export const en: Dictionary = {
     credentialsSlots: [
       {
         label: 'Registered Entity & Compliance License',
-        placeholder: '[To be updated: Legal Entity Name & Human Resources Service License No.]',
+        placeholder: 'Hangzhou Guicai Digital Technology Co., Ltd. (杭州归才数字科技有限公司) · [HR Service License No. to be added]',
       },
       {
         label: 'Senior Advisors & Domain Practice Leads',
@@ -442,7 +442,7 @@ export const en: Dictionary = {
       {
         heading: '1. Data Controller & Contact Information',
         body: [
-          'The data controller responsible for personal information submitted through this website is Guicai Global Talent Solutions (Hangzhou, Zhejiang, China).',
+          'The data controller responsible for personal information submitted through this website is Guicai Global Talent Solutions, operated by Hangzhou Guicai Digital Technology Co., Ltd. (杭州归才数字科技有限公司), headquartered in Hangzhou, Zhejiang, China.',
           'For all privacy inquiries, consent withdrawals, or statutory rights requests, please contact our dedicated Privacy & Data Protection Desk at contact@guicaitalent.com.',
         ],
       },

@@ -40,7 +40,7 @@ export const zh: Dictionary = {
     whatsappBtn: 'WhatsApp 扫码',
     wecomBtn: '企业微信扫码',
     privacy: '隐私政策',
-    copyright: '© 2026 Guicai Global Talent Solutions. 保留所有权利。',
+    copyright: '© 2026 Guicai Global Talent Solutions（杭州归才数字科技有限公司）. 保留所有权利。',
   },
   whatsappModal: {
     title: '添加 WhatsApp 顾问直连',
@@ -291,7 +291,7 @@ export const zh: Dictionary = {
     credentialsSlots: [
       {
         label: '公司主体与人力资源服务资质',
-        placeholder: '[待补充：注册公司全称、人力资源服务许可证编号及合规声明]',
+        placeholder: '杭州归才数字科技有限公司 · [人力资源服务许可证编号待补充]',
       },
       {
         label: '核心顾问团队与学科专员',
@@ -442,7 +442,7 @@ export const zh: Dictionary = {
       {
         heading: '1. 数据控制者与联系方式',
         body: [
-          '本网站的数据控制者为 Guicai Global Talent Solutions（归才国际，总部位于中国浙江杭州）。',
+          '本网站的数据控制者为 Guicai Global Talent Solutions（运营主体：杭州归才数字科技有限公司，总部位于中国浙江杭州）。',
           '如您有任何隐私咨询、撤回同意或行使法定数据权利的需求，请直接联系我们的隐私与数据保护专属邮箱：contact@guicaitalent.com。',
         ],
       },
