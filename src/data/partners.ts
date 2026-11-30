@@ -4,7 +4,8 @@ export interface PartnerItem {
   id: string;
   category: 'academic' | 'enterprise';
   logoUrl: string;
-  bgTone: 'white' | 'grey' | 'navy';
+  /** True when the transparent PNG contains white text that must be inverted/tinted dark on pure white cards */
+  isWhiteTextPng?: boolean;
   name: Record<Locale, string>;
   subtitle: Record<Locale, string>;
 }
@@ -19,7 +20,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'zju',
     category: 'academic',
     logoUrl: '/images/partners/zju.jpg',
-    bgTone: 'white',
     name: {
       en: 'Zhejiang University',
       fr: 'Université du Zhejiang',
@@ -35,7 +35,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'zhejiang-lab',
     category: 'academic',
     logoUrl: '/images/partners/zhejiang-lab.jpg',
-    bgTone: 'white',
     name: {
       en: 'Zhejiang Lab',
       fr: 'Zhejiang Lab',
@@ -50,8 +49,7 @@ export const PARTNERS: PartnerItem[] = [
   {
     id: 'donghai-lab',
     category: 'academic',
-    logoUrl: '/images/partners/donghai-lab.jpg',
-    bgTone: 'grey',
+    logoUrl: '/images/partners/donghai-lab.png',
     name: {
       en: 'Donghai Laboratory',
       fr: 'Laboratoire Donghai',
@@ -66,8 +64,8 @@ export const PARTNERS: PartnerItem[] = [
   {
     id: 'zjou',
     category: 'academic',
-    logoUrl: '/images/partners/zjou.jpg',
-    bgTone: 'grey',
+    logoUrl: '/images/partners/zjou.png',
+    isWhiteTextPng: true,
     name: {
       en: 'Zhejiang Ocean University',
       fr: 'Université océanique du Zhejiang',
@@ -85,7 +83,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'cetc',
     category: 'enterprise',
     logoUrl: '/images/partners/cetc.jpg',
-    bgTone: 'white',
     name: {
       en: 'CETC',
       fr: 'CETC',
@@ -101,7 +98,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'hisun',
     category: 'enterprise',
     logoUrl: '/images/partners/hisun.jpg',
-    bgTone: 'white',
     name: {
       en: 'Hisun Pharmaceutical',
       fr: 'Hisun Pharmaceutical',
@@ -117,7 +113,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'minsheng',
     category: 'enterprise',
     logoUrl: '/images/partners/minsheng.jpg',
-    bgTone: 'white',
     name: {
       en: 'Minsheng Pharma',
       fr: 'Minsheng Pharma',
@@ -133,7 +128,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'chilwee',
     category: 'enterprise',
     logoUrl: '/images/partners/chilwee.jpg',
-    bgTone: 'white',
     name: {
       en: 'Chilwee Group',
       fr: 'Groupe Chilwee',
@@ -149,7 +143,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'goldwind',
     category: 'enterprise',
     logoUrl: '/images/partners/goldwind.jpg',
-    bgTone: 'white',
     name: {
       en: 'Goldwind',
       fr: 'Goldwind',
@@ -165,7 +158,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'windey',
     category: 'enterprise',
     logoUrl: '/images/partners/windey.jpg',
-    bgTone: 'white',
     name: {
       en: 'Windey Energy',
       fr: 'Windey Energy',
@@ -181,7 +173,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'fpi',
     category: 'enterprise',
     logoUrl: '/images/partners/fpi.jpg',
-    bgTone: 'white',
     name: {
       en: 'FPI (Focused Photonics)',
       fr: 'FPI (Focused Photonics)',
@@ -197,7 +188,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'crystal-optech',
     category: 'enterprise',
     logoUrl: '/images/partners/crystal-optech.jpg',
-    bgTone: 'white',
     name: {
       en: 'Crystal-Optech',
       fr: 'Crystal-Optech',
@@ -212,8 +202,7 @@ export const PARTNERS: PartnerItem[] = [
   {
     id: 'xio-lift',
     category: 'enterprise',
-    logoUrl: '/images/partners/xio-lift.jpg',
-    bgTone: 'navy',
+    logoUrl: '/images/partners/xio-lift.png',
     name: {
       en: 'XIO Lift',
       fr: 'XIO Lift',
@@ -229,7 +218,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'nice-group',
     category: 'enterprise',
     logoUrl: '/images/partners/nice-group.jpg',
-    bgTone: 'white',
     name: {
       en: 'Nice Group',
       fr: 'Nice Group',
@@ -245,7 +233,6 @@ export const PARTNERS: PartnerItem[] = [
     id: 'zheshang',
     category: 'enterprise',
     logoUrl: '/images/partners/zheshang.jpg',
-    bgTone: 'white',
     name: {
       en: 'Zheshang Securities',
       fr: 'Zheshang Securities',
