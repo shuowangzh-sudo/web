@@ -64,7 +64,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       date: 'Effective Date',
     },
     preamble:
-      'In connection with the preliminary eligibility evaluation, talent program advisory, and exclusive application filing between Party A and Party B (each a "Party" and collectively the "Parties"), both Parties agree to the following binding confidentiality and exclusive authorization terms:',
+      'In connection with the preliminary eligibility evaluation, talent program advisory, host-institution matching, and exclusive application filing between Party A and Party B (each a "Party" and collectively the "Parties"), both Parties agree to the following binding confidentiality and exclusive authorization terms:',
     clauses: [
       {
         title: '1. Definition of Confidential Information',
@@ -84,7 +84,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       {
         title: '3. Compliance & Limitation of Use',
         paragraphs: [
-          'Confidential Information shall be used strictly and exclusively for high-level talent program eligibility evaluation, compliance review, and advisory consultation between the Parties.',
+          'Confidential Information shall be used strictly and exclusively for high-level talent program eligibility evaluation, compliance review, host-institution matching upon Party B’s written confirmation, and formal program application filing, and shall not be used for any unrelated commercial purpose.',
           'Party A shall process all personal and academic records in compliance with applicable international data protection standards, including the EU General Data Protection Regulation (GDPR), the Personal Information Protection Law of China (PIPL), and North American privacy frameworks (CCPA/CPRA and PIPEDA).',
         ],
       },
@@ -92,7 +92,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         title: '4. Return & Permanent Destruction of Information',
         paragraphs: [
           'Party B may instruct Party A in writing (including via email to contact@guicaitalent.com) at any time to cease processing and permanently destroy all electronic and physical copies of Party B’s Confidential Information.',
-          'Upon receipt of such written notice, Party A shall complete permanent deletion within fifteen (15) business days and provide written confirmation to Party B, except where retention is strictly mandated by applicable law.',
+          'Upon receipt of such written notice, Party A shall complete permanent deletion or destruction within fifteen (15) business days and provide written confirmation to Party B, except for materials already formally submitted to official government review systems or records required to be archived under applicable laws, regulations, or program audit requirements.',
         ],
       },
       {
@@ -102,18 +102,32 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         ],
       },
       {
-        title: '6. Exclusive Application Authorization',
+        title: '6. Exclusive Application Authorization, Fees & Disclaimer',
         fillInLabel: 'Application Batch / Target Program',
         paragraphs: [
           'Sole Authorization: Party B hereby designates and authorizes Party A (Guicai Global Talent Solutions) as Party B’s sole and exclusive advisory and application service agency for the high-level talent program and batch specified above.',
           'Prohibition of Duplicate Submissions: During the exclusivity period—commencing on the Effective Date and continuing until the official publication of final review results for the specified batch (or until earlier mutual written termination)—Party B undertakes not to submit duplicate application materials for the same program through any other agency, intermediary, third party, or independently, so as to avoid triggering official deduplication checks that could invalidate eligibility.',
           'Representation of Authenticity: Party B represents and warrants that all submitted academic degrees, documentation of 3+ years of post-PhD professional or research experience, and scientific/R&D achievements are genuine, accurate, and legally verifiable.',
+          'Fee Statement & Outcome Disclaimer: Party A charges Party B zero service fees for preliminary eligibility evaluation and standard application advisory under this Agreement (any specialized fee-bearing services, if applicable, must be separately agreed upon in writing by both Parties). Party B acknowledges that final selection outcomes are independently determined by competent government authorities and review experts, and Party A makes no guarantee regarding final selection results.',
         ],
       },
       {
-        title: '7. Entire Understanding & Execution',
+        title: '7. Liability for Breach',
         paragraphs: [
-          'This Agreement represents the complete confidentiality and exclusive-application understanding between the Parties for the specified advisory phase and may be executed in electronic or PDF counterparts, each of which constitutes a valid original. This Agreement does not obligate either Party to enter into any employment or commercial contract.',
+          'If Party B breaches the exclusive application commitment herein (by submitting duplicate applications for the same program through another agency, third party, or independently) or provides false, fabricated, or misleading academic, work-experience, or research materials—resulting in disqualification of the application or causing actual losses or reputational harm to Party A—Party A shall have the right to immediately and unilaterally terminate all services hereunder, and reserves the right to pursue corresponding legal liability against Party B.',
+        ],
+      },
+      {
+        title: '8. Governing Law, Dispute Resolution & Prevailing Language',
+        paragraphs: [
+          'Governing Law & Jurisdiction: The formation, validity, interpretation, performance, and dispute resolution of this Agreement shall be governed by the laws of the People’s Republic of China. In the event of any dispute arising out of or relating to this Agreement, the Parties shall first seek resolution through friendly consultation; failing such consultation, either Party shall have the right to bring an action before the competent People’s Court at Party A’s domicile (Hangzhou, Zhejiang Province, China).',
+          'Prevailing Language: This Agreement is provided in Chinese, English, and French versions. In the event of any discrepancy, ambiguity, or inconsistency between the Chinese, English, and French versions, the Chinese version shall prevail.',
+        ],
+      },
+      {
+        title: '9. Entire Understanding & Execution',
+        paragraphs: [
+          'This Agreement represents the complete confidentiality and exclusive-application understanding between the Parties for the specified advisory and filing phase and may be executed in electronic or PDF counterparts, each of which constitutes a valid original. This Agreement does not obligate either Party to enter into any employment or commercial contract.',
         ],
       },
     ],
@@ -132,7 +146,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       nameLabel: 'Printed Name',
       dateLabel: 'Date',
     },
-    footerNote: 'Guicai Global Talent Solutions · Confidential Advisory Document · contact@guicaitalent.com',
+    footerNote: 'Guicai Global Talent Solutions (杭州归才数字科技有限公司) · Chinese Version Prevails · contact@guicaitalent.com',
   },
 
   fr: {
@@ -154,7 +168,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       date: 'Date d’effet',
     },
     preamble:
-      'Dans le cadre de l’évaluation préliminaire d’éligibilité, du conseil relatif aux programmes de talents et du dépôt exclusif de candidature entre la Partie A et la Partie B (chacune une « Partie » et ensemble les « Parties »), les Parties conviennent des engagements contraignants suivants :',
+      'Dans le cadre de l’évaluation préliminaire d’éligibilité, du conseil relatif aux programmes de talents, de la mise en relation avec des établissements d’accueil et du dépôt exclusif de candidature entre la Partie A et la Partie B (chacune une « Partie » et ensemble les « Parties »), les Parties conviennent des engagements contraignants suivants :',
     clauses: [
       {
         title: '1. Définition des informations confidentielles',
@@ -174,7 +188,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       {
         title: '3. Conformité et limitation d’usage',
         paragraphs: [
-          'Les Informations confidentielles sont utilisées exclusivement aux fins d’évaluation d’éligibilité aux programmes de talents de haut niveau, de revue de conformité et de conseil entre les Parties.',
+          'Les Informations confidentielles sont utilisées exclusivement aux fins d’évaluation d’éligibilité aux programmes de talents de haut niveau, de revue de conformité, de mise en relation avec des établissements d’accueil après confirmation écrite de la Partie B et de dépôt officiel du dossier de candidature, à l’exclusion de tout usage commercial étranger à l’objet du présent Accord.',
           'La Partie A traite toutes les données personnelles et académiques en conformité avec les standards internationaux applicables, notamment le RGPD (UE), la loi chinoise PIPL et les cadres nord-américains de protection des données (CCPA/CPRA et PIPEDA).',
         ],
       },
@@ -182,7 +196,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         title: '4. Restitution et destruction définitive des informations',
         paragraphs: [
           'La Partie B peut demander par écrit à tout moment (notamment par e-mail à contact@guicaitalent.com) la cessation du traitement et la destruction définitive de toutes les copies électroniques et papier de ses Informations confidentielles.',
-          'À réception de cette demande écrite, la Partie A procède à la suppression définitive dans un délai maximum de quinze (15) jours ouvrés et en adresse confirmation écrite à la Partie B, sauf obligation légale impérative de conservation.',
+          'À réception de cette demande écrite, la Partie A procède à la suppression ou destruction définitive dans un délai maximum de quinze (15) jours ouvrés et en adresse confirmation écrite à la Partie B, à l’exception des pièces déjà officiellement soumises aux systèmes gouvernementaux d’évaluation ou devant être archivées en vertu des lois, règlements ou exigences d’audit du programme.',
         ],
       },
       {
@@ -192,16 +206,30 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         ],
       },
       {
-        title: '6. Autorisation de candidature exclusive',
+        title: '6. Autorisation de candidature exclusive, frais et clause de non-garantie',
         fillInLabel: 'Session de candidature / Programme visé',
         paragraphs: [
           'Mandat exclusif : La Partie B désigne et autorise la Partie A (Guicai Global Talent Solutions) en qualité de seul et unique cabinet de conseil mandaté pour le dépôt de sa candidature au programme de talents de haut niveau et à la session indiqués ci-dessus.',
           'Interdiction de double dépôt : Pendant la période d’exclusivité — courant de la date de signature jusqu’à la publication officielle des résultats d’évaluation de ladite session (ou résiliation écrite mutuelle) — la Partie B s’engage à ne pas soumettre de dossier en double pour le même programme via un autre intermédiaire, un tiers ou à titre individuel, afin d’éviter tout contrôle anti-doublon entraînant l’invalidation de la candidature.',
           'Garantie d’authenticité des justificatifs : La Partie B certifie l’exactitude et l’authenticité de ses diplômes, de ses justificatifs d’au moins 3 ans d’expérience post-doctorale ainsi que de l’ensemble de ses réalisations scientifiques et R&D.',
+          'Frais et absence de garantie de résultat : La Partie A ne facture aucuns frais de service à la Partie B au titre de l’évaluation préliminaire et de l’accompagnement standard de candidature prévus au présent Accord (toute prestation spécifique payante éventuelle devant faire l’objet d’un accord écrit distinct). La Partie B reconnaît que la décision finale de sélection relève exclusivement des autorités publiques compétentes et des experts évaluateurs indépendants, la Partie A ne formulant aucune garantie quant au résultat final.',
         ],
       },
       {
-        title: '7. Intégralité et signature',
+        title: '7. Responsabilité en cas de manquement',
+        paragraphs: [
+          'Si la Partie B enfreint son engagement d’exclusivité (en déposant une candidature en double pour le même programme via un autre organisme, un tiers ou à titre individuel) ou fournit des diplômes, justificatifs d’expérience ou travaux scientifiques faux ou inexacts, entraînant l’invalidation de la candidature ou causant un préjudice réel ou une atteinte à la réputation de la Partie A, la Partie A est en droit de mettre fin unilatéralement et immédiatement à ses services, et se réserve le droit d’engager la responsabilité juridique correspondante de la Partie B.',
+        ],
+      },
+      {
+        title: '8. Droit applicable, règlement des différends et langue faisant foi',
+        paragraphs: [
+          'Droit applicable et juridiction compétente : La conclusion, la validité, l’interprétation, l’exécution et le règlement des différends relatifs au présent Accord sont régis par le droit de la République populaire de Chine. En cas de différend, les Parties rechercheront d’abord un règlement amiable ; à défaut d’accord, chacune des Parties pourra saisir le tribunal populaire compétent du lieu du siège de la Partie A (Hangzhou, province du Zhejiang, Chine).',
+          'Langue faisant foi : Le présent Accord est établi en versions chinoise, anglaise et française. En cas de divergence, d’ambiguïté ou de contradiction entre les versions chinoise, anglaise et française, la version chinoise prévaut (In the event of any discrepancy between the Chinese, English, and French versions, the Chinese version shall prevail).',
+        ],
+      },
+      {
+        title: '9. Intégralité et signature',
         paragraphs: [
           'Le présent Accord constitue l’intégralité de l’engagement de confidentialité et d’exclusivité de candidature entre les Parties pour la phase considérée et peut être signé sous forme électronique ou PDF. Il n’emporte aucune obligation de conclure un contrat de travail ou de projet.',
         ],
@@ -222,7 +250,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       nameLabel: 'Nom en lettres capitales',
       dateLabel: 'Date',
     },
-    footerNote: 'Guicai Global Talent Solutions · Document confidentiel · contact@guicaitalent.com',
+    footerNote: 'Guicai Global Talent Solutions (杭州归才数字科技有限公司) · La version chinoise fait foi · contact@guicaitalent.com',
   },
 
   zh: {
@@ -244,7 +272,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       date: '签署日期',
     },
     preamble:
-      '鉴于甲方与乙方（单称“一方”，合称“双方”）拟就高层次人才项目资格初评、申报咨询及独家委托申报事宜开展合作，双方本着平等、诚信、严格保密的原则，达成如下具有法律约束力的条款：',
+      '鉴于甲方与乙方（单称“一方”，合称“双方”）拟就高层次人才项目资格初评、依托单位对接及独家委托申报事宜开展合作，双方本着平等、诚信、严格保密的原则，达成如下具有法律约束力的条款：',
     clauses: [
       {
         title: '第一条 保密信息定义',
@@ -264,15 +292,15 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       {
         title: '第三条 合规与用途限制',
         paragraphs: [
-          '双方获得的保密信息仅限用于高层次人才项目资格评估、合规性审查及申报咨询沟通，不得用于任何与本协议目的无关的商业用途。',
+          '双方获得的保密信息仅限用于高层次人才项目资格评估、合规审核、经乙方书面确认后的依托单位对接及正式项目申报，不得用于任何与本协议目的无关的商业用途。',
           '甲方承诺严格遵循欧盟《通用数据保护条例》（GDPR）、中国《个人信息保护法》（PIPL）及北美数据保护标准（CCPA/CPRA、PIPEDA）处理并保护乙方的个人及学术资料。',
         ],
       },
       {
-        title: '第四条 信息归还与销毁',
+        title: '第四条 资料归还与销毁',
         paragraphs: [
           '乙方有权随时以书面形式（包括发送邮件至 contact@guicaitalent.com）要求甲方停止处理并永久销毁乙方提交的所有电子及纸质保密信息副本。',
-          '甲方应在收到乙方书面要求后的十五（15）个工作日内完成永久删除或销毁，并向乙方出具书面确认（法律法规另有强制留存规定的除外）。',
+          '甲方应在收到乙方书面要求后的十五（15）个工作日内完成永久删除或销毁，并向乙方出具书面确认；但已正式提交至政府官方评审系统、或依据法律法规及项目审核要求必须留档的材料除外。',
         ],
       },
       {
@@ -282,16 +310,30 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         ],
       },
       {
-        title: '第六条 排他申报授权',
+        title: '第六条 排他申报授权与费用免责声明',
         fillInLabel: '申报批次 / 目标项目',
         paragraphs: [
           '唯一委托授权：乙方正式授权甲方（Guicai Global Talent Solutions / 归才国际）作为乙方上述批次高层次人才项目申报的唯一独家委托服务机构。',
           '禁止重复申报：在排他有效期内（自本协议签署之日起至本批次项目评审结果正式公布之日止，或经双方书面协商解除本协议之日止），乙方承诺不通过任何其他中介机构、第三方或自行重复提交同一项目的申报材料，以免触发官方系统查重机制导致申报资格作废。',
           '材料真实性承诺：乙方保证其向甲方提供的学历学位证明、博士毕业满 3 年及以上的工作/科研年限证明以及所有科研成果均真实、准确、有效。',
+          '费用说明与免责声明：甲方不就本协议项下的初评及常规申报辅导向乙方收取任何服务费用（如有其他专项付费服务，须由双方另行书面约定）；最终入选结果由政府主管部门及评审专家独立裁定，甲方不作入选结果保证。',
         ],
       },
       {
-        title: '第七条 协议生效与签署说明',
+        title: '第七条 违约责任',
+        paragraphs: [
+          '若乙方违反排他承诺（通过其他机构、第三方或自行重复申报同一项目）或提供虚假材料，导致申报资格作废或给甲方造成实际损失及声誉损害的，甲方有权立即单方终止服务，并保留追究乙方相应法律责任的权利。',
+        ],
+      },
+      {
+        title: '第八条 适用法律、争议解决与语言效力',
+        paragraphs: [
+          '适用法律与管辖：本协议的订立、效力、解释、履行及争议解决均适用中华人民共和国法律；如发生争议，双方应先友好协商，协商不成的，任何一方均有权向甲方所在地（中国浙江省杭州市）有管辖权的人民法院提起诉讼。',
+          '语言效力：本协议提供中文、英文及法文版本；如不同语言版本之间存在任何歧义或不一致，均以中文版本为准（In the event of any discrepancy between the Chinese, English, and French versions, the Chinese version shall prevail）。',
+        ],
+      },
+      {
+        title: '第九条 协议生效与签署说明',
         paragraphs: [
           '本协议构成双方在评估与申报阶段就保密及排他授权事宜达成的完整合意，支持电子签章或打印签署扫描件，均具同等效力。本协议的签署不构成任何一方必须签订聘用合同或项目合作协议的义务。',
         ],
@@ -312,6 +354,6 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       nameLabel: '正楷姓名',
       dateLabel: '日期',
     },
-    footerNote: 'Guicai Global Talent Solutions（杭州归才数字科技有限公司） · 保密与排他授权文件 · contact@guicaitalent.com',
+    footerNote: 'Guicai Global Talent Solutions（杭州归才数字科技有限公司） · 以中文版本为准 · contact@guicaitalent.com',
   },
 };
