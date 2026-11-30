@@ -76,9 +76,9 @@ export const CASE_STUDIES: CaseStudySlot[] = [
       zh: '[待填学科 — 例：新能源 / 先进材料]',
     },
     scholarProfile: {
-      en: '[Scholar Background — e.g., Chief Engineer / Postdoc Fellow from Europe or Asia-Pacific]',
-      fr: '[Profil du chercheur — ex. Ingénieur en chef / Post-doctorant Europe ou Asie-Pacifique]',
-      zh: '[待填专家背景 — 例：海外知名实验室博士后 / 首席工程师]',
+      en: '[Scholar Background — e.g., PhD with 5+ yrs post-PhD R&D / Chief Engineer from Europe or Asia-Pacific]',
+      fr: '[Profil du chercheur — ex. Doctorat avec 5+ ans d’expérience post-doctorale / Ingénieur en chef Europe ou Asie-Pacifique]',
+      zh: '[待填专家背景 — 例：海外名校博士毕业 5 年以上 / 资深研发首席工程师]',
     },
     hostPlatform: {
       en: '[Host Institution — e.g., Industrial R&D Institute (Flexible / Joint Appointment)]',

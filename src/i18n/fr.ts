@@ -5,7 +5,7 @@ export const fr: Dictionary = {
     siteTitle: 'Guicai Global Talent Solutions',
     homeTitle: 'Guicai Global Talent Solutions | Conseil en Carrières Scientifiques en Chine',
     homeDesc:
-      'Dix ans de conseil dédié aux docteurs, chercheurs et experts R&D internationaux souhaitant collaborer avec des universités, laboratoires et entreprises de pointe en Chine — sans aucun frais pour les chercheurs.',
+      'Dix ans de conseil dédié, réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale souhaitant collaborer avec des universités, laboratoires et entreprises de pointe en Chine — sans aucun frais pour les chercheurs.',
     servicesTitle: 'Services | Guicai Global Talent Solutions',
     servicesDesc:
       'Accompagnement complet pour les programmes de talents en Chine, mise en relation avec des institutions d’accueil et soutien à l’installation.',
@@ -59,10 +59,10 @@ export const fr: Dictionary = {
     eyebrow: '10 ans de conseil aux chercheurs internationaux',
     h1: 'Accélérez votre carrière scientifique au cœur de l’écosystème de recherche en Chine',
     lead:
-      'Guicai Global Talent Solutions accompagne les docteurs, professeurs et experts R&D internationaux dans leurs candidatures aux programmes de talents, leur mise en relation avec des institutions d’accueil et leur installation — sans aucun frais pour les chercheurs.',
+      'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale. Guicai Global Talent Solutions accompagne les scientifiques, professeurs et experts R&D internationaux dans leurs candidatures aux programmes de talents, leur mise en relation avec des institutions d’accueil et leur installation — sans aucun frais pour les chercheurs.',
     primaryCta: 'Évaluation gratuite',
     secondaryCta: 'Découvrir nos services',
-    trustBadge: '100 % confidentiel · 0 € de frais pour les chercheurs · Aucun passeport requis',
+    trustBadge: 'Réservé aux docteurs (3+ ans post-doc) · 0 € de frais pour les chercheurs · Aucun passeport requis',
     metrics: [
       { value: '10 ans', label: 'Expérience dédiée', sub: 'Conseil aux talents scientifiques internationaux' },
       { value: '0 €', label: 'Frais pour les chercheurs', sub: 'Financé par les institutions d’accueil' },
@@ -193,8 +193,8 @@ export const fr: Dictionary = {
     modesRows: [
       {
         dimension: 'Profils visés',
-        fullTime: 'Docteurs, post-doctorants, enseignants-chercheurs et directeurs R&D s’installant en Chine',
-        flexible: 'Professeurs titulaires, directeurs scientifiques et experts conservant leur base à l’étranger',
+        fullTime: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale (enseignants-chercheurs et directeurs R&D) s’installant en Chine',
+        flexible: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale (professeurs titulaires et directeurs scientifiques) conservant leur base à l’étranger',
       },
       {
         dimension: 'Présence sur place',
@@ -219,19 +219,19 @@ export const fr: Dictionary = {
       {
         level: 'Niveau 01 · National',
         title: 'Programmes nationaux de talents',
-        audience: 'Docteurs internationaux d’excellence, jeunes chercheurs (souvent < 40 ans) et leaders scientifiques reconnus.',
+        audience: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale, incluant les jeunes chercheurs d’excellence (souvent < 40 ans) et leaders scientifiques reconnus.',
         support: 'Importants fonds nationaux de démarrage, allocations exonérées, titres académiques directs et visa R prioritaire.',
       },
       {
         level: 'Niveau 02 · Provincial',
         title: 'Initiatives provinciales clés (ex. Zhejiang)',
-        audience: 'Chercheurs doctoraux, architectes R&D industriels et chefs d’équipes innovantes dans les filières stratégiques.',
+        audience: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale, notamment architectes R&D industriels et chefs d’équipes dans les filières stratégiques.',
         support: 'Enveloppes provinciales compétitives, cofinancements municipaux et soutien à l’installation familiale.',
       },
       {
         level: 'Niveau 03 · Municipal & Pôles',
         title: 'Programmes municipaux et zones high-tech',
-        audience: 'Scientifiques appliqués et ingénieurs seniors en lien avec les pôles industriels régionaux.',
+        audience: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale, scientifiques appliqués et ingénieurs seniors liés aux pôles industriels régionaux.',
         support: 'Cycles d’évaluation rapides, subventions R&D, aides au logement et accès à des infrastructures d’incubation.',
       },
     ],
@@ -344,7 +344,7 @@ export const fr: Dictionary = {
     faqs: [
       {
         q: 'Qui est éligible aux programmes chinois pour talents internationaux ?',
-        a: 'Les programmes ciblent principalement les titulaires d’un doctorat d’une université internationale reconnue, les post-doctorants, les enseignants-chercheurs ainsi que les ingénieurs R&D seniors disposant de publications, brevets ou réalisations industrielles majeures.',
+        a: 'Nos programmes d’accompagnement sont réservés aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale — enseignants-chercheurs, scientifiques et directeurs R&D disposant de publications, brevets ou réalisations industrielles majeures.',
       },
       {
         q: 'Est-il nécessaire de parler chinois pour rejoindre un laboratoire ou un centre R&D ?',
@@ -377,7 +377,7 @@ export const fr: Dictionary = {
       'Confidentialité prioritaire : aucun passeport, pièce d’identité ou diplôme n’est demandé à ce stade. Le dépôt de CV est facultatif et strictement confidentiel.',
     form: {
       title: 'Demander votre évaluation gratuite',
-      subtitle: 'Les champs suivis de * sont obligatoires. Service 100 % gratuit pour les chercheurs.',
+      subtitle: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale. Les champs suivis de * sont obligatoires. Service 100 % gratuit.',
       nameLabel: 'Nom complet *',
       namePlaceholder: 'Dr Camille Laurent',
       emailLabel: 'Adresse e-mail *',
@@ -386,13 +386,13 @@ export const fr: Dictionary = {
       whatsappPlaceholder: '+33 / +41 / +1 ...',
       countryLabel: 'Pays / Région actuel(le) *',
       countryPlaceholder: 'ex. France, Suisse, Canada, Allemagne',
-      degreeLabel: 'Diplôme le plus élevé / Titre actuel *',
+      degreeLabel: 'Doctorat & Expérience post-doctorale *',
       degreeOptions: [
-        'Doctorat (PhD)',
-        'Chercheur post-doctoral',
-        'Maître de conférences / Professeur',
-        'Ingénieur R&D senior / Directeur scientifique',
-        'Autre spécialiste de haut niveau',
+        'Titulaire d’un doctorat (3 à 5 ans d’expérience post-doctorale)',
+        'Titulaire d’un doctorat (5 à 10 ans d’expérience post-doctorale)',
+        'Titulaire d’un doctorat (10+ ans d’expérience post-doctorale)',
+        'Professeur / Chercheur principal (Doctorat, 3+ ans post-doc)',
+        'Directeur scientifique / Cadre R&D senior (Doctorat, 3+ ans post-doc)',
       ],
       fieldLabel: 'Discipline de recherche / Secteur *',
       fieldPlaceholder: 'ex. IA & Semi-conducteurs, Biomédecine, Matériaux',

@@ -5,7 +5,7 @@ export const en: Dictionary = {
     siteTitle: 'Guicai Global Talent Solutions',
     homeTitle: 'Guicai Global Talent Solutions | Executive Scientific & R&D Talent Advisory in China',
     homeDesc:
-      'A decade of discreet, institutional advisory connecting global PhDs, principal investigators, and senior R&D leaders with premier Chinese universities, national laboratories, and high-tech enterprises — at zero cost to scholars.',
+      'A decade of discreet, institutional advisory exclusively for PhD holders with 3+ years of post-PhD experience—connecting global scientists and senior R&D leaders with premier Chinese universities, national laboratories, and high-tech enterprises at zero cost to scholars.',
     servicesTitle: 'Advisory Practice | Guicai Global Talent Solutions',
     servicesDesc:
       'Strategic talent grant positioning, confidential host institution matching, and full-cycle relocation counsel for international scientists and R&D executives.',
@@ -59,10 +59,10 @@ export const en: Dictionary = {
     eyebrow: '10 Years of Global Scientific & R&D Talent Advisory',
     h1: 'Placing Global Scientific Leaders at the Forefront of China’s Innovation Economy',
     lead:
-      'Guicai Global Talent Solutions counsels overseas PhDs, principal investigators, and senior R&D executives on national and regional talent grants, vetted host-institution placements, and seamless cross-border transitions—at zero cost to the scholar.',
+      'Exclusively for PhD holders with 3+ years of post-PhD experience. Guicai Global Talent Solutions counsels overseas scientists, principal investigators, and senior R&D executives on national and regional talent grants, vetted host-institution placements, and seamless cross-border transitions—at zero cost to the scholar.',
     primaryCta: 'Request Confidential Assessment',
     secondaryCta: 'Explore Our Practice',
-    trustBadge: 'Executive-Grade Discretion · Zero Fee to Scholars · No Passport Required to Begin',
+    trustBadge: 'Exclusively for PhD Holders (3+ Years Post-PhD) · Zero Fee to Scholars · No Passport Required to Begin',
     metrics: [
       { value: '10 Years', label: 'Advisory Heritage', sub: 'Dedicated to international R&D and academic leadership' },
       { value: '$0', label: 'Cost to Scholars', sub: 'Retained exclusively by vetted host institutions' },
@@ -193,8 +193,8 @@ export const en: Dictionary = {
     modesRows: [
       {
         dimension: 'Ideal Candidate Profile',
-        fullTime: 'PhDs, postdocs, faculty, and senior R&D executives relocating to China',
-        flexible: 'Tenured professors, chief scientists, and specialists retaining overseas bases',
+        fullTime: 'Exclusively for PhD holders with 3+ years of post-PhD experience (faculty, principal investigators, and senior R&D executives) relocating to China',
+        flexible: 'Exclusively for PhD holders with 3+ years of post-PhD experience (tenured professors, chief scientists, and senior specialists) retaining overseas bases',
       },
       {
         dimension: 'On-Site Commitment',
@@ -219,19 +219,19 @@ export const en: Dictionary = {
       {
         level: 'Tier 01 · National',
         title: 'National-Level Talent Programs',
-        audience: 'Distinguished overseas PhDs, rising young investigators (typically under 40), and globally recognized research leaders.',
+        audience: 'Exclusively for PhD holders with 3+ years of post-PhD experience, including distinguished young investigators (typically under 40) and globally recognized research leaders.',
         support: 'Substantial national startup funding, tax-exempt personal awards, direct faculty/PI appointments, and priority R-visa processing.',
       },
       {
         level: 'Tier 02 · Provincial',
         title: 'Provincial Key Talent Initiatives (e.g., Zhejiang)',
-        audience: 'Overseas doctoral researchers, industrial R&D architects, and innovation leaders in priority technology sectors.',
+        audience: 'Exclusively for PhD holders with 3+ years of post-PhD experience, including industrial R&D architects and innovation leaders in priority technology sectors.',
         support: 'Competitive provincial grants, municipal co-funding, executive compensation/equity alignment, and family settlement support.',
       },
       {
         level: 'Tier 03 · Municipal & High-Tech Zones',
         title: 'City & Innovation Cluster Programs',
-        audience: 'Applied scientists, principal engineers, and translational researchers aligned with regional industrial hubs.',
+        audience: 'Exclusively for PhD holders with 3+ years of post-PhD experience, including applied scientists, principal engineers, and translational researchers aligned with regional industrial hubs.',
         support: 'Accelerated review timelines, R&D project subsidies, housing stipends, and dedicated lab/office incubation support.',
       },
     ],
@@ -344,7 +344,7 @@ export const en: Dictionary = {
     faqs: [
       {
         q: 'Who qualifies for China’s overseas high-level talent programs?',
-        a: 'Programs prioritize scholars holding a PhD from a recognized international university, postdoctoral fellows, university faculty, and senior R&D leaders or chief scientists with demonstrated publication, patent, or industrial commercialization impact.',
+        a: 'Our advisory programs are exclusively for PhD holders with 3+ years of post-PhD experience—including university faculty, research scientists, and senior R&D executives with demonstrated publication, patent, or industrial commercialization impact.',
       },
       {
         q: 'Is Mandarin fluency required to lead research in a Chinese lab or enterprise?',
@@ -377,7 +377,7 @@ export const en: Dictionary = {
       'Confidentiality Commitment: No passport, government ID, or diploma scans are requested at this stage. CV upload is strictly optional and protected under internal non-disclosure standards.',
     form: {
       title: 'Confidential Eligibility Inquiry',
-      subtitle: 'Fields marked with * are required. Zero service fees for scholars.',
+      subtitle: 'Exclusively for PhD holders with 3+ years of post-PhD experience. Fields marked with * are required. Zero service fees for scholars.',
       nameLabel: 'Full Name *',
       namePlaceholder: 'Dr. Alex Martin',
       emailLabel: 'Email Address *',
@@ -386,13 +386,13 @@ export const en: Dictionary = {
       whatsappPlaceholder: '+1 / +44 / +33 ...',
       countryLabel: 'Current Country / Region *',
       countryPlaceholder: 'e.g., United States, Germany, France, Singapore',
-      degreeLabel: 'Highest Degree / Current Title *',
+      degreeLabel: 'PhD Qualification & Post-PhD Experience *',
       degreeOptions: [
-        'PhD / Doctoral Candidate',
-        'Postdoctoral Fellow',
-        'Assistant / Associate / Full Professor',
-        'Principal Scientist / Senior R&D Executive',
-        'Other High-Level Specialist',
+        'PhD Holder (3–5 Years Post-PhD Experience)',
+        'PhD Holder (5–10 Years Post-PhD Experience)',
+        'PhD Holder (10+ Years Post-PhD Experience)',
+        'Professor / Principal Investigator (PhD, 3+ Years Post-PhD)',
+        'Principal Scientist / Senior R&D Executive (PhD, 3+ Years Post-PhD)',
       ],
       fieldLabel: 'Research Discipline / Sector *',
       fieldPlaceholder: 'e.g., AI & Semiconductors, Biomedicine, New Materials',
