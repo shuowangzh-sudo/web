@@ -470,7 +470,7 @@ export const fr: Dictionary = {
       {
         heading: '5. Transferts transfrontaliers & Sous-traitants techniques',
         body: [
-          'Les formulaires transitent par des canaux chiffrés via des infrastructures cloud internationales et services d’acheminement d’e-mails (notamment Cloudflare et Resend) jusqu’à notre système interne d’évaluation. Cela peut impliquer des transferts transfrontaliers entre l’UE/l’Amérique du Nord et la Chine.',
+          'Les formulaires transitent par des canaux chiffrés via des prestataires de confiance d’infrastructure cloud internationale et d’envoi d’e-mails transactionnels jusqu’à notre système interne d’évaluation. Cela peut impliquer des transferts transfrontaliers entre l’UE/l’Amérique du Nord et la Chine.',
           'Nous protégeons ces transferts par un chiffrement de bout en bout (TLS) et une séparation stricte des accès internes, et ne les exécutons que sur la base de votre consentement explicite.',
         ],
       },

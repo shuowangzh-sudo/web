@@ -470,7 +470,7 @@ export const en: Dictionary = {
       {
         heading: '5. Cross-Border Data Transfers & Technical Sub-Processors',
         body: [
-          'Form submissions are transmitted via encrypted channels through vetted international cloud infrastructure and transactional email sub-processors (including Cloudflare and Resend) to our internal corporate review system. Because our advisory team operates in China while scholars reside globally, this process may involve cross-border transfers between the EU/EEA, North America, and China.',
+          'Form submissions are transmitted through encrypted channels via trusted international cloud infrastructure and transactional email delivery providers to our internal corporate review system. Because our advisory team operates in China while scholars reside globally, this process may involve cross-border transfers between the EU/EEA, North America, and China.',
           'We safeguard all cross-border transmissions with end-to-end TLS encryption and strict internal role-based access segregation, and perform such necessary transfers strictly on the basis of your explicit consent.',
         ],
       },
