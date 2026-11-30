@@ -1,0 +1,77 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: faq
+    label: FAQ (Frequently Asked Questions)
+    type: file
+    path: src/data/faq.json
+    format: json
+    fields:
+      - name: categories
+        label: FAQ Categories
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Category Slug / ID
+            type: string
+            required: true
+          - name: title
+            label: Category Title
+            type: object
+            fields:
+              - name: en
+                label: English Title
+                type: string
+                required: true
+              - name: fr
+                label: French Title
+                type: string
+                required: true
+              - name: zh
+                label: Chinese Title
+                type: string
+                required: true
+          - name: items
+            label: Questions & Answers
+            type: object
+            list: true
+            fields:
+              - name: featuredOnHome
+                label: Show in Homepage Preview
+                type: boolean
+                default: false
+              - name: question
+                label: Question
+                type: object
+                fields:
+                  - name: en
+                    label: Question (EN)
+                    type: string
+                    required: true
+                  - name: fr
+                    label: Question (FR)
+                    type: string
+                    required: true
+                  - name: zh
+                    label: Question (ZH)
+                    type: string
+                    required: true
+              - name: answer
+                label: Answer
+                type: object
+                fields:
+                  - name: en
+                    label: Answer (EN)
+                    type: text
+                    required: true
+                  - name: fr
+                    label: Answer (FR)
+                    type: text
+                    required: true
+                  - name: zh
+                    label: Answer (ZH)
+                    type: text
+                    required: true

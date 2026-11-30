@@ -1,0 +1,496 @@
+import type { Dictionary } from './types';
+
+export const fr: Dictionary = {
+  meta: {
+    siteTitle: 'Guicai Global Talent Solutions',
+    homeTitle: 'Guicai Global Talent Solutions | Conseil en Carrières Scientifiques en Chine',
+    homeDesc:
+      'Dix ans de conseil dédié aux docteurs, chercheurs et experts R&D internationaux souhaitant collaborer avec des universités, laboratoires et entreprises de pointe en Chine — sans aucun frais pour les chercheurs.',
+    servicesTitle: 'Services | Guicai Global Talent Solutions',
+    servicesDesc:
+      'Accompagnement complet pour les programmes de talents en Chine, mise en relation avec des institutions d’accueil et soutien à l’installation.',
+    aboutTitle: 'À propos | Guicai Global Talent Solutions',
+    aboutDesc:
+      'Découvrez nos 10 ans d’expérience, notre modèle gratuit pour les chercheurs, nos partenaires académiques et nos standards de confidentialité.',
+    insightsTitle: 'Analyses & FAQ | Guicai Global Talent Solutions',
+    insightsDesc:
+      'Guides des politiques scientifiques, financements de recherche et réponses aux questions fréquentes des chercheurs internationaux.',
+    contactTitle: 'Évaluation Gratuite & Contact | Guicai Global Talent Solutions',
+    contactDesc:
+      'Demandez une évaluation confidentielle et gratuite de votre éligibilité aux programmes de talents en Chine, ou contactez-nous par WhatsApp ou e-mail.',
+    privacyTitle: 'Politique de Confidentialité | Guicai Global Talent Solutions',
+    privacyDesc:
+      'Comment Guicai Global Talent Solutions protège votre CV, vos données académiques et vos coordonnées personnelles.',
+  },
+  nav: {
+    home: 'Accueil',
+    services: 'Services',
+    about: 'À propos',
+    insights: 'Analyses & FAQ',
+    contact: 'Contact',
+    cta: 'Évaluation gratuite',
+    menuOpen: 'Ouvrir le menu',
+    menuClose: 'Fermer le menu',
+  },
+  footer: {
+    tagline:
+      'Dix ans de conseil confidentiel reliant les docteurs, scientifiques et leaders R&D internationaux aux meilleures plateformes de recherche et bourses de talents en Chine.',
+    quickLinks: 'Navigation',
+    directContact: 'Contact',
+    whatsappBtn: 'QR Code WhatsApp',
+    wecomBtn: 'WeCom (WeChat Entreprise)',
+    privacy: 'Confidentialité',
+    copyright: '© 2026 Guicai Global Talent Solutions. Tous droits réservés.',
+  },
+  whatsappModal: {
+    title: 'Échanger sur WhatsApp',
+    subtitle: 'Scannez le QR code avec votre téléphone pour démarrer une discussion confidentielle avec un conseiller.',
+    mobileBtn: 'Ouvrir WhatsApp directement',
+    note: 'Disponible pour les chercheurs en Europe, en Amérique du Nord et en Asie-Pacifique.',
+    close: 'Fermer',
+  },
+  wecomModal: {
+    title: 'Échanger sur WeCom (WeChat Entreprise)',
+    subtitle: 'Scannez ce QR code officiel avec WeChat ou WeCom pour contacter directement un conseiller senior vérifié.',
+    note: 'Compte officiel vérifié de Guicai Global Talent Solutions.',
+    close: 'Fermer',
+  },
+  home: {
+    eyebrow: '10 ans de conseil aux chercheurs internationaux',
+    h1: 'Accélérez votre carrière scientifique au cœur de l’écosystème de recherche en Chine',
+    lead:
+      'Guicai Global Talent Solutions accompagne les docteurs, professeurs et experts R&D internationaux dans leurs candidatures aux programmes de talents, leur mise en relation avec des institutions d’accueil et leur installation — sans aucun frais pour les chercheurs.',
+    primaryCta: 'Évaluation gratuite',
+    secondaryCta: 'Découvrir nos services',
+    trustBadge: '100 % confidentiel · 0 € de frais pour les chercheurs · Aucun passeport requis',
+    metrics: [
+      { value: '10 ans', label: 'Expérience dédiée', sub: 'Conseil aux talents scientifiques internationaux' },
+      { value: '0 €', label: 'Frais pour les chercheurs', sub: 'Financé par les institutions d’accueil' },
+      { value: 'Bout en bout', label: 'Accompagnement complet', sub: 'Évaluation, mise en relation et installation' },
+      { value: 'Strict NDA', label: 'Confidentialité absolue', sub: 'Aucun partage sans votre accord explicite' },
+    ],
+    servicesEyebrow: 'Nos services de conseil',
+    servicesTitle: 'Un accompagnement structuré, de l’évaluation initiale à l’intégration',
+    servicesDesc:
+      'Que vous envisagiez un poste permanent ou une collaboration flexible, nous gérons la complexité administrative afin que vous puissiez vous concentrer sur vos travaux.',
+    servicesCards: [
+      {
+        num: '01',
+        title: 'Stratégie & programmes de talents',
+        desc: 'Évaluation d’éligibilité et préparation complète des dossiers pour les bourses nationales, provinciales et municipales en Chine.',
+        bullets: [
+          'Analyse d’adéquation par niveau de financement',
+          'Structuration du projet scientifique et des acquis',
+          'Préparation aux auditions devant les comités d’experts',
+        ],
+      },
+      {
+        num: '02',
+        title: 'Mise en relation académique & R&D',
+        desc: 'Introductions ciblées et confidentielles auprès d’universités de premier plan (Ligue C9), de laboratoires nationaux et de groupes technologiques.',
+        bullets: [
+          'Sélection sur mesure d’institutions d’accueil vérifiées',
+          'Échanges techniques directs avec les directions R&D',
+          'Alignement des fonds de démarrage et ressources labo',
+        ],
+      },
+      {
+        num: '03',
+        title: 'Relocalisation & suivi d’intégration',
+        desc: 'Soutien pratique pour les chercheurs internationaux et leurs familles lors de leur installation ou de leurs séjours de recherche.',
+        bullets: [
+          'Accompagnement visa R, permis de travail et résidence',
+          'Logement, scolarité internationale et installation locale',
+          'Suivi du versement des subventions et jalons du projet',
+        ],
+      },
+    ],
+    servicesLink: 'Consulter le détail des services et formats de collaboration',
+    partnersEyebrow: 'Écosystème partenaire',
+    partnersTitle: 'Des institutions d’accueil reconnues en milieu académique et industriel',
+    partnersDesc:
+      'Nous mettons en relation les chercheurs internationaux avec des universités de recherche majeures, des laboratoires phares et des leaders industriels cotés.',
+    partnersAcademic: 'Universités et laboratoires de recherche',
+    partnersEnterprise: 'Entreprises high-tech et centres R&D',
+    processEyebrow: 'Méthodologie',
+    processTitle: 'Un parcours transparent en quatre étapes',
+    processDesc:
+      'Aucun document d’identité sensible n’est demandé au départ. Chaque étape n’avance qu’avec votre accord formel.',
+    processSteps: [
+      {
+        step: 'Étape 01',
+        title: 'Premier contact & CV optionnel',
+        desc: 'Partagez votre discipline, votre parcours et le mode de collaboration souhaité via notre formulaire court ou WhatsApp.',
+      },
+      {
+        step: 'Étape 02',
+        title: 'Évaluation individuelle sous 48 h',
+        desc: 'Un conseiller senior analyse votre éligibilité aux différents niveaux de bourses et aux plateformes d’accueil adaptées.',
+      },
+      {
+        step: 'Étape 03',
+        title: 'Entretiens & montage du dossier',
+        desc: 'Avec votre accord, nous organisons des entretiens techniques confidentiels et co-construisons votre dossier de candidature.',
+      },
+      {
+        step: 'Étape 04',
+        title: 'Attribution & installation',
+        desc: 'Nous vous accompagnons jusqu’à la signature du contrat, l’obtention du visa et le démarrage de vos travaux.',
+      },
+    ],
+    casesEyebrow: 'Études de cas (Emplacements modèles)',
+    casesTitle: 'Parcours types de chercheurs accompagnés',
+    casesDesc:
+      'Les cadres ci-dessous présentent la structure des études de cas anonymisées qui seront publiées prochainement.',
+    casesBadge: 'Emplacement modèle — En attente de contenu',
+    casesFieldLabels: {
+      scholar: 'Profil du chercheur',
+      host: 'Institution d’accueil',
+      outcome: 'Financement & résultat',
+    },
+    casesHelperNote:
+      'Note de préparation : chaque étude de cas publiée reste strictement anonymisée (région, discipline, type d’établissement et niveau de bourse) afin de préserver la confidentialité.',
+    faqEyebrow: 'Questions fréquentes',
+    faqTitle: 'Les premières questions des chercheurs internationaux',
+    faqAllLink: 'Voir toutes les analyses et la FAQ complète',
+    faqs: [
+      {
+        q: 'Votre accompagnement est-il réellement gratuit pour les chercheurs ?',
+        a: 'Oui. Nous ne facturons aucun frais aux chercheurs, docteurs ou experts à aucune étape. Nos services sont financés par nos accords institutionnels avec les universités, laboratoires et entreprises d’accueil en Chine.',
+      },
+      {
+        q: 'Dois-je m’installer à temps plein, ou existe-t-il des formats flexibles ?',
+        a: 'Les deux formats existent selon le programme visé. Les grands programmes nationaux exigent généralement un engagement à temps plein, tandis que de nombreux programmes provinciaux, municipaux et industriels accueillent des collaborations flexibles ou de professeur invité.',
+      },
+      {
+        q: 'Pourquoi ne demandez-vous pas mon passeport ni mes diplômes dans le formulaire ?',
+        a: 'Une première évaluation d’éligibilité repose uniquement sur votre parcours scientifique (ou un CV facultatif). Les pièces justificatives officielles ne sont requises que bien plus tard, directement auprès d’une institution vérifiée, uniquement si vous décidez de poursuivre.',
+      },
+      {
+        q: 'Comment garantissez-vous la confidentialité de mon CV ?',
+        a: 'Vos informations sont consultées exclusivement par notre équipe interne de conseil. Nous ne transmettons jamais votre CV ni vos coordonnées à un établissement tiers sans votre autorisation écrite préalable.',
+      },
+    ],
+    finalCtaTitle: 'Évaluez votre éligibilité en toute confidentialité',
+    finalCtaDesc:
+      'Remplissez notre formulaire en 2 minutes ou écrivez directement à un conseiller. Sans engagement et sans frais.',
+    finalCtaPrimary: 'Demander une évaluation',
+    finalCtaSecondary: 'Contacter par WhatsApp',
+  },
+  servicesPage: {
+    eyebrow: 'Cadre d’accompagnement',
+    title: 'Un conseil sur mesure pour les chercheurs internationaux',
+    lead:
+      'Du choix du programme de talents le plus pertinent à la négociation des fonds de démarrage, notre démarche privilégie la rigueur scientifique et la transparence.',
+    modesTitle: 'Comparatif : Temps plein vs Collaboration flexible',
+    modesDesc:
+      'Les programmes de talents s’adaptent à différents stades de carrière et contraintes de mobilité :',
+    modesHeaders: {
+      dimension: 'Critère clé',
+      fullTime: 'Poste à temps plein',
+      flexible: 'Collaboration flexible / Invité',
+    },
+    modesRows: [
+      {
+        dimension: 'Profils visés',
+        fullTime: 'Docteurs, post-doctorants, enseignants-chercheurs et directeurs R&D s’installant en Chine',
+        flexible: 'Professeurs titulaires, directeurs scientifiques et experts conservant leur base à l’étranger',
+      },
+      {
+        dimension: 'Présence sur place',
+        fullTime: 'Contrat à temps plein (généralement 3 à 5 ans)',
+        flexible: 'Missions par projet ou séjours annuels courts (1 à 3 mois/an)',
+      },
+      {
+        dimension: 'Financements & aides',
+        fullTime: 'Bourses nationales/provinciales majeures + fonds labo et aide au logement',
+        flexible: 'Subventions de projets conjoints, laboratoires associés et honoraires',
+      },
+      {
+        dimension: 'Structures d’accueil',
+        fullTime: 'Universités de recherche, laboratoires nationaux et centres R&D majeurs',
+        flexible: 'Instituts de recherche industrielle et plateformes d’innovation conjointes',
+      },
+    ],
+    tiersTitle: 'Panorama des niveaux de programmes de talents',
+    tiersDesc:
+      'Les critères et dotations varient selon le niveau administratif et les priorités sectorielles.',
+    tiers: [
+      {
+        level: 'Niveau 01 · National',
+        title: 'Programmes nationaux de talents',
+        audience: 'Docteurs internationaux d’excellence, jeunes chercheurs (souvent < 40 ans) et leaders scientifiques reconnus.',
+        support: 'Importants fonds nationaux de démarrage, allocations exonérées, titres académiques directs et visa R prioritaire.',
+      },
+      {
+        level: 'Niveau 02 · Provincial',
+        title: 'Initiatives provinciales clés (ex. Zhejiang)',
+        audience: 'Chercheurs doctoraux, architectes R&D industriels et chefs d’équipes innovantes dans les filières stratégiques.',
+        support: 'Enveloppes provinciales compétitives, cofinancements municipaux et soutien à l’installation familiale.',
+      },
+      {
+        level: 'Niveau 03 · Municipal & Pôles',
+        title: 'Programmes municipaux et zones high-tech',
+        audience: 'Scientifiques appliqués et ingénieurs seniors en lien avec les pôles industriels régionaux.',
+        support: 'Cycles d’évaluation rapides, subventions R&D, aides au logement et accès à des infrastructures d’incubation.',
+      },
+    ],
+    timelineTitle: 'Calendrier type d’une candidature',
+    timelineDesc:
+      'Les principaux programmes suivent un calendrier annuel ou semestriel. Anticiper de 3 à 4 mois maximise la qualité du dossier.',
+    timelineItems: [
+      {
+        phase: 'Semaines 1–2',
+        duration: 'Évaluation',
+        title: 'Audit du profil & ciblage',
+        desc: 'Analyse confidentielle des publications, brevets et réalisations afin d’identifier le programme le plus adapté.',
+      },
+      {
+        phase: 'Semaines 3–6',
+        duration: 'Mise en relation',
+        title: 'Entretiens avec les institutions',
+        desc: 'Rencontres techniques ciblées avec les universités, laboratoires ou directions R&D retenus.',
+      },
+      {
+        phase: 'Semaines 7–12',
+        duration: 'Dossier',
+        title: 'Rédaction & consolidation',
+        desc: 'Co-rédaction du projet scientifique et structuration des pièces justificatives selon les grilles d’évaluation.',
+      },
+      {
+        phase: 'Mois 4–6+',
+        duration: 'Validation',
+        title: 'Comité d’experts & intégration',
+        desc: 'Préparation à la soutenance, finalisation contractuelle, démarches de visa et accompagnement à l’arrivée.',
+      },
+    ],
+    ctaTitle: 'Vous souhaitez vérifier le programme le mieux adapté à votre profil ?',
+    ctaBtn: 'Demander une évaluation confidentielle',
+  },
+  aboutPage: {
+    eyebrow: 'À propos de Guicai Global Talent Solutions',
+    title: 'Dix ans de passerelle entre l’excellence scientifique internationale et la Chine',
+    lead:
+      'Implantés au cœur du corridor d’innovation du delta du Yangtsé, nous conseillons avec discrétion les chercheurs internationaux dans leurs projets académiques et R&D en Chine.',
+    storyTitle: 'Notre mission',
+    storyParagraphs: [
+      'Depuis 10 ans, Guicai Global Talent Solutions accompagne exclusivement les docteurs, scientifiques et experts en ingénierie internationaux vers des institutions d’accueil de premier plan en Chine — universités de la Ligue C9, laboratoires majeurs et groupes technologiques cotés.',
+      'Une mobilité scientifique internationale exige des informations fiables sur les politiques publiques, une évaluation réaliste des financements et une confidentialité irréprochable. Notre équipe bilingue réduit les frictions administratives et culturelles à chaque étape.',
+    ],
+    zeroFeeTitle: 'Pourquoi nos services sont gratuits pour les chercheurs',
+    zeroFeeDesc:
+      'Notre modèle économique repose sur des partenariats institutionnels clairs et transparents :',
+    zeroFeePoints: [
+      'Nous sommes mandatés par des universités, instituts de recherche et entreprises technologiques vérifiés en Chine.',
+      'Notre rémunération est prise en charge exclusivement par les structures d’accueil ou les dispositifs publics d’attraction des talents — jamais prélevée sur le salaire ou la bourse du chercheur.',
+      'Ce modèle aligne notre intérêt sur la qualité scientifique et la pérennité de chaque collaboration.',
+    ],
+    credentialsTitle: 'Qualifications & implantations (Emplacements modèles)',
+    credentialsDesc:
+      'Ces emplacements sont réservés à nos mentions légales, licences RH officielles et photographies réelles de notre équipe et nos bureaux.',
+    credentialsSlots: [
+      {
+        label: 'Entité juridique & licence officielle',
+        placeholder: '[À compléter : Raison sociale et n° de licence de services RH]',
+      },
+      {
+        label: 'Équipe de conseil & spécialistes sectoriels',
+        placeholder: '[À compléter : Profils des conseillers seniors et photos réelles]',
+      },
+      {
+        label: 'Siège social & bureaux régionaux',
+        placeholder: '[À compléter : Adresse à Hangzhou et photos réelles des locaux]',
+      },
+    ],
+    privacyTitle: 'Une confidentialité de niveau institutionnel',
+    privacyDesc:
+      'Nous protégeons vos CV, projets de recherche non publiés et démarches de mobilité avec la plus grande rigueur.',
+    privacyLink: 'Lire notre politique complète de confidentialité',
+  },
+  insightsPage: {
+    eyebrow: 'Analyses & Base de connaissances',
+    title: 'Notes de politique scientifique & Questions fréquentes',
+    lead:
+      'Des repères clairs sur les financements de recherche en Chine, les critères de sélection et l’installation internationale.',
+    articlesTitle: 'Notes récentes (Modèles)',
+    articles: [
+      {
+        category: 'Guide politique',
+        date: 'Note 2026',
+        title: 'Comprendre l’architecture des programmes de talents en Chine : national vs provincial',
+        summary:
+          'Synthèse des critères d’éligibilité, enveloppes de financement et calendriers de sélection pour les docteurs et experts R&D.',
+        tag: 'Article modèle — Contenu à compléter',
+      },
+      {
+        category: 'Carrière',
+        date: 'Note 2026',
+        title: 'Université de recherche ou centre R&D industriel : choisir sa structure d’accueil',
+        summary:
+          'Comparaison de l’autonomie académique, des ressources de valorisation et des conditions de rémunération.',
+        tag: 'Article modèle — Contenu à compléter',
+      },
+      {
+        category: 'Mobilité',
+        date: 'Note 2026',
+        title: 'Visa R, fonds de démarrage et installation familiale : liste de contrôle pratique',
+        summary:
+          'Les principales étapes administratives à anticiper après l’acceptation d’une offre dans le delta du Yangtsé.',
+        tag: 'Article modèle — Contenu à compléter',
+      },
+    ],
+    faqTitle: 'Questions fréquentes',
+    faqDesc: 'Réponses directes sur l’éligibilité, la gratuité, la confidentialité et les modes de collaboration.',
+    faqs: [
+      {
+        q: 'Qui est éligible aux programmes chinois pour talents internationaux ?',
+        a: 'Les programmes ciblent principalement les titulaires d’un doctorat d’une université internationale reconnue, les post-doctorants, les enseignants-chercheurs ainsi que les ingénieurs R&D seniors disposant de publications, brevets ou réalisations industrielles majeures.',
+      },
+      {
+        q: 'Est-il nécessaire de parler chinois pour rejoindre un laboratoire ou un centre R&D ?',
+        a: 'Pas nécessairement. Les grandes universités de recherche, laboratoires nationaux (comme Zhejiang Lab) et centres R&D internationaux travaillent couramment en anglais, tandis que notre équipe gère l’accompagnement bilingue pour les démarches administratives.',
+      },
+      {
+        q: 'Y a-t-il vraiment zéro frais pour les chercheurs ?',
+        a: 'Exactement. Les chercheurs ne paient 0 € de l’évaluation initiale jusqu’à l’installation. Nos honoraires sont intégralement pris en charge par les institutions d’accueil partenaires.',
+      },
+      {
+        q: 'Puis-je explorer des opportunités de manière strictement confidentielle ?',
+        a: 'Oui. Votre demande et votre CV restent strictement internes et ne sont jamais transmis à un établissement tiers sans votre autorisation écrite explicite.',
+      },
+      {
+        q: 'Quelles disciplines sont actuellement les plus recherchées ?',
+        a: 'Si toutes les grandes disciplines scientifiques sont accompagnées, la demande est particulièrement forte en Intelligence Artificielle, Semi-conducteurs, Biomédecine, Nouvelles énergies, Matériaux avancés et Industrie de pointe.',
+      },
+      {
+        q: 'Sous quel délai recevrai-je mon évaluation d’éligibilité ?',
+        a: 'Après envoi du formulaire court (ou d’un message WhatsApp), un conseiller dédié examine votre profil et vous répond sous 2 jours ouvrés.',
+      },
+    ],
+  },
+  contactPage: {
+    eyebrow: 'Consultation confidentielle',
+    title: 'Évaluation gratuite d’éligibilité & Contact direct',
+    lead:
+      'Partagez votre parcours scientifique en deux minutes. Un conseiller senior vous répondra sous 48 heures avec une première orientation sur les programmes et structures adaptés.',
+    securityBanner:
+      'Confidentialité prioritaire : aucun passeport, pièce d’identité ou diplôme n’est demandé à ce stade. Le dépôt de CV est facultatif et strictement confidentiel.',
+    form: {
+      title: 'Demander votre évaluation gratuite',
+      subtitle: 'Les champs suivis de * sont obligatoires. Service 100 % gratuit pour les chercheurs.',
+      nameLabel: 'Nom complet *',
+      namePlaceholder: 'Dr Camille Laurent',
+      emailLabel: 'Adresse e-mail *',
+      emailPlaceholder: 'camille.laurent@universite.fr',
+      whatsappLabel: 'WhatsApp / Téléphone (Facultatif)',
+      whatsappPlaceholder: '+33 / +41 / +1 ...',
+      countryLabel: 'Pays / Région actuel(le) *',
+      countryPlaceholder: 'ex. France, Suisse, Canada, Allemagne',
+      degreeLabel: 'Diplôme le plus élevé / Titre actuel *',
+      degreeOptions: [
+        'Doctorat (PhD)',
+        'Chercheur post-doctoral',
+        'Maître de conférences / Professeur',
+        'Ingénieur R&D senior / Directeur scientifique',
+        'Autre spécialiste de haut niveau',
+      ],
+      fieldLabel: 'Discipline de recherche / Secteur *',
+      fieldPlaceholder: 'ex. IA & Semi-conducteurs, Biomédecine, Matériaux',
+      modeLabel: 'Format de collaboration souhaité *',
+      modeOptions: [
+        'Ouvert au temps plein et au format flexible',
+        'Installation à temps plein',
+        'Collaboration flexible / Professeur invité / R&D conjointe',
+      ],
+      cvLabel: 'CV académique ou professionnel (Facultatif)',
+      cvHint: 'PDF, DOC ou DOCX jusqu’à 5 Mo. Jamais partagé sans votre accord.',
+      cvTooLargeError: 'Votre fichier CV dépasse la limite de 5 Mo. Veuillez importer un fichier PDF, DOC ou DOCX plus léger.',
+      notesLabel: 'Résumé de vos travaux ou questions (Facultatif)',
+      notesPlaceholder: 'Publications clés, brevets, préférences géographiques ou questions spécifiques...',
+      privacyConsentPrefix: 'J’accepte la ',
+      privacyConsentLink: 'Politique de confidentialité',
+      privacyConsentSuffix: ' et j’autorise Guicai Global Talent Solutions à étudier ma demande de façon confidentielle.',
+      submitBtn: 'Envoyer ma demande confidentielle',
+      submittingBtn: 'Envoi en cours...',
+      successTitle: 'Demande d’évaluation bien reçue',
+      successDesc:
+        'Merci. Notre équipe de conseil étudie votre profil et vous répondra par e-mail ou WhatsApp sous 2 jours ouvrés.',
+      errorTitle: 'Information d’envoi',
+      errorFallback:
+        'Le service de formulaire automatique est momentanément indisponible. Vous pouvez écrire directement à contact@guicaitalent.com ou nous contacter sur WhatsApp.',
+    },
+    direct: {
+      title: 'Canaux directs',
+      desc: 'Vous préférez un échange direct avant de remplir le formulaire ? Contactez notre bureau international.',
+      emailLabel: 'E-mail officiel',
+      phoneLabel: 'Téléphone conseil',
+      locationLabel: 'Siège',
+      whatsappTitle: 'Consultation directe sur WhatsApp',
+      whatsappDesc: 'Scannez le QR code sur ordinateur ou cliquez ci-dessous sur mobile pour démarrer la discussion.',
+      whatsappMobileBtn: 'Ouvrir WhatsApp',
+      wecomTitle: 'WeCom (WeChat Entreprise)',
+      wecomDesc: 'Scannez avec WeChat ou WeCom pour échanger directement avec notre bureau conseil vérifié.',
+    },
+  },
+  privacyPage: {
+    eyebrow: 'Gouvernance & Confidentialité',
+    title: 'Politique de confidentialité et protection des données',
+    updated: 'Date d’entrée en vigueur : novembre 2026 · Entité : Guicai Global Talent Solutions',
+    intro:
+      'Chez Guicai Global Talent Solutions, la confidentialité est au cœur de chaque relation avec les chercheurs. La présente politique détaille la manière dont nous collectons, protégeons, utilisons et supprimons les informations transmises via www.guicaitalent.com, en cohérence avec les standards internationaux (notamment le RGPD).',
+    sections: [
+      {
+        heading: '1. Responsable du traitement & Contact dédié',
+        body: [
+          'Ce site est exploité par Guicai Global Talent Solutions (Hangzhou, Zhejiang, Chine). Pour toute question relative à vos données personnelles ou demande de suppression, écrivez directement à notre bureau dédié : contact@guicaitalent.com.',
+        ],
+      },
+      {
+        heading: '2. Principe de minimisation des données',
+        body: [
+          'Lors d’une demande d’évaluation initiale, nous collectons uniquement les données strictement nécessaires : nom, adresse e-mail, numéro WhatsApp/téléphone facultatif, pays actuel, titre académique, discipline, format souhaité, notes facultatives et CV facultatif.',
+          'Nous ne demandons jamais de copie de passeport, de pièce d’identité nationale, de coordonnées bancaires ou de diplômes via les formulaires publics du site.',
+        ],
+      },
+      {
+        heading: '3. Finalité et base légale du traitement',
+        body: [
+          'Vos informations sont traitées exclusivement sur la base de votre consentement explicite afin d’évaluer votre éligibilité aux programmes de talents en Chine et d’échanger avec vous sur des institutions d’accueil pertinentes.',
+          'Nous n’utilisons jamais les données des chercheurs à des fins de profilage publicitaire ou de prospection commerciale tierce.',
+        ],
+      },
+      {
+        heading: '4. Confidentialité exécutive & non-divulgation stricte',
+        body: [
+          'Nous ne vendons, ne louons ni ne cédons jamais vos données. L’accès aux CV est strictement limité à nos conseillers internes soumis à une obligation de confidentialité.',
+          'Aucune université, aucun laboratoire ni aucune entreprise ne reçoit votre identité ou votre CV sans votre autorisation écrite préalable pour une opportunité précise.',
+        ],
+      },
+      {
+        heading: '5. Sécurité technique des transmissions',
+        body: [
+          'Toutes les soumissions sur www.guicaitalent.com sont chiffrées en transit via HTTPS/TLS sur l’infrastructure mondiale Cloudflare et acheminées directement vers notre messagerie institutionnelle (contact@guicaitalent.com) sans stockage dans une base de données publique.',
+        ],
+      },
+      {
+        heading: '6. Durée de conservation & droits (RGPD)',
+        body: [
+          'Vos données ne sont conservées que le temps nécessaire à votre consultation. Vous pouvez à tout moment demander l’accès, la rectification ou la suppression définitive de votre dossier et de votre CV.',
+          'Pour exercer ces droits, envoyez un e-mail à contact@guicaitalent.com avec l’objet « Demande de suppression de données ».',
+        ],
+      },
+      {
+        heading: '7. Cookies & absence de traçage publicitaire',
+        body: [
+          'Ce site ne déploie aucun cookie publicitaire tiers ni traceur comportemental intersites.',
+        ],
+      },
+      {
+        heading: '8. Mises à jour de la politique',
+        body: [
+          'Nous pouvons actualiser cette politique afin de refléter toute évolution réglementaire. La date d’entrée en vigueur figurant en haut de page indique la dernière version applicable.',
+        ],
+      },
+    ],
+  },
+};

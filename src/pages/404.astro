@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  locale="en"
+  route=""
+  title="Page Not Found | Guicai Global Talent Solutions"
+  description="The page you requested could not be found."
+>
+  <section class="py-28 bg-surface-50">
+    <div class="max-w-xl mx-auto px-4 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">404</p>
+      <h1 class="mt-3 font-editorial text-4xl font-medium text-navy-950">Page Not Found</h1>
+      <p class="mt-4 text-sm sm:text-base text-ink-700 leading-relaxed">
+        The page you are looking for may have been moved or does not exist.
+      </p>
+      <div class="mt-8 flex items-center justify-center gap-3">
+        <a
+          href="/"
+          class="px-5 py-3 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition-colors"
+        >
+          Back to Home (EN)
+        </a>
+        <a
+          href="/fr"
+          class="px-4 py-3 rounded-lg border border-border-200 bg-white hover:bg-navy-50 text-navy-900 text-sm font-semibold transition-colors"
+        >
+          FR
+        </a>
+        <a
+          href="/zh"
+          class="px-4 py-3 rounded-lg border border-border-200 bg-white hover:bg-navy-50 text-navy-900 text-sm font-semibold transition-colors"
+        >
+          中文
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

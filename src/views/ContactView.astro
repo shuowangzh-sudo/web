@@ -1,0 +1,429 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getDictionary, getLocalizedPath, type Locale } from '../i18n';
+import { SITE_CONFIG } from '../data/site';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+const c = t.contactPage;
+const f = c.form;
+---
+
+<BaseLayout
+  locale={locale}
+  route="contact"
+  title={t.meta.contactTitle}
+  description={t.meta.contactDesc}
+>
+  <!-- Page Header -->
+  <section class="bg-surface-50 bg-editorial-grid border-b border-border-200 py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
+          {c.eyebrow}
+        </p>
+        <h1 class="mt-3 font-editorial text-4xl sm:text-5xl font-medium text-navy-950 leading-tight">
+          {c.title}
+        </h1>
+        <p class="mt-5 text-base sm:text-lg text-ink-700 leading-relaxed">
+          {c.lead}
+        </p>
+        <div class="mt-6 inline-flex items-start gap-2.5 p-4 rounded-xl bg-teal-50 border border-teal-600/20 text-sm text-teal-700">
+          <svg class="w-5 h-5 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <span>{c.securityBanner}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content: Form + Direct Channels -->
+  <section class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left: Low-Friction Eligibility Assessment Form -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-border-200 p-6 sm:p-8 lg:p-10 shadow-xs">
+          <h2 class="font-editorial text-2xl sm:text-3xl font-medium text-navy-950">
+            {f.title}
+          </h2>
+          <p class="mt-1.5 text-sm text-ink-500">
+            {f.subtitle}
+          </p>
+
+          <form
+            id="assessment-form"
+            action={SITE_CONFIG.assessmentEndpoint}
+            method="POST"
+            enctype="multipart/form-data"
+            data-submitting-label={f.submittingBtn}
+            data-submit-label={f.submitBtn}
+            data-error-fallback={f.errorFallback}
+            data-cv-size-error={f.cvTooLargeError}
+            class="mt-8 space-y-5"
+          >
+            <input type="hidden" name="locale" value={locale} />
+            <!-- Honeypot field for spam protection -->
+            <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-navy-900 mb-1.5">
+                  {f.nameLabel}
+                </label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  type="text"
+                  required
+                  placeholder={f.namePlaceholder}
+                  class="w-full px-3.5 py-3 sm:py-2.5 rounded-lg border border-border-200 bg-white text-base sm:text-sm text-ink-900 placeholder:text-ink-400 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+                />
+              </div>
+
+              <div>
+                <label for="email" class="block text-sm font-medium text-navy-900 mb-1.5">
+                  {f.emailLabel}
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder={f.emailPlaceholder}
+                  class="w-full px-3.5 py-3 sm:py-2.5 rounded-lg border border-border-200 bg-white text-base sm:text-sm text-ink-900 placeholder:text-ink-400 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="whatsapp" class="block text-sm font-medium text-navy-900 mb-1.5">
+                  {f.whatsappLabel}
+                </label>
+                <input
+                  id="whatsapp"
+                  name="whatsapp"
+                  type="text"
+                  placeholder={f.whatsappPlaceholder}
+                  class="w-full px-3.5 py-3 sm:py-2.5 rounded-lg border border-border-200 bg-white text-base sm:text-sm text-ink-900 placeholder:text-ink-400 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+                />
+              </div>
+
+              <div>
+                <label for="country" class="block text-sm font-medium text-navy-900 mb-1.5">
+                  {f.countryLabel}
+                </label>
+                <input
+                  id="country"
+                  name="country"
+                  type="text"
+                  required
+                  placeholder={f.countryPlaceholder}
+                  class="w-full px-3.5 py-3 sm:py-2.5 rounded-lg border border-border-200 bg-white text-base sm:text-sm text-ink-900 placeholder:text-ink-400 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="degree" class="block text-sm font-medium text-navy-900 mb-1.5">
+                  {f.degreeLabel}
+                </label>
+                <select
+                  id="degree"
+                  name="degree"
+                  required
+                  class="w-full px-3.5 py-2.5 rounded-lg border border-border-200 bg-white text-sm text-ink-900 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+                >
+                  {f.degreeOptions.map((opt) => (
+                    <option value={opt}>{opt}</option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label for="discipline" class="block text-sm font-medium text-navy-900 mb-1.5">
+                  {f.fieldLabel}
+                </label>
+                <input
+                  id="discipline"
+                  name="discipline"
+                  type="text"
+                  required
+                  placeholder={f.fieldPlaceholder}
+                  class="w-full px-3.5 py-3 sm:py-2.5 rounded-lg border border-border-200 bg-white text-base sm:text-sm text-ink-900 placeholder:text-ink-400 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="mode" class="block text-sm font-medium text-navy-900 mb-1.5">
+                {f.modeLabel}
+              </label>
+              <select
+                id="mode"
+                name="mode"
+                required
+                class="w-full px-3.5 py-2.5 rounded-lg border border-border-200 bg-white text-sm text-ink-900 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+              >
+                {f.modeOptions.map((opt) => (
+                  <option value={opt}>{opt}</option>
+                ))}
+              </select>
+            </div>
+
+            <div>
+              <label for="cv" class="block text-sm font-medium text-navy-900 mb-1.5">
+                {f.cvLabel}
+              </label>
+              <input
+                id="cv"
+                name="cv"
+                type="file"
+                accept=".pdf,.doc,.docx"
+                class="block w-full text-sm text-ink-700 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-navy-50 file:text-navy-900 hover:file:bg-navy-100 border border-border-200 rounded-lg p-1.5 cursor-pointer"
+              />
+              <p class="mt-1.5 text-xs text-ink-500">{f.cvHint}</p>
+            </div>
+
+            <div>
+              <label for="notes" class="block text-sm font-medium text-navy-900 mb-1.5">
+                {f.notesLabel}
+              </label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                placeholder={f.notesPlaceholder}
+                class="w-full px-3.5 py-3 sm:py-2.5 rounded-lg border border-border-200 bg-white text-base sm:text-sm text-ink-900 placeholder:text-ink-400 focus:border-navy-900 focus:ring-1 focus:ring-navy-900 transition-colors"
+              ></textarea>
+            </div>
+
+            <div class="p-4 rounded-xl bg-surface-50 border border-border-200 space-y-3">
+              <div class="flex items-start gap-2.5 text-xs text-ink-700 leading-relaxed">
+                <svg class="w-4 h-4 text-teal-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                <span>{c.securityBanner}</span>
+              </div>
+              <div class="flex items-start gap-3 pt-2 border-t border-border-200">
+                <input
+                  id="privacyConsent"
+                  name="privacyConsent"
+                  type="checkbox"
+                  required
+                  class="mt-1 h-4 w-4 rounded border-border-200 text-navy-900 focus:ring-navy-900 shrink-0"
+                />
+                <label for="privacyConsent" class="text-xs sm:text-sm text-ink-700 leading-relaxed">
+                  {f.privacyConsentPrefix}
+                  <a
+                    href={getLocalizedPath(locale, 'privacy')}
+                    class="font-semibold text-navy-900 underline underline-offset-2 hover:text-gold-600"
+                  >
+                    {f.privacyConsentLink}
+                  </a>
+                  {f.privacyConsentSuffix}
+                </label>
+              </div>
+            </div>
+
+            <!-- Feedback Banners -->
+            <div
+              id="form-success"
+              class="hidden p-4 rounded-xl bg-teal-50 border border-teal-600/30 text-teal-700"
+              role="status"
+            >
+              <p class="font-semibold text-sm">{f.successTitle}</p>
+              <p class="mt-1 text-sm leading-relaxed">{f.successDesc}</p>
+            </div>
+
+            <div
+              id="form-error"
+              class="hidden p-4 rounded-xl bg-amber-50 border border-amber-500/40 text-amber-900"
+              role="alert"
+            >
+              <p class="font-semibold text-sm">{f.errorTitle}</p>
+              <p id="form-error-text" class="mt-1 text-sm leading-relaxed">{f.errorFallback}</p>
+            </div>
+
+            <button
+              id="form-submit-btn"
+              type="submit"
+              class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-navy-900 hover:bg-navy-800 disabled:opacity-60 text-white text-sm sm:text-base font-semibold shadow-sm transition-colors cursor-pointer"
+            >
+              {f.submitBtn}
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Direct Channels & WhatsApp QR -->
+        <aside class="lg:col-span-5 space-y-6">
+          <div class="p-6 sm:p-8 rounded-2xl bg-surface-50 border border-border-200 space-y-6">
+            <div>
+              <h2 class="font-editorial text-2xl font-medium text-navy-950">
+                {c.direct.title}
+              </h2>
+              <p class="mt-2 text-sm text-ink-700 leading-relaxed">
+                {c.direct.desc}
+              </p>
+            </div>
+
+            <dl class="space-y-4 text-sm border-t border-border-200 pt-5">
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">
+                  {c.direct.emailLabel}
+                </dt>
+                <dd class="mt-1">
+                  <a
+                    href={`mailto:${SITE_CONFIG.email}`}
+                    class="font-semibold text-navy-900 hover:text-gold-600 transition-colors"
+                  >
+                    {SITE_CONFIG.email}
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">
+                  {c.direct.phoneLabel}
+                </dt>
+                <dd class="mt-1">
+                  <a
+                    href={SITE_CONFIG.phoneHref}
+                    class="font-semibold text-navy-900 hover:text-gold-600 transition-colors"
+                  >
+                    {SITE_CONFIG.phoneDisplay}
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">
+                  {c.direct.locationLabel}
+                </dt>
+                <dd class="mt-1 text-ink-700">
+                  {SITE_CONFIG.officeLocation[locale]}
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- WhatsApp & WeCom QR Cards -->
+          <div class="p-6 sm:p-8 rounded-2xl bg-navy-900 text-white space-y-6">
+            <div>
+              <h3 class="font-editorial text-2xl font-medium">
+                {c.direct.whatsappTitle}
+              </h3>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                {c.direct.whatsappDesc}
+              </p>
+              <div class="mt-5 flex flex-col items-center bg-white rounded-xl p-4">
+                <img
+                  src={SITE_CONFIG.whatsappQrImage}
+                  alt="Guicai Global Talent Solutions WhatsApp QR Code"
+                  width="200"
+                  height="200"
+                  class="w-40 h-40 object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <a
+                href={SITE_CONFIG.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-4 w-full inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition-colors"
+              >
+                <span>{c.direct.whatsappMobileBtn}</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="pt-6 border-t border-white/15">
+              <h3 class="font-editorial text-2xl font-medium">
+                {c.direct.wecomTitle}
+              </h3>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                {c.direct.wecomDesc}
+              </p>
+              <div class="mt-5 flex flex-col items-center bg-white rounded-xl p-4">
+                <img
+                  src={SITE_CONFIG.wecomQrImage}
+                  alt="Guicai Global Talent Solutions WeCom QR Code"
+                  width="200"
+                  height="200"
+                  class="w-40 h-40 object-contain"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const form = document.getElementById('assessment-form') as HTMLFormElement | null;
+  const submitBtn = document.getElementById('form-submit-btn') as HTMLButtonElement | null;
+  const successBox = document.getElementById('form-success');
+  const errorBox = document.getElementById('form-error');
+  const errorText = document.getElementById('form-error-text');
+  const cvInput = document.getElementById('cv') as HTMLInputElement | null;
+
+  form?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!submitBtn) return;
+
+    successBox?.classList.add('hidden');
+    errorBox?.classList.add('hidden');
+
+    // Client-side CV size guard (5 MB)
+    const file = cvInput?.files?.[0];
+    if (file && file.size > 5 * 1024 * 1024) {
+      if (errorText) {
+        errorText.textContent =
+          form.dataset.cvSizeError || 'File exceeds 5 MB limit. Please upload a smaller PDF/DOCX file.';
+      }
+      errorBox?.classList.remove('hidden');
+      return;
+    }
+
+    const submittingLabel = form.dataset.submittingLabel || 'Submitting...';
+    const submitLabel = form.dataset.submitLabel || 'Submit';
+    const fallbackError = form.dataset.errorFallback || 'Submission error.';
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = submittingLabel;
+
+    try {
+      const formData = new FormData(form);
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: formData,
+      });
+
+      if (response.ok) {
+        form.reset();
+        successBox?.classList.remove('hidden');
+      } else {
+        const payload = await response.json().catch(() => null);
+        if (errorText) {
+          errorText.textContent = payload?.error || fallbackError;
+        }
+        errorBox?.classList.remove('hidden');
+      }
+    } catch {
+      if (errorText) errorText.textContent = fallbackError;
+      errorBox?.classList.remove('hidden');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = submitLabel;
+    }
+  });
+</script>

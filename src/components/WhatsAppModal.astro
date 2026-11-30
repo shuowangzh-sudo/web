@@ -1,0 +1,142 @@
+---
+import { getDictionary, type Locale } from '../i18n';
+import { SITE_CONFIG } from '../data/site';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<!-- WhatsApp QR Modal -->
+<dialog
+  id="whatsapp-qr-modal"
+  class="backdrop:bg-navy-950/60 backdrop:backdrop-blur-xs rounded-2xl p-0 max-w-md w-[calc(100%-2rem)] m-auto border border-border-200 shadow-2xl bg-white text-ink-900"
+>
+  <div class="p-6 sm:p-8">
+    <div class="flex items-start justify-between gap-4">
+      <div>
+        <h3 class="font-editorial text-2xl font-medium text-navy-900">
+          {t.whatsappModal.title}
+        </h3>
+        <p class="mt-1.5 text-sm text-ink-500 leading-relaxed">
+          {t.whatsappModal.subtitle}
+        </p>
+      </div>
+      <button
+        type="button"
+        id="whatsapp-modal-close"
+        aria-label={t.whatsappModal.close}
+        class="p-1.5 rounded-lg text-ink-400 hover:text-navy-900 hover:bg-surface-100 transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mt-6 flex flex-col items-center">
+      <div class="p-3 bg-surface-50 border border-border-200 rounded-xl">
+        <img
+          src={SITE_CONFIG.whatsappQrImage}
+          alt="Guicai Global Talent Solutions WhatsApp QR Code"
+          width="220"
+          height="220"
+          class="w-52 h-52 object-contain rounded-lg"
+          loading="lazy"
+        />
+      </div>
+
+      <a
+        href={SITE_CONFIG.whatsappUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-5 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition-colors"
+      >
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+        </svg>
+        <span>{t.whatsappModal.mobileBtn}</span>
+      </a>
+
+      <p class="mt-4 text-xs text-center text-ink-500 leading-relaxed">
+        {t.whatsappModal.note}
+      </p>
+    </div>
+  </div>
+</dialog>
+
+<!-- WeCom (Enterprise WeChat) QR Modal -->
+<dialog
+  id="wecom-qr-modal"
+  class="backdrop:bg-navy-950/60 backdrop:backdrop-blur-xs rounded-2xl p-0 max-w-md w-[calc(100%-2rem)] m-auto border border-border-200 shadow-2xl bg-white text-ink-900"
+>
+  <div class="p-6 sm:p-8">
+    <div class="flex items-start justify-between gap-4">
+      <div>
+        <h3 class="font-editorial text-2xl font-medium text-navy-900">
+          {t.wecomModal.title}
+        </h3>
+        <p class="mt-1.5 text-sm text-ink-500 leading-relaxed">
+          {t.wecomModal.subtitle}
+        </p>
+      </div>
+      <button
+        type="button"
+        id="wecom-modal-close"
+        aria-label={t.wecomModal.close}
+        class="p-1.5 rounded-lg text-ink-400 hover:text-navy-900 hover:bg-surface-100 transition-colors cursor-pointer"
+      >
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mt-6 flex flex-col items-center">
+      <div class="p-3 bg-surface-50 border border-border-200 rounded-xl">
+        <img
+          src={SITE_CONFIG.wecomQrImage}
+          alt="Guicai Global Talent Solutions WeCom QR Code"
+          width="220"
+          height="220"
+          class="w-52 h-52 object-contain rounded-lg"
+          loading="lazy"
+        />
+      </div>
+
+      <p class="mt-5 text-xs text-center text-ink-500 leading-relaxed">
+        {t.wecomModal.note}
+      </p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  function bindDialogModal(modalId: string, closeBtnId: string, triggerSelector: string) {
+    const modal = document.getElementById(modalId) as HTMLDialogElement | null;
+    const closeBtn = document.getElementById(closeBtnId);
+    const triggers = document.querySelectorAll(triggerSelector);
+
+    triggers.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        modal?.showModal();
+      });
+    });
+
+    closeBtn?.addEventListener('click', () => {
+      modal?.close();
+    });
+
+    modal?.addEventListener('click', (event) => {
+      if (event.target === modal) {
+        modal.close();
+      }
+    });
+  }
+
+  bindDialogModal('whatsapp-qr-modal', 'whatsapp-modal-close', '[data-whatsapp-trigger]');
+  bindDialogModal('wecom-qr-modal', 'wecom-modal-close', '[data-wecom-trigger]');
+</script>
