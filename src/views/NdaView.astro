@@ -139,6 +139,12 @@ const nda = NDA_CONTENT[locale];
               <h2 class="font-editorial text-lg sm:text-xl font-semibold text-navy-950">
                 {clause.title}
               </h2>
+              {clause.fillInLabel && (
+                <div class="p-3.5 rounded-lg bg-surface-50 border border-border-200 flex items-end gap-2 text-xs sm:text-sm text-navy-900">
+                  <span class="font-semibold shrink-0">{clause.fillInLabel}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-4"></span>
+                </div>
+              )}
               {clause.paragraphs.map((p) => (
                 <p class="text-sm text-ink-700 leading-relaxed">
                   {p}

@@ -1,5 +1,11 @@
 import type { Locale } from '../i18n/config';
 
+export interface NdaClause {
+  title: string;
+  paragraphs: string[];
+  fillInLabel?: string;
+}
+
 export interface NdaContent {
   metaTitle: string;
   metaDesc: string;
@@ -19,10 +25,7 @@ export interface NdaContent {
     date: string;
   };
   preamble: string;
-  clauses: Array<{
-    title: string;
-    paragraphs: string[];
-  }>;
+  clauses: NdaClause[];
   signatureTitle: string;
   signatureIntro: string;
   sigPartyA: {
@@ -43,13 +46,13 @@ export interface NdaContent {
 
 export const NDA_CONTENT: Record<Locale, NdaContent> = {
   en: {
-    metaTitle: 'Mutual Non-Disclosure Agreement (NDA) | Guicai Global Talent Solutions',
-    metaDesc: 'Standard Mutual Non-Disclosure Agreement for international scholar eligibility assessment and confidential advisory.',
+    metaTitle: 'Mutual Non-Disclosure & Exclusive Application Agreement | Guicai Global Talent Solutions',
+    metaDesc: 'Standard Mutual Non-Disclosure & Exclusive Application Agreement for international scholar eligibility assessment and talent program filing.',
     toolbarNote: 'Confidential Direct Link · Optimized for A4 Printing & PDF Export',
     printBtn: 'Print / Save as PDF',
     docCategory: 'CONFIDENTIAL LEGAL AGREEMENT',
-    docTitle: 'Mutual Non-Disclosure Agreement (NDA)',
-    docSubtitle: 'For High-Level Talent Eligibility Assessment & Confidential Advisory',
+    docTitle: 'Mutual Non-Disclosure & Exclusive Application Agreement',
+    docSubtitle: 'For High-Level Talent Eligibility Assessment, Advisory & Exclusive Program Filing',
     partiesTitle: 'Contracting Parties',
     partyALabel: 'Party A (Advisory Firm)',
     partyAName: 'Guicai Global Talent Solutions',
@@ -61,7 +64,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       date: 'Effective Date',
     },
     preamble:
-      'In connection with the preliminary eligibility evaluation, talent program advisory, and potential host-institution matching between Party A and Party B (each a "Party" and collectively the "Parties"), both Parties agree to protect all confidential information exchanged under the following binding terms:',
+      'In connection with the preliminary eligibility evaluation, talent program advisory, and exclusive application filing between Party A and Party B (each a "Party" and collectively the "Parties"), both Parties agree to the following binding confidentiality and exclusive authorization terms:',
     clauses: [
       {
         title: '1. Definition of Confidential Information',
@@ -99,14 +102,23 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         ],
       },
       {
-        title: '6. Entire Understanding & Execution',
+        title: '6. Exclusive Application Authorization',
+        fillInLabel: 'Application Batch / Target Program',
         paragraphs: [
-          'This Agreement represents the complete confidentiality understanding between the Parties for the advisory phase and may be executed in electronic or PDF counterparts, each of which constitutes a valid original. This Agreement does not obligate either Party to enter into any employment or project contract.',
+          'Sole Authorization: Party B hereby designates and authorizes Party A (Guicai Global Talent Solutions) as Party B’s sole and exclusive advisory and application service agency for the high-level talent program and batch specified above.',
+          'Prohibition of Duplicate Submissions: During the exclusivity period—commencing on the Effective Date and continuing until the official publication of final review results for the specified batch (or until earlier mutual written termination)—Party B undertakes not to submit duplicate application materials for the same program through any other agency, intermediary, third party, or independently, so as to avoid triggering official deduplication checks that could invalidate eligibility.',
+          'Representation of Authenticity: Party B represents and warrants that all submitted academic degrees, documentation of 3+ years of post-PhD professional or research experience, and scientific/R&D achievements are genuine, accurate, and legally verifiable.',
+        ],
+      },
+      {
+        title: '7. Entire Understanding & Execution',
+        paragraphs: [
+          'This Agreement represents the complete confidentiality and exclusive-application understanding between the Parties for the specified advisory phase and may be executed in electronic or PDF counterparts, each of which constitutes a valid original. This Agreement does not obligate either Party to enter into any employment or commercial contract.',
         ],
       },
     ],
     signatureTitle: 'Execution & Signatures',
-    signatureIntro: 'IN WITNESS WHEREOF, the Parties have executed this Mutual Non-Disclosure Agreement as of the date set forth below.',
+    signatureIntro: 'IN WITNESS WHEREOF, the Parties have executed this Mutual Non-Disclosure & Exclusive Application Agreement as of the date set forth below.',
     sigPartyA: {
       heading: 'Party A: Guicai Global Talent Solutions',
       entity: 'Hangzhou Guicai Digital Technology Co., Ltd.',
@@ -124,13 +136,13 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
   },
 
   fr: {
-    metaTitle: 'Accord de Confidentialité Mutuel (NDA) | Guicai Global Talent Solutions',
-    metaDesc: 'Accord de confidentialité mutuel standard pour l’évaluation préliminaire et le conseil aux chercheurs internationaux.',
+    metaTitle: 'Accord de Confidentialité Mutuelle et de Candidature Exclusive | Guicai Global Talent Solutions',
+    metaDesc: 'Accord de confidentialité mutuelle et de mandat exclusif de candidature pour les chercheurs internationaux.',
     toolbarNote: 'Lien direct confidentiel · Optimisé pour l’impression A4 et l’export PDF',
     printBtn: 'Imprimer / Enregistrer en PDF',
     docCategory: 'ACCORD JURIDIQUE CONFIDENTIEL',
-    docTitle: 'Accord de Confidentialité Mutuel (NDA)',
-    docSubtitle: 'Évaluation d’éligibilité des talents scientifiques & Conseil confidentiel',
+    docTitle: 'Accord de Confidentialité Mutuelle et de Candidature Exclusive',
+    docSubtitle: 'Évaluation d’éligibilité des talents scientifiques, conseil & candidature exclusive',
     partiesTitle: 'Parties contractantes',
     partyALabel: 'Partie A (Cabinet de conseil)',
     partyAName: 'Guicai Global Talent Solutions',
@@ -142,7 +154,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       date: 'Date d’effet',
     },
     preamble:
-      'Dans le cadre de l’évaluation préliminaire d’éligibilité, du conseil relatif aux programmes de talents et d’une éventuelle mise en relation avec des institutions d’accueil entre la Partie A et la Partie B (chacune une « Partie » et ensemble les « Parties »), les Parties conviennent de protéger toutes les informations confidentielles échangées selon les termes suivants :',
+      'Dans le cadre de l’évaluation préliminaire d’éligibilité, du conseil relatif aux programmes de talents et du dépôt exclusif de candidature entre la Partie A et la Partie B (chacune une « Partie » et ensemble les « Parties »), les Parties conviennent des engagements contraignants suivants :',
     clauses: [
       {
         title: '1. Définition des informations confidentielles',
@@ -180,14 +192,23 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         ],
       },
       {
-        title: '6. Intégralité et signature',
+        title: '6. Autorisation de candidature exclusive',
+        fillInLabel: 'Session de candidature / Programme visé',
         paragraphs: [
-          'Le présent Accord constitue l’intégralité de l’engagement de confidentialité entre les Parties pour la phase de conseil et peut être signé sous forme électronique ou PDF. Il n’emporte aucune obligation pour l’une ou l’autre Partie de conclure un contrat de travail ou de projet.',
+          'Mandat exclusif : La Partie B désigne et autorise la Partie A (Guicai Global Talent Solutions) en qualité de seul et unique cabinet de conseil mandaté pour le dépôt de sa candidature au programme de talents de haut niveau et à la session indiqués ci-dessus.',
+          'Interdiction de double dépôt : Pendant la période d’exclusivité — courant de la date de signature jusqu’à la publication officielle des résultats d’évaluation de ladite session (ou résiliation écrite mutuelle) — la Partie B s’engage à ne pas soumettre de dossier en double pour le même programme via un autre intermédiaire, un tiers ou à titre individuel, afin d’éviter tout contrôle anti-doublon entraînant l’invalidation de la candidature.',
+          'Garantie d’authenticité des justificatifs : La Partie B certifie l’exactitude et l’authenticité de ses diplômes, de ses justificatifs d’au moins 3 ans d’expérience post-doctorale ainsi que de l’ensemble de ses réalisations scientifiques et R&D.',
+        ],
+      },
+      {
+        title: '7. Intégralité et signature',
+        paragraphs: [
+          'Le présent Accord constitue l’intégralité de l’engagement de confidentialité et d’exclusivité de candidature entre les Parties pour la phase considérée et peut être signé sous forme électronique ou PDF. Il n’emporte aucune obligation de conclure un contrat de travail ou de projet.',
         ],
       },
     ],
     signatureTitle: 'Signatures et cachet',
-    signatureIntro: 'EN FOI DE QUOI, les Parties ont signé le présent Accord de Confidentialité Mutuel à la date indiquée ci-dessous.',
+    signatureIntro: 'EN FOI DE QUOI, les Parties ont signé le présent Accord de Confidentialité Mutuelle et de Candidature Exclusive à la date indiquée ci-dessous.',
     sigPartyA: {
       heading: 'Partie A : Guicai Global Talent Solutions',
       entity: 'Hangzhou Guicai Digital Technology Co., Ltd.',
@@ -205,13 +226,13 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
   },
 
   zh: {
-    metaTitle: '双向保密协议（Mutual NDA） | Guicai Global Talent Solutions',
-    metaDesc: '适用于海外高层次人才初评与申报沟通的标准双向保密协议（支持一键打印 / 另存为 PDF）。',
+    metaTitle: '双向保密及排他申报授权协议 | Guicai Global Talent Solutions',
+    metaDesc: '适用于海外高层次人才初评、保密沟通与独家委托申报的标准协议（支持一键打印 / 另存为 PDF）。',
     toolbarNote: '顾问专用保密直链 · 已适配标准 A4 排版打印与 PDF 导出',
     printBtn: '打印 / 另存为 PDF',
-    docCategory: '保密法律协议',
-    docTitle: '双向保密协议（Mutual NDA）',
-    docSubtitle: '适用于海外高层次人才资格初评与申报咨询沟通',
+    docCategory: '保密与授权法律协议',
+    docTitle: '双向保密及排他申报授权协议',
+    docSubtitle: '适用于海外高层次人才资格初评、保密沟通与独家委托申报',
     partiesTitle: '缔约双方信息',
     partyALabel: '甲方（顾问机构）',
     partyAName: 'Guicai Global Talent Solutions（归才国际）',
@@ -223,12 +244,12 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       date: '签署日期',
     },
     preamble:
-      '鉴于甲方与乙方（单称“一方”，合称“双方”）拟就高层次人才项目资格初评、申报咨询及潜在依托单位对接事宜开展沟通，双方本着平等、诚信、严格保密的原则，就沟通过程中涉及的保密信息达成如下具有约束力的条款：',
+      '鉴于甲方与乙方（单称“一方”，合称“双方”）拟就高层次人才项目资格初评、申报咨询及独家委托申报事宜开展合作，双方本着平等、诚信、严格保密的原则，达成如下具有法律约束力的条款：',
     clauses: [
       {
         title: '第一条 保密信息定义',
         paragraphs: [
-          '本协议所称“保密信息”，是指任何一方在沟通、评估及咨询过程中，以书面、电子或口头形式向另一方披露的一切非公开材料、数据及信息。',
+          '本协议所称“保密信息”，是指任何一方在沟通、评估及申报过程中，以书面、电子或口头形式向另一方披露的一切非公开材料、数据及信息。',
           '就乙方（候选人/学者）而言，包括但不限于个人简历（CV）、未公开科研成果、专利细节与技术方案、商业或研究计划书，以及身份与学历学位证明文件。',
           '就甲方（归才国际）而言，包括但不限于高层次人才项目申报策略、内部政策研判分析及非公开的依托企业研发需求信息。',
         ],
@@ -261,9 +282,18 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
         ],
       },
       {
-        title: '第六条 协议生效与签署说明',
+        title: '第六条 排他申报授权',
+        fillInLabel: '申报批次 / 目标项目',
         paragraphs: [
-          '本协议构成双方在咨询评估阶段就保密事宜达成的完整合意，支持电子签章或打印签署扫描件，均具同等效力。本协议的签署不构成任何一方必须签订聘用合同或项目合作协议的义务。',
+          '唯一委托授权：乙方正式授权甲方（Guicai Global Talent Solutions / 归才国际）作为乙方上述批次高层次人才项目申报的唯一独家委托服务机构。',
+          '禁止重复申报：在排他有效期内（自本协议签署之日起至本批次项目评审结果正式公布之日止，或经双方书面协商解除本协议之日止），乙方承诺不通过任何其他中介机构、第三方或自行重复提交同一项目的申报材料，以免触发官方系统查重机制导致申报资格作废。',
+          '材料真实性承诺：乙方保证其向甲方提供的学历学位证明、博士毕业满 3 年及以上的工作/科研年限证明以及所有科研成果均真实、准确、有效。',
+        ],
+      },
+      {
+        title: '第七条 协议生效与签署说明',
+        paragraphs: [
+          '本协议构成双方在评估与申报阶段就保密及排他授权事宜达成的完整合意，支持电子签章或打印签署扫描件，均具同等效力。本协议的签署不构成任何一方必须签订聘用合同或项目合作协议的义务。',
         ],
       },
     ],
@@ -282,6 +312,6 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
       nameLabel: '正楷姓名',
       dateLabel: '日期',
     },
-    footerNote: 'Guicai Global Talent Solutions（杭州归才数字科技有限公司） · 保密咨询文件 · contact@guicaitalent.com',
+    footerNote: 'Guicai Global Talent Solutions（杭州归才数字科技有限公司） · 保密与排他授权文件 · contact@guicaitalent.com',
   },
 };
