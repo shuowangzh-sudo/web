@@ -407,9 +407,9 @@ export const fr: Dictionary = {
       cvTooLargeError: 'Votre fichier CV dépasse la limite de 5 Mo. Veuillez importer un fichier PDF, DOC ou DOCX plus léger.',
       notesLabel: 'Résumé de vos travaux ou questions (Facultatif)',
       notesPlaceholder: 'Publications clés, brevets, préférences géographiques ou questions spécifiques...',
-      privacyConsentPrefix: 'J’accepte la ',
-      privacyConsentLink: 'Politique de confidentialité',
-      privacyConsentSuffix: ' et j’autorise Guicai Global Talent Solutions à étudier ma demande de façon confidentielle.',
+      privacyConsentPrefix: 'J’ai lu et j’accepte la ',
+      privacyConsentLink: 'Politique de confidentialité et de protection des données',
+      privacyConsentSuffix: ', et j’autorise Guicai Global Talent Solutions à évaluer mon profil en toute confidentialité et à effectuer les transferts transfrontaliers nécessaires.',
       submitBtn: 'Envoyer ma demande confidentielle',
       submittingBtn: 'Envoi en cours...',
       successTitle: 'Demande d’évaluation bien reçue',
@@ -433,62 +433,66 @@ export const fr: Dictionary = {
     },
   },
   privacyPage: {
-    eyebrow: 'Gouvernance & Confidentialité',
-    title: 'Politique de confidentialité et protection des données',
-    updated: 'Date d’entrée en vigueur : novembre 2026 · Entité : Guicai Global Talent Solutions',
+    eyebrow: 'Gouvernance & Conformité internationale',
+    title: 'Politique de confidentialité et de protection des données',
+    updated: 'Entrée en vigueur et mise à jour : novembre 2026 · Applicable à www.guicaitalent.com',
     intro:
-      'Chez Guicai Global Talent Solutions, la confidentialité est au cœur de chaque relation avec les chercheurs. La présente politique détaille la manière dont nous collectons, protégeons, utilisons et supprimons les informations transmises via www.guicaitalent.com, en cohérence avec les standards internationaux (notamment le RGPD).',
+      'Guicai Global Talent Solutions s’engage à protéger la vie privée, les dossiers académiques et les données personnelles des chercheurs internationaux. La présente politique détaille la collecte, le traitement, la sécurisation et la suppression de vos données en conformité avec le RGPD (UE), la loi chinoise sur la protection des informations personnelles (PIPL), le CCPA/CPRA (Californie, États-Unis) et la LPRPDE / PIPEDA (Canada).',
     sections: [
       {
         heading: '1. Responsable du traitement & Contact dédié',
         body: [
-          'Ce site est exploité par Guicai Global Talent Solutions (Hangzhou, Zhejiang, Chine). Pour toute question relative à vos données personnelles ou demande de suppression, écrivez directement à notre bureau dédié : contact@guicaitalent.com.',
+          'Le responsable du traitement des données soumises sur ce site est Guicai Global Talent Solutions (Hangzhou, Zhejiang, Chine).',
+          'Pour toute question relative à la protection des données, retrait de consentement ou exercice de vos droits, contactez directement notre bureau dédié à l’adresse : contact@guicaitalent.com.',
         ],
       },
       {
-        heading: '2. Principe de minimisation des données',
+        heading: '2. Données collectées & Principe de minimisation',
         body: [
-          'Lors d’une demande d’évaluation initiale, nous collectons uniquement les données strictement nécessaires : nom, adresse e-mail, numéro WhatsApp/téléphone facultatif, pays actuel, titre académique, discipline, format souhaité, notes facultatives et CV facultatif.',
-          'Nous ne demandons jamais de copie de passeport, de pièce d’identité nationale, de coordonnées bancaires ou de diplômes via les formulaires publics du site.',
+          'Conformément au principe de minimisation, nous collectons uniquement les données que vous fournissez volontairement lors de l’évaluation initiale : nom, adresse e-mail, numéro WhatsApp/téléphone facultatif, pays actuel, domaine de recherche, années d’expérience post-doctorale et CV facultatif.',
+          'Aucun document d’identité sensible à l’étape initiale : nous ne collectons ni ne demandons aucune copie de passeport, pièce d’identité officielle ou diplôme lors de l’évaluation préliminaire.',
         ],
       },
       {
-        heading: '3. Finalité et base légale du traitement',
+        heading: '3. Finalités & Bases légales du traitement',
         body: [
-          'Vos informations sont traitées exclusivement sur la base de votre consentement explicite afin d’évaluer votre éligibilité aux programmes de talents en Chine et d’échanger avec vous sur des institutions d’accueil pertinentes.',
-          'Nous n’utilisons jamais les données des chercheurs à des fins de profilage publicitaire ou de prospection commerciale tierce.',
+          'Vos données sont traitées exclusivement pour l’évaluation préliminaire de votre éligibilité aux programmes de talents de haut niveau et pour nos échanges confidentiels de conseil.',
+          'Nos bases légales sont : (a) votre consentement explicite et éclairé conformément à l’article 6(1)(a) du RGPD, à la PIPL chinoise et à la PIPEDA canadienne ; et (b) l’exécution de mesures précontractuelles prises à votre demande conformément à l’article 6(1)(b) du RGPD.',
         ],
       },
       {
-        heading: '4. Confidentialité exécutive & non-divulgation stricte',
+        heading: '4. Confidentialité stricte & Absence de vente de données',
         body: [
-          'Nous ne vendons, ne louons ni ne cédons jamais vos données. L’accès aux CV est strictement limité à nos conseillers internes soumis à une obligation de confidentialité.',
-          'Aucune université, aucun laboratoire ni aucune entreprise ne reçoit votre identité ou votre CV sans votre autorisation écrite préalable pour une opportunité précise.',
+          'En pleine conformité avec le CCPA/CPRA, nous ne vendons, ne louons ni ne partageons jamais vos données personnelles à des fins de publicité comportementale inter-contextuelle.',
+          'Sans votre consentement écrit distinct et explicite (Separate Explicit Consent), nous ne divulguons jamais votre CV, votre identité ou vos coordonnées à un employeur d’accueil, un établissement partenaire ou un tiers.',
         ],
       },
       {
-        heading: '5. Sécurité technique des transmissions',
+        heading: '5. Transferts transfrontaliers & Sous-traitants techniques',
         body: [
-          'Toutes les soumissions sur www.guicaitalent.com sont chiffrées en transit via HTTPS/TLS sur l’infrastructure mondiale Cloudflare et acheminées directement vers notre messagerie institutionnelle (contact@guicaitalent.com) sans stockage dans une base de données publique.',
+          'Les formulaires transitent par des canaux chiffrés via des infrastructures cloud internationales et services d’acheminement d’e-mails (notamment Cloudflare et Resend) jusqu’à notre système interne d’évaluation. Cela peut impliquer des transferts transfrontaliers entre l’UE/l’Amérique du Nord et la Chine.',
+          'Nous protégeons ces transferts par un chiffrement de bout en bout (TLS) et une séparation stricte des accès internes, et ne les exécutons que sur la base de votre consentement explicite.',
         ],
       },
       {
-        heading: '6. Durée de conservation & droits (RGPD)',
+        heading: '6. Durée de conservation & Sécurité',
         body: [
-          'Vos données ne sont conservées que le temps nécessaire à votre consultation. Vous pouvez à tout moment demander l’accès, la rectification ou la suppression définitive de votre dossier et de votre CV.',
-          'Pour exercer ces droits, envoyez un e-mail à contact@guicaitalent.com avec l’objet « Demande de suppression de données ».',
+          'Nous ne conservons vos données que pendant la durée nécessaire à votre évaluation et à vos échanges (par défaut 12 mois maximum, sauf accord écrit de votre part pour prolonger l’accompagnement).',
+          'Les données sont protégées par un contrôle d’accès à moindre privilège et un stockage chiffré, puis supprimées définitivement à l’issue de cette période ou sur simple demande de suppression.',
         ],
       },
       {
-        heading: '7. Cookies & absence de traçage publicitaire',
+        heading: '7. Vos droits légaux (RGPD / PIPL / CCPA / PIPEDA)',
         body: [
-          'Ce site ne déploie aucun cookie publicitaire tiers ni traceur comportemental intersites.',
+          'Vous disposez des droits d’accès et d’obtention d’une copie, de rectification, d’effacement (« droit à l’oubli »), de limitation du traitement et de retrait de votre consentement à tout moment.',
+          'Non-discrimination (CCPA/CPRA) : l’exercice de vos droits n’entraîne aucune discrimination. Les résidents de l’UE/EEE ont également le droit d’introduire une réclamation auprès de leur autorité de contrôle locale (Supervisory Authority).',
+          'Toute demande adressée à contact@guicaitalent.com recevra une réponse sous 15 jours ouvrés (ou dans un délai plus court si la loi applicable l’exige).',
         ],
       },
       {
-        heading: '8. Mises à jour de la politique',
+        heading: '8. Cookies & Technologies de suivi',
         body: [
-          'Nous pouvons actualiser cette politique afin de refléter toute évolution réglementaire. La date d’entrée en vigueur figurant en haut de page indique la dernière version applicable.',
+          'Ce site utilise uniquement le stockage technique strictement nécessaire au fonctionnement de base et à la mémorisation de votre préférence linguistique. Aucun traceur publicitaire tiers intrusif n’est déployé.',
         ],
       },
     ],

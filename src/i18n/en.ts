@@ -407,9 +407,9 @@ export const en: Dictionary = {
       cvTooLargeError: 'Your CV file exceeds the 5 MB limit. Please upload a smaller PDF, DOC, or DOCX file.',
       notesLabel: 'Research Highlights or Specific Questions (Optional)',
       notesPlaceholder: 'Key publications, patents, preferred cities, or questions for our advisory desk...',
-      privacyConsentPrefix: 'I acknowledge the ',
+      privacyConsentPrefix: 'I have read and agree to the ',
       privacyConsentLink: 'Privacy & Data Protection Policy',
-      privacyConsentSuffix: ' and authorize Guicai Global Talent Solutions to review my inquiry in strict confidence.',
+      privacyConsentSuffix: ', authorizing Guicai Global Talent Solutions to evaluate my profile in strict confidence and process necessary cross-border transfers.',
       submitBtn: 'Submit Confidential Inquiry',
       submittingBtn: 'Submitting...',
       successTitle: 'Confidential Inquiry Received',
@@ -433,62 +433,66 @@ export const en: Dictionary = {
     },
   },
   privacyPage: {
-    eyebrow: 'Governance & Data Stewardship',
+    eyebrow: 'Governance & Multi-Jurisdiction Compliance',
     title: 'Privacy & Data Protection Policy',
-    updated: 'Effective Date: November 2026 · Entity: Guicai Global Talent Solutions',
+    updated: 'Effective & Updated: November 2026 · Applicable to www.guicaitalent.com',
     intro:
-      'At Guicai Global Talent Solutions, confidentiality is foundational to every scholar relationship. This Privacy & Data Protection Policy explains how we collect, safeguard, use, and delete personal and academic information submitted through www.guicaitalent.com, in alignment with international data-protection principles including the EU GDPR and U.S. privacy standards.',
+      'Guicai Global Talent Solutions ("we", "our", or "Guicai") is committed to protecting the privacy, academic records, and personal data of international scholars. This Policy explains how we collect, use, safeguard, and delete personal information in compliance with the EU General Data Protection Regulation (GDPR), the Personal Information Protection Law of China (PIPL), the California Consumer Privacy Act / California Privacy Rights Act (CCPA/CPRA), and Canada’s Personal Information Protection and Electronic Documents Act (PIPEDA).',
     sections: [
       {
-        heading: '1. Data Controller & Privacy Contact',
+        heading: '1. Data Controller & Contact Information',
         body: [
-          'This website is operated by Guicai Global Talent Solutions, headquartered in Hangzhou, Zhejiang, China. For any privacy inquiry, data access request, or deletion instruction, please contact our Data Protection Desk directly at contact@guicaitalent.com.',
+          'The data controller responsible for personal information submitted through this website is Guicai Global Talent Solutions (Hangzhou, Zhejiang, China).',
+          'For all privacy inquiries, consent withdrawals, or statutory rights requests, please contact our dedicated Privacy & Data Protection Desk at contact@guicaitalent.com.',
         ],
       },
       {
-        heading: '2. Minimal Data Collection Standard',
+        heading: '2. Information We Collect & Data Minimization',
         body: [
-          'During initial inquiry and eligibility benchmarking, we intentionally collect only the minimum information required to assess talent-program fit: your name, email address, optional WhatsApp/phone number, current country or region, academic title, research discipline, preferred collaboration mode, optional notes, and an optional CV/resume.',
-          'We explicitly do NOT request passport scans, national identification numbers, bank details, or official diploma copies through public website forms.',
+          'We strictly adhere to the data minimization principle and collect only the information you voluntarily submit for initial eligibility assessment: your name, contact email and optional WhatsApp/phone number, current region, research discipline, post-PhD experience/title, optional notes, and an optional Curriculum Vitae (CV).',
+          'No Sensitive Identity Documents at Initial Assessment: We do not collect or request passport scans, government-issued identification numbers, financial details, or official degree/diploma scans during the initial assessment stage.',
         ],
       },
       {
         heading: '3. Purpose of Processing & Lawful Basis',
         body: [
-          'We process your submitted information solely on the basis of your explicit consent and pre-engagement request, for two narrow purposes: (a) evaluating your eligibility for Chinese national, provincial, or municipal talent programs, and (b) communicating with you regarding relevant host universities, laboratories, or R&D enterprises.',
-          'We never use scholar data for automated profiling, third-party advertising, or unrelated commercial solicitations.',
+          'We process your personal information solely to evaluate eligibility for high-level talent programs and to conduct confidential advisory communications with you.',
+          'Our lawful bases for processing are: (a) your explicit, informed consent under GDPR Article 6(1)(a), China PIPL, and Canada PIPEDA; and (b) pre-contractual steps taken at your request under GDPR Article 6(1)(b). We do not use your data for automated profiling or unrelated marketing.',
         ],
       },
       {
-        heading: '4. Executive Confidentiality & Zero Unauthorized Disclosure',
+        heading: '4. Executive Confidentiality & No Sale or Sharing of Data',
         body: [
-          'We never sell, lease, or trade personal data or academic records. Access to submitted inquiries and CVs is restricted strictly to authorized internal advisors bound by confidentiality obligations.',
-          'No host university, research institute, enterprise, or government agency will ever receive your CV, name, or contact information without your explicit, prior written authorization for a specific opportunity.',
+          'In full compliance with CCPA/CPRA and international executive-search standards, we never sell, rent, or share your personal information for cross-context behavioral advertising.',
+          'Without your separate, explicit written consent for a specific opportunity, we will never disclose your CV, identity, or contact information to any host employer, university, research institute, partner institution, or third party.',
         ],
       },
       {
-        heading: '5. Technical Security & Transmission Safeguards',
+        heading: '5. Cross-Border Data Transfers & Technical Sub-Processors',
         body: [
-          'All traffic and form submissions on www.guicaitalent.com are encrypted in transit via HTTPS/TLS. Website infrastructure is served over Cloudflare’s global edge network, and form submissions are routed directly to our controlled corporate mailbox (contact@guicaitalent.com) without being stored in public databases.',
+          'Form submissions are transmitted via encrypted channels through vetted international cloud infrastructure and transactional email sub-processors (including Cloudflare and Resend) to our internal corporate review system. Because our advisory team operates in China while scholars reside globally, this process may involve cross-border transfers between the EU/EEA, North America, and China.',
+          'We safeguard all cross-border transmissions with end-to-end TLS encryption and strict internal role-based access segregation, and perform such necessary transfers strictly on the basis of your explicit consent.',
         ],
       },
       {
-        heading: '6. Data Retention & Permanent Deletion Rights',
+        heading: '6. Data Retention & Security Safeguards',
         body: [
-          'We retain inquiry records only for as long as necessary to support your active consultation or as required by applicable law. You have the right at any time to request access to, correction of, or permanent deletion of your inquiry and CV.',
-          'To exercise any of these rights, email contact@guicaitalent.com with the subject line "Data Deletion Request." Verified requests are fulfilled promptly and confirmed in writing.',
+          'We retain personal information only for as long as necessary to complete your eligibility assessment and ongoing consultation—by default for no longer than 12 months from submission, unless you provide written consent to extend your engagement.',
+          'All records are protected by least-privilege access controls and encrypted storage. Upon expiration of the retention period or receipt of a verified deletion request, your data and CV are permanently deleted.',
         ],
       },
       {
-        heading: '7. Cookies & Zero Third-Party Ad Tracking',
+        heading: '7. Your Privacy Rights (GDPR / PIPL / CCPA / PIPEDA)',
         body: [
-          'This website does not deploy third-party advertising cookies, behavioral retargeting pixels, or intrusive cross-site trackers. Essential technical headers are used solely to deliver fast, secure static pages across global regions.',
+          'Depending on your jurisdiction, you have the right to: (a) access and obtain a copy of your personal data; (b) request correction of inaccurate information; (c) request permanent deletion ("right to be forgotten"); (d) request restriction of processing; and (e) withdraw your consent at any time without affecting prior lawful processing.',
+          'Non-Discrimination (CCPA/CPRA): You will never face discrimination or adverse treatment for exercising any of your privacy rights. EU/EEA residents also have the right to lodge a complaint with their local Data Protection Supervisory Authority.',
+          'To exercise any right, email contact@guicaitalent.com. We will respond within 15 business days (or any shorter period mandated by applicable law).',
         ],
       },
       {
-        heading: '8. Policy Updates',
+        heading: '8. Cookies & Tracking Technologies',
         body: [
-          'We may update this policy periodically to reflect evolving legal requirements or operational improvements. Material updates will be reflected by the effective date posted at the top of this page.',
+          'This website uses only strictly necessary technical storage required to maintain core functionality and your language preference. We do not deploy intrusive third-party advertising cookies, behavioral trackers, or cross-site retargeting pixels.',
         ],
       },
     ],
