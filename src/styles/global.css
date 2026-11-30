@@ -71,3 +71,45 @@
 details summary::-webkit-details-marker {
   display: none;
 }
+
+/* Print / Save as PDF A4 formal document styling */
+@page {
+  size: A4;
+  margin: 16mm 18mm 18mm 18mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10.5pt;
+    line-height: 1.55;
+  }
+
+  header,
+  footer,
+  dialog,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

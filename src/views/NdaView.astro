@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { LOCALES, LOCALE_META, getLocalizedPath, type Locale } from '../i18n';
+import { NDA_CONTENT } from '../data/nda';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const nda = NDA_CONTENT[locale];
+---
+
+<BaseLayout
+  locale={locale}
+  route="nda"
+  title={nda.metaTitle}
+  description={nda.metaDesc}
+  noindex={true}
+>
+  <!-- Top Screen-Only Action Bar (hidden on print) -->
+  <div class="no-print bg-navy-900 text-white border-b border-white/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200">
+        <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+        </svg>
+        <span>{nda.toolbarNote}</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="inline-flex items-center rounded-lg bg-white/10 p-0.5 text-xs font-medium">
+          {LOCALES.map((loc) => (
+            <a
+              href={getLocalizedPath(loc, 'nda')}
+              class:list={[
+                'px-2.5 py-1.5 rounded-md transition-colors whitespace-nowrap',
+                loc === locale
+                  ? 'bg-white text-navy-900 font-semibold'
+                  : 'text-slate-200 hover:text-white',
+              ]}
+            >
+              {LOCALE_META[loc].shortLabel}
+            </a>
+          ))}
+        </div>
+
+        <button
+          type="button"
+          id="nda-print-btn"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 text-xs sm:text-sm font-semibold shadow-xs transition-colors cursor-pointer whitespace-nowrap"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          <span>{nda.printBtn}</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- A4 Formal Document Sheet -->
+  <section class="py-10 sm:py-16 bg-surface-100 print:bg-white print:py-0">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 print:px-0">
+      <article class="print-sheet bg-white rounded-2xl border border-border-200 shadow-sm p-6 sm:p-12 lg:p-14 space-y-8">
+        <!-- Letterhead -->
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-6 border-b-2 border-navy-900">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-600">
+              {nda.docCategory}
+            </p>
+            <h1 class="mt-2 font-editorial text-2xl sm:text-3xl font-semibold text-navy-950 leading-tight">
+              {nda.docTitle}
+            </h1>
+            <p class="mt-1.5 text-sm text-ink-500">
+              {nda.docSubtitle}
+            </p>
+          </div>
+          <img
+            src="/images/logo-color.svg"
+            alt="Guicai Global Talent Solutions"
+            width="150"
+            height="44"
+            class="h-10 w-auto object-contain shrink-0 self-start"
+          />
+        </div>
+
+        <!-- Contracting Parties -->
+        <div class="print-avoid-break space-y-4">
+          <h2 class="text-xs font-bold uppercase tracking-[0.14em] text-navy-900">
+            {nda.partiesTitle}
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Party A -->
+            <div class="p-5 rounded-xl bg-surface-50 border border-border-200 space-y-1.5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-ink-500">
+                {nda.partyALabel}
+              </p>
+              <p class="text-sm font-bold text-navy-950">
+                {nda.partyAName}
+              </p>
+              <p class="text-xs text-ink-700 leading-relaxed">
+                {nda.partyADetails}
+              </p>
+            </div>
+
+            <!-- Party B (Fill-in Blank Lines) -->
+            <div class="p-5 rounded-xl bg-surface-50 border border-border-200 space-y-3">
+              <p class="text-xs font-semibold uppercase tracking-wider text-ink-500">
+                {nda.partyBLabel}
+              </p>
+              <div class="space-y-2.5 text-xs text-ink-700">
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.partyBFields.name}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-4"></span>
+                </div>
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.partyBFields.idOrEmail}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-4"></span>
+                </div>
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.partyBFields.date}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-4"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preamble -->
+        <p class="text-sm text-ink-700 leading-relaxed">
+          {nda.preamble}
+        </p>
+
+        <!-- Core Clauses -->
+        <div class="space-y-6">
+          {nda.clauses.map((clause) => (
+            <section class="print-avoid-break space-y-2.5">
+              <h2 class="font-editorial text-lg sm:text-xl font-semibold text-navy-950">
+                {clause.title}
+              </h2>
+              {clause.paragraphs.map((p) => (
+                <p class="text-sm text-ink-700 leading-relaxed">
+                  {p}
+                </p>
+              ))}
+            </section>
+          ))}
+        </div>
+
+        <!-- Execution & Signatures -->
+        <div class="print-avoid-break pt-6 border-t border-border-200 space-y-6">
+          <div>
+            <h2 class="font-editorial text-lg sm:text-xl font-semibold text-navy-950">
+              {nda.signatureTitle}
+            </h2>
+            <p class="mt-1.5 text-xs sm:text-sm text-ink-700">
+              {nda.signatureIntro}
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-2">
+            <!-- Party A Signature & Seal -->
+            <div class="p-5 rounded-xl border border-border-200 space-y-5">
+              <div>
+                <p class="text-sm font-bold text-navy-950">{nda.sigPartyA.heading}</p>
+                <p class="text-xs text-ink-500 mt-0.5">{nda.sigPartyA.entity}</p>
+              </div>
+              <div class="space-y-4 text-xs text-ink-700">
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.sigPartyA.repLabel}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-5"></span>
+                </div>
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.sigPartyA.dateLabel}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-5"></span>
+                </div>
+              </div>
+              <div class="h-16 rounded-lg border border-dashed border-ink-400/60 flex items-center justify-center text-[11px] text-ink-400">
+                {nda.sigPartyA.sealNote}
+              </div>
+            </div>
+
+            <!-- Party B Signature -->
+            <div class="p-5 rounded-xl border border-border-200 space-y-5 flex flex-col justify-between">
+              <div>
+                <p class="text-sm font-bold text-navy-950">{nda.sigPartyB.heading}</p>
+              </div>
+              <div class="space-y-4 text-xs text-ink-700">
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.sigPartyB.sigLabel}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-5"></span>
+                </div>
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.sigPartyB.nameLabel}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-5"></span>
+                </div>
+                <div class="flex items-end gap-2">
+                  <span class="font-medium shrink-0">{nda.sigPartyB.dateLabel}:</span>
+                  <span class="flex-1 border-b border-ink-400 h-5"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Document Footer -->
+        <div class="pt-4 border-t border-border-200 text-center text-[11px] text-ink-400">
+          {nda.footerNote}
+        </div>
+      </article>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const printBtn = document.getElementById('nda-print-btn');
+  printBtn?.addEventListener('click', () => {
+    window.print();
+  });
+</script>

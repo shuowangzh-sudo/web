@@ -9,7 +9,7 @@ export const LOCALE_META: Record<Locale, { label: string; shortLabel: string; ht
   zh: { label: '简体中文', shortLabel: '中文', htmlLang: 'zh-CN', ogLocale: 'zh_CN' },
 };
 
-export type PageRoute = '' | 'services' | 'about' | 'insights' | 'contact' | 'privacy';
+export type PageRoute = '' | 'services' | 'about' | 'insights' | 'contact' | 'privacy' | 'nda';
 
 /**
  * Builds a clean localized path.
