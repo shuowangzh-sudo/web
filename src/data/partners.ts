@@ -62,19 +62,19 @@ export const PARTNERS: PartnerItem[] = [
     },
   },
   {
-    id: 'zjou',
+    id: 'zjut',
     category: 'academic',
-    logoUrl: '/images/partners/zjou.png',
+    logoUrl: '/images/partners/zjut.png',
     isWhiteTextPng: true,
     name: {
-      en: 'Zhejiang Ocean University',
-      fr: 'Université océanique du Zhejiang',
-      zh: '浙江海洋大学',
+      en: 'Zhejiang University of Technology',
+      fr: 'Université de technologie du Zhejiang',
+      zh: '浙江工业大学',
     },
     subtitle: {
-      en: 'Oceanography & Marine Sciences',
-      fr: 'Océanographie et sciences maritimes',
-      zh: '海洋科学与特色研究型高校',
+      en: 'Chemical Engineering, Materials & Smart Mfg.',
+      fr: 'Génie chimique, matériaux et industrie',
+      zh: '化工材料与先进制造重点研究型高校',
     },
   },
 
@@ -227,6 +227,21 @@ export const PARTNERS: PartnerItem[] = [
       en: 'Green Chemistry & Consumer Biotech',
       fr: 'Chimie verte et biotechnologies',
       zh: '绿色日化与生态科技领军集团',
+    },
+  },
+  {
+    id: 'nhu',
+    category: 'enterprise',
+    logoUrl: '/images/partners/nhu.png',
+    name: {
+      en: 'Zhejiang NHU Co., Ltd.',
+      fr: 'Zhejiang NHU Co., Ltd.',
+      zh: '浙江新和成股份',
+    },
+    subtitle: {
+      en: 'Fine Chemicals, Nutrition & New Materials',
+      fr: 'Chimie fine, nutrition et nouveaux matériaux',
+      zh: '精细化工、营养品与新材料领军上市企业',
     },
   },
   {
