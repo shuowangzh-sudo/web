@@ -20,7 +20,7 @@ interface Props {
   noindex?: boolean;
 }
 
-const { locale, route, title, description, noindex = false } = Astro.props;
+const { locale, route, title, description, noindex = true } = Astro.props;
 const meta = LOCALE_META[locale];
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || SITE_CONFIG.domain;
 const canonicalUrl = `${siteUrl}${getLocalizedPath(locale, route)}`;
@@ -36,7 +36,7 @@ const defaultAlternate = `${siteUrl}${getLocalizedPath('en', route)}`;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {noindex && <meta name="robots" content="noindex, nofollow, noarchive" />}
     <link rel="canonical" href={canonicalUrl} />
 
     <!-- Multilingual SEO hreflang tags -->

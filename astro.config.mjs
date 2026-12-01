@@ -1,6 +1,5 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://www.guicaitalent.com',
@@ -13,19 +12,6 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
-  integrations: [
-    sitemap({
-      filter: (page) => !page.includes('/nda'),
-      i18n: {
-        defaultLocale: 'en',
-        locales: {
-          en: 'en',
-          fr: 'fr',
-          zh: 'zh-CN',
-        },
-      },
-    }),
-  ],
   vite: {
     plugins: [tailwindcss()],
   },
