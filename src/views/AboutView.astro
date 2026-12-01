@@ -9,6 +9,7 @@ interface Props {
 const { locale } = Astro.props;
 const t = getDictionary(locale);
 const a = t.aboutPage;
+const showCredentialsSection = false;
 ---
 
 <BaseLayout
@@ -91,32 +92,34 @@ const a = t.aboutPage;
     </div>
   </section>
 
-  <!-- Structured Compliance & Office Placeholders -->
-  <section class="py-20 bg-surface-50 border-b border-border-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl">
-        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-navy-950">
-          {a.credentialsTitle}
-        </h2>
-        <p class="mt-3 text-base text-ink-700 leading-relaxed">
-          {a.credentialsDesc}
-        </p>
-      </div>
+  <!-- Structured Compliance & Office Placeholders (hidden until real assets are provided) -->
+  {showCredentialsSection && (
+    <section class="py-20 bg-surface-50 border-b border-border-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-navy-950">
+            {a.credentialsTitle}
+          </h2>
+          <p class="mt-3 text-base text-ink-700 leading-relaxed">
+            {a.credentialsDesc}
+          </p>
+        </div>
 
-      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-        {a.credentialsSlots.map((slot) => (
-          <div class="p-6 rounded-2xl bg-white border-2 border-dashed border-slate-300">
-            <h3 class="text-sm font-semibold text-navy-900">
-              {slot.label}
-            </h3>
-            <p class="mt-3 text-sm text-ink-500 leading-relaxed">
-              {slot.placeholder}
-            </p>
-          </div>
-        ))}
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          {a.credentialsSlots.map((slot) => (
+            <div class="p-6 rounded-2xl bg-white border-2 border-dashed border-slate-300">
+              <h3 class="text-sm font-semibold text-navy-900">
+                {slot.label}
+              </h3>
+              <p class="mt-3 text-sm text-ink-500 leading-relaxed">
+                {slot.placeholder}
+              </p>
+            </div>
+          ))}
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  )}
 
   <!-- Data Security Callout -->
   <section class="py-16 bg-white">
