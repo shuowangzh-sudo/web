@@ -62,7 +62,7 @@ export const fr: Dictionary = {
       'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale. Guicai Global Talent Solutions accompagne les scientifiques, professeurs et experts R&D internationaux dans leurs candidatures aux programmes de talents, leur mise en relation avec des institutions d’accueil et leur installation — sans aucun frais pour les chercheurs.',
     primaryCta: 'Évaluation gratuite',
     secondaryCta: 'Découvrir nos services',
-    trustBadge: 'Réservé aux docteurs (3+ ans post-doc) · 0 € de frais pour les chercheurs · Aucun passeport requis',
+    trustBadge: 'Réservé aux docteurs (3+ ans post-doc) · 0 € de frais pour les chercheurs · 100 % confidentiel',
     metrics: [
       { value: '10 ans', label: 'Expérience dédiée', sub: 'Conseil aux talents scientifiques internationaux' },
       { value: '0 €', label: 'Frais pour les chercheurs', sub: 'Financé par les institutions d’accueil' },
@@ -115,7 +115,7 @@ export const fr: Dictionary = {
     processEyebrow: 'Méthodologie',
     processTitle: 'Un parcours transparent en quatre étapes',
     processDesc:
-      'Aucun document d’identité sensible n’est demandé au départ. Chaque étape n’avance qu’avec votre accord formel.',
+      'Démarrez simplement par un aperçu de votre parcours. Chaque mise en relation n’avance qu’avec votre accord écrit préalable.',
     processSteps: [
       {
         step: 'Étape 01',
@@ -314,7 +314,7 @@ export const fr: Dictionary = {
     title: 'Notes de politique scientifique & Questions fréquentes',
     lead:
       'Des repères clairs sur les financements de recherche en Chine, les critères de sélection et l’installation internationale.',
-    articlesTitle: 'Notes récentes (Modèles)',
+    articlesTitle: 'Notes clés de politique scientifique',
     articles: [
       {
         category: 'Guide politique',
@@ -322,7 +322,7 @@ export const fr: Dictionary = {
         title: 'Comprendre l’architecture des programmes de talents en Chine : national vs provincial',
         summary:
           'Synthèse des critères d’éligibilité, enveloppes de financement et calendriers de sélection pour les docteurs et experts R&D.',
-        tag: 'Article modèle — Contenu à compléter',
+        tag: 'Note de conseil · Disponible sur demande',
       },
       {
         category: 'Carrière',
@@ -330,7 +330,7 @@ export const fr: Dictionary = {
         title: 'Université de recherche ou centre R&D industriel : choisir sa structure d’accueil',
         summary:
           'Comparaison de l’autonomie académique, des ressources de valorisation et des conditions de rémunération.',
-        tag: 'Article modèle — Contenu à compléter',
+        tag: 'Note de conseil · Disponible sur demande',
       },
       {
         category: 'Mobilité',
@@ -338,7 +338,7 @@ export const fr: Dictionary = {
         title: 'Visa R, fonds de démarrage et installation familiale : liste de contrôle pratique',
         summary:
           'Les principales étapes administratives à anticiper après l’acceptation d’une offre dans le delta du Yangtsé.',
-        tag: 'Article modèle — Contenu à compléter',
+        tag: 'Note de conseil · Disponible sur demande',
       },
     ],
     faqTitle: 'Questions fréquentes',
@@ -376,7 +376,7 @@ export const fr: Dictionary = {
     lead:
       'Partagez votre parcours scientifique en deux minutes. Un conseiller senior vous répondra sous 48 heures avec une première orientation sur les programmes et structures adaptés.',
     securityBanner:
-      'Confidentialité prioritaire : aucun passeport, pièce d’identité ou diplôme n’est demandé à ce stade. Le dépôt de CV est facultatif et strictement confidentiel.',
+      'Engagement de confidentialité : Votre demande et votre CV (facultatif) sont examinés exclusivement par nos conseillers seniors et ne sont jamais transmis à un tiers sans votre accord écrit explicite.',
     form: {
       title: 'Demander votre évaluation gratuite',
       subtitle: 'Réservé aux titulaires d’un doctorat justifiant d’au moins 3 ans d’expérience post-doctorale. Les champs suivis de * sont obligatoires. Service 100 % gratuit.',

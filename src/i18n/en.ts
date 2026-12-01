@@ -62,7 +62,7 @@ export const en: Dictionary = {
       'Exclusively for PhD holders with 3+ years of post-PhD experience. Guicai Global Talent Solutions counsels overseas scientists, principal investigators, and senior R&D executives on national and regional talent grants, vetted host-institution placements, and seamless cross-border transitions—at zero cost to the scholar.',
     primaryCta: 'Request Confidential Assessment',
     secondaryCta: 'Explore Our Practice',
-    trustBadge: 'Exclusively for PhD Holders (3+ Years Post-PhD) · Zero Fee to Scholars · No Passport Required to Begin',
+    trustBadge: 'Exclusively for PhD Holders (3+ Years Post-PhD) · Zero Fee to Scholars · 100% Confidential',
     metrics: [
       { value: '10 Years', label: 'Advisory Heritage', sub: 'Dedicated to international R&D and academic leadership' },
       { value: '$0', label: 'Cost to Scholars', sub: 'Retained exclusively by vetted host institutions' },
@@ -115,7 +115,7 @@ export const en: Dictionary = {
     processEyebrow: 'Engagement Architecture',
     processTitle: 'A Transparent, Four-Stage Advisory Process',
     processDesc:
-      'No sensitive identity records are collected upfront. Every introduction and submission advances strictly on your written authorization.',
+      'Begin with a concise academic overview. Every introduction and submission advances strictly on your written authorization.',
     processSteps: [
       {
         step: 'Stage 01',
@@ -314,7 +314,7 @@ export const en: Dictionary = {
     title: 'Policy Briefings & Frequently Asked Questions',
     lead:
       'Clear, unvarnished analysis of China’s talent funding architecture, host-platform tradeoffs, and cross-border relocation—written for international researchers.',
-    articlesTitle: 'Recent Briefings (Template Placeholders)',
+    articlesTitle: 'Key Policy & Advisory Briefings',
     articles: [
       {
         category: 'Policy Analysis',
@@ -322,7 +322,7 @@ export const en: Dictionary = {
         title: 'Navigating China’s Multi-Tier Talent Grants: National vs. Provincial Pathways',
         summary:
           'A structured comparison of eligibility thresholds, funding packages, and annual evaluation cycles for overseas PhDs and R&D leaders.',
-        tag: 'Template Briefing — Ready for Full Editorial Copy',
+        tag: 'Advisory Briefing · Available upon Request',
       },
       {
         category: 'Career Strategy',
@@ -330,7 +330,7 @@ export const en: Dictionary = {
         title: 'Research University vs. Corporate R&D Leadership: Evaluating Host Platforms',
         summary:
           'Weighing academic autonomy, publication expectations, commercialization capital, and total compensation across Chinese host institutions.',
-        tag: 'Template Briefing — Ready for Full Editorial Copy',
+        tag: 'Advisory Briefing · Available upon Request',
       },
       {
         category: 'Transition Guide',
@@ -338,7 +338,7 @@ export const en: Dictionary = {
         title: 'R-Visa, Startup Funding, and Family Settlement: An Executive Checklist',
         summary:
           'Practical administrative milestones to anticipate after accepting a research appointment in Hangzhou and the Yangtze River Delta.',
-        tag: 'Template Briefing — Ready for Full Editorial Copy',
+        tag: 'Advisory Briefing · Available upon Request',
       },
     ],
     faqTitle: 'Frequently Asked Questions',
@@ -376,7 +376,7 @@ export const en: Dictionary = {
     lead:
       'Share a brief overview of your research background. A senior advisor will respond within 48 hours with a candid assessment of applicable talent grants and host platforms.',
     securityBanner:
-      'Confidentiality Commitment: No passport, government ID, or diploma scans are requested at this stage. CV upload is strictly optional and protected under internal non-disclosure standards.',
+      'Confidentiality Commitment: Your inquiry and optional CV are reviewed exclusively by our senior advisors and are never shared with any third party without your explicit written consent.',
     form: {
       title: 'Confidential Eligibility Inquiry',
       subtitle: 'Exclusively for PhD holders with 3+ years of post-PhD experience. Fields marked with * are required. Zero service fees for scholars.',
