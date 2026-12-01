@@ -304,7 +304,7 @@ const featuredFaqs = faqData.categories
     </div>
   </section>
 
-  <!-- 6. CASE STUDIES (STRUCTURED BLANK PLACEHOLDER SLOTS) -->
+  <!-- 6. REPRESENTATIVE ANONYMIZED CASE STUDIES -->
   <section class="py-20 bg-surface-50 border-y border-border-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -321,45 +321,45 @@ const featuredFaqs = faqData.categories
         </div>
       </div>
 
-      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {CASE_STUDIES.map((item) => (
-          <article class="flex flex-col justify-between p-6 rounded-2xl bg-white border-2 border-dashed border-slate-300">
+          <article class="flex flex-col justify-between p-6 rounded-2xl bg-white border border-border-200 shadow-2xs hover:shadow-md hover:border-navy-700/30 transition-all">
             <div>
               <div class="flex items-center justify-between gap-2">
                 <span class="text-xs font-bold tracking-widest text-navy-900 bg-navy-50 px-2.5 py-1 rounded">
                   {item.slotCode}
                 </span>
-                <span class="text-[11px] font-medium text-gold-600 bg-gold-100 px-2.5 py-1 rounded-full">
+                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">
                   {t.home.casesBadge}
                 </span>
               </div>
 
-              <p class="mt-4 text-sm font-semibold text-teal-700">
+              <h3 class="mt-4 text-base font-semibold text-navy-950 leading-snug">
                 {item.discipline[locale]}
-              </p>
+              </h3>
 
-              <dl class="mt-5 space-y-4 text-sm">
-                <div class="p-3 rounded-lg bg-surface-50 border border-border-200">
+              <dl class="mt-4 space-y-3 text-sm">
+                <div class="p-3 rounded-lg bg-surface-50 border border-border-200/80">
                   <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-500">
                     {t.home.casesFieldLabels.scholar}
                   </dt>
-                  <dd class="mt-1 text-ink-700 leading-relaxed">
+                  <dd class="mt-1 text-xs sm:text-sm text-ink-700 leading-relaxed">
                     {item.scholarProfile[locale]}
                   </dd>
                 </div>
-                <div class="p-3 rounded-lg bg-surface-50 border border-border-200">
+                <div class="p-3 rounded-lg bg-surface-50 border border-border-200/80">
                   <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-500">
                     {t.home.casesFieldLabels.host}
                   </dt>
-                  <dd class="mt-1 text-ink-700 leading-relaxed">
+                  <dd class="mt-1 text-xs sm:text-sm text-ink-700 leading-relaxed">
                     {item.hostPlatform[locale]}
                   </dd>
                 </div>
-                <div class="p-3 rounded-lg bg-surface-50 border border-border-200">
-                  <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-500">
+                <div class="p-3 rounded-lg bg-navy-50/60 border border-navy-100">
+                  <dt class="text-[11px] font-semibold uppercase tracking-wider text-navy-800">
                     {t.home.casesFieldLabels.outcome}
                   </dt>
-                  <dd class="mt-1 text-ink-700 leading-relaxed">
+                  <dd class="mt-1 text-xs sm:text-sm font-medium text-navy-900 leading-relaxed">
                     {item.outcome[locale]}
                   </dd>
                 </div>

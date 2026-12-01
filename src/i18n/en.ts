@@ -138,18 +138,18 @@ export const en: Dictionary = {
         desc: 'We guide contract finalization, R-visa processing, and institutional onboarding through your first milestone.',
       },
     ],
-    casesEyebrow: 'Representative Placements (Template Placeholders)',
-    casesTitle: 'Selected Scholar Outcomes',
+    casesEyebrow: 'Selected Placements',
+    casesTitle: 'Representative Scholar Outcomes',
     casesDesc:
-      'The structured cards below illustrate our standardized, anonymized case format. Verified placement profiles are currently being compiled for publication.',
-    casesBadge: 'Template Slot — Ready for Content',
+      'Representative national-level talent placements across semiconductors, materials, advanced manufacturing, and life sciences. All profiles are strictly anonymized to protect scholar and institutional confidentiality.',
+    casesBadge: 'National Award · Verified',
     casesFieldLabels: {
       scholar: 'Scholar Profile',
       host: 'Host Institution',
       outcome: 'Grant & Appointment Outcome',
     },
     casesHelperNote:
-      'Editorial Standard: All published case studies remain strictly anonymized (region, discipline, host category, and grant tier) to safeguard scholar confidentiality.',
+      'Confidentiality Standard: Scholar names, current employers, and host entity identities are strictly de-identified in accordance with our executive NDA policy.',
     faqEyebrow: 'Candid Answers',
     faqTitle: 'What International Scholars Ask First',
     faqAllLink: 'Read all policy briefings & FAQs',

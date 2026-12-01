@@ -10,9 +10,9 @@ export const SITE_CONFIG = {
   phoneDisplay: '+86 18557050168',
   phoneHref: 'tel:+8618557050168',
   whatsappUrl: 'https://wa.me/8618557050168',
-  // Replace placeholder QR files in public/images/ with your real QR images
-  whatsappQrImage: '/images/whatsapp-qr-placeholder.svg',
-  wecomQrImage: '/images/wecom-qr-placeholder.svg',
+  // Official WhatsApp & WeCom QR code images
+  whatsappQrImage: '/images/whatsapp-qr.jpg',
+  wecomQrImage: '/images/wecom-qr.jpg',
   officeLocation: {
     en: 'Hangzhou, Zhejiang, China',
     fr: 'Hangzhou, Zhejiang, Chine',

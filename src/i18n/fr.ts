@@ -138,18 +138,18 @@ export const fr: Dictionary = {
         desc: 'Nous vous accompagnons jusqu’à la signature du contrat, l’obtention du visa et le démarrage de vos travaux.',
       },
     ],
-    casesEyebrow: 'Études de cas (Emplacements modèles)',
+    casesEyebrow: 'Placements représentatifs',
     casesTitle: 'Parcours types de chercheurs accompagnés',
     casesDesc:
-      'Les cadres ci-dessous présentent la structure des études de cas anonymisées qui seront publiées prochainement.',
-    casesBadge: 'Emplacement modèle — En attente de contenu',
+      'Sélection de candidatures nationales accompagnées en semi-conducteurs, matériaux, industrie de pointe et sciences de la vie. Tous les profils sont strictement anonymisés.',
+    casesBadge: 'Programme national · Vérifié',
     casesFieldLabels: {
       scholar: 'Profil du chercheur',
       host: 'Institution d’accueil',
       outcome: 'Financement & résultat',
     },
     casesHelperNote:
-      'Note de préparation : chaque étude de cas publiée reste strictement anonymisée (région, discipline, type d’établissement et niveau de bourse) afin de préserver la confidentialité.',
+      'Norme de confidentialité : les noms des chercheurs, employeurs actuels et entités d’accueil sont strictement anonymisés conformément à notre politique NDA.',
     faqEyebrow: 'Questions fréquentes',
     faqTitle: 'Les premières questions des chercheurs internationaux',
     faqAllLink: 'Voir toutes les analyses et la FAQ complète',
