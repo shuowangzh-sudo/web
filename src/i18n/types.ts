@@ -87,6 +87,8 @@ export interface Dictionary {
       outcome: string;
     };
     casesHelperNote: string;
+    casesShowMore: string;
+    casesShowLess: string;
     faqEyebrow: string;
     faqTitle: string;
     faqAllLink: string;

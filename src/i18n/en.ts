@@ -150,6 +150,8 @@ export const en: Dictionary = {
     },
     casesHelperNote:
       'Confidentiality Standard: Scholar names, current employers, and host entity identities are strictly de-identified in accordance with our executive NDA policy.',
+    casesShowMore: 'View All 9 Case Studies',
+    casesShowLess: 'Show Fewer Cases',
     faqEyebrow: 'Candid Answers',
     faqTitle: 'What International Scholars Ask First',
     faqAllLink: 'Read all policy briefings & FAQs',

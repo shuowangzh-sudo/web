@@ -150,6 +150,8 @@ export const zh: Dictionary = {
     },
     casesHelperNote:
       '保密声明：为严格保护学者个人及依托机构隐私，所有对外展示案例均仅保留学科方向、院校/企业层级与获批类别。',
+    casesShowMore: '查看更多案例（共 9 组）',
+    casesShowLess: '收起部分案例',
     faqEyebrow: '高频答疑',
     faqTitle: '海外学者最先关心的核心问题',
     faqAllLink: '查看全部政策解读与常见问题',

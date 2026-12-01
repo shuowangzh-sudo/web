@@ -150,6 +150,8 @@ export const fr: Dictionary = {
     },
     casesHelperNote:
       'Norme de confidentialité : les noms des chercheurs, employeurs actuels et entités d’accueil sont strictement anonymisés conformément à notre politique NDA.',
+    casesShowMore: 'Voir les 9 études de cas',
+    casesShowLess: 'Afficher moins de cas',
     faqEyebrow: 'Questions fréquentes',
     faqTitle: 'Les premières questions des chercheurs internationaux',
     faqAllLink: 'Voir toutes les analyses et la FAQ complète',
