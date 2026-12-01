@@ -48,7 +48,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
   en: {
     metaTitle: 'Mutual Non-Disclosure & Exclusive Application Agreement | Guicai Global Talent Solutions',
     metaDesc: 'Standard Mutual Non-Disclosure & Exclusive Application Agreement for international scholar eligibility assessment and talent program filing.',
-    toolbarNote: 'Confidential Direct Link · Optimized for A4 Printing & PDF Export',
+    toolbarNote: 'Confidential Legal Agreement · Ready for A4 Print & PDF Export',
     printBtn: 'Print / Save as PDF',
     docCategory: 'CONFIDENTIAL LEGAL AGREEMENT',
     docTitle: 'Mutual Non-Disclosure & Exclusive Application Agreement',
@@ -152,7 +152,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
   fr: {
     metaTitle: 'Accord de Confidentialité Mutuelle et de Candidature Exclusive | Guicai Global Talent Solutions',
     metaDesc: 'Accord de confidentialité mutuelle et de mandat exclusif de candidature pour les chercheurs internationaux.',
-    toolbarNote: 'Lien direct confidentiel · Optimisé pour l’impression A4 et l’export PDF',
+    toolbarNote: 'Accord juridique confidentiel · Prêt pour impression A4 et export PDF',
     printBtn: 'Imprimer / Enregistrer en PDF',
     docCategory: 'ACCORD JURIDIQUE CONFIDENTIEL',
     docTitle: 'Accord de Confidentialité Mutuelle et de Candidature Exclusive',
@@ -256,7 +256,7 @@ export const NDA_CONTENT: Record<Locale, NdaContent> = {
   zh: {
     metaTitle: '双向保密及排他申报授权协议 | Guicai Global Talent Solutions',
     metaDesc: '适用于海外高层次人才初评、保密沟通与独家委托申报的标准协议（支持一键打印 / 另存为 PDF）。',
-    toolbarNote: '顾问专用保密直链 · 已适配标准 A4 排版打印与 PDF 导出',
+    toolbarNote: '正式保密协议文本 · 支持标准 A4 打印与 PDF 导出',
     printBtn: '打印 / 另存为 PDF',
     docCategory: '保密与授权法律协议',
     docTitle: '双向保密及排他申报授权协议',
