@@ -60,14 +60,14 @@
         {
           "featuredOnHome": true,
           "question": {
-            "en": "How are host enterprises matched, and can I speak directly with the company before committing?",
-            "fr": "Comment les entreprises d’accueil sont-elles sélectionnées, et puis-je échanger directement avec elles avant de m’engager ?",
-            "zh": "依托企业是如何匹配的？在正式确认前我可以与企业直接沟通吗？"
+            "en": "How are host enterprises matched, and when do direct interviews take place?",
+            "fr": "Comment les entreprises d’accueil sont-elles sélectionnées, et quand ont lieu les entretiens directs ?",
+            "zh": "依托企业是如何匹配的？什么阶段会安排与企业直接面试沟通？"
           },
           "answer": {
-            "en": "We match experts with vetted technology enterprises and research institutes whose R&D roadmaps align with your domain expertise—never through arbitrary assignment. Once mutual preliminary interest is confirmed, we arrange direct technical video calls with the host enterprise's R&D leadership so you can verify the team, project scope, and specific deliverables firsthand.",
-            "fr": "Nous mettons les experts en relation avec des entreprises technologiques et instituts de recherche vérifiés dont la feuille de route R&D correspond à votre domaine — jamais par affectation arbitraire. Dès qu’un intérêt mutuel préliminaire est confirmé, nous organisons des visioconférences techniques directes avec la direction R&D de l’entreprise afin que vous puissiez évaluer l’équipe, le périmètre et les livrables de première main.",
-            "zh": "我们仅基于您的核心学科专长，定向匹配研发路线高度契合且经过核验的高新技术企业与科研院所，绝不随意指派。双方确认初步意向后，我们将安排您与依托企业研发负责人直接进行技术视频会议，由您亲自核实团队实力、项目范围与具体交付目标。"
+            "en": "We match experts with vetted technology enterprises and research institutes whose R&D roadmaps align with your domain expertise—never through arbitrary assignment. Under our standard workflow, once both you and the matched enterprise confirm preliminary interest, we proceed directly to formal program application. Direct technical interviews and cooperation negotiations with the host enterprise's leadership are formally arranged after successful program selection, avoiding unproductive meetings prior to approval (with flexibility if a specific track requires earlier alignment).",
+            "fr": "Nous mettons les experts en relation avec des entreprises technologiques et instituts de recherche vérifiés dont la feuille de route R&D correspond à votre domaine — jamais par affectation arbitraire. Selon notre procédure standard, dès que vous et l’entreprise d’accueil confirmez votre intérêt préliminaire, nous engageons directement le dépôt de candidature. Les entretiens techniques approfondis et la négociation des modalités de collaboration avec la direction de l’entreprise sont organisés après la sélection officielle du programme, afin d’éviter toute perte de temps avant validation (des échanges anticipés restent possibles si un volet spécifique l’exige).",
+            "zh": "我们仅基于您的核心学科专长，定向匹配研发路线高度契合且经过核验的高新技术企业与科研院所，绝不随意指派。按照常规高效流程，双方确认初步申报意向后即直接推进项目申报；待项目成功入选后，我们再正式安排您与依托企业研发及管理层进行深度面试对接与合作细节洽谈，避免未入选前的无效时间消耗（如遇特殊赛道确需前置沟通，亦可视具体情况灵活协调）。"
           }
         },
         {
@@ -101,9 +101,9 @@
             "zh": "你们能否提供政府官方项目文件，并核验贵机构的合规资质？"
           },
           "answer": {
-            "en": "Yes. We are a registered human resources and science-technology project consulting firm operating in full compliance with local regulations. During the formal consultation phase, we provide the exact official names of the relevant municipal, provincial, or national talent initiatives, links to publicly available government policy announcements, and our corporate credentials for independent verification.",
-            "fr": "Oui. Nous sommes un cabinet enregistré de conseil en ressources humaines et projets scientifiques, opérant en pleine conformité avec la réglementation locale. Lors de la consultation formelle, nous vous transmettons l’intitulé officiel exact des programmes municipaux, provinciaux ou nationaux concernés, les liens vers les publications gouvernementales officielles ainsi que nos justificatifs d’enregistrement pour vérification indépendante.",
-            "zh": "可以。我们是依法注册、合规运营的人力资源与科技项目咨询机构。在正式咨询阶段，我们将提供相关市级、省级或国家级人才计划的准确官方名称、政府公开政策公告链接以及我司的企业资质文件，供您进行独立核验。"
+            "en": "Yes. We are a registered human resources and science-technology project consulting firm operating in full compliance with local regulations. Depending on the specific national or regional track—for public academic/scholar tracks, we can provide official application portal information or public policy references; for confidential enterprise-sponsored tracks that accept offline submissions only, we provide compliant program briefings and our corporate registration credentials for independent verification.",
+            "fr": "Oui. Nous sommes un cabinet enregistré de conseil en ressources humaines et projets scientifiques, opérant en pleine conformité avec la réglementation locale. Selon le volet visé : pour les volets académiques publics, nous pouvons communiquer le portail officiel de dépôt ou les références publiques ; pour certains volets industriels confidentiels soumis uniquement hors ligne, nous fournissons dans le respect de la réglementation les informations du programme ainsi que nos justificatifs d’enregistrement pour vérification indépendante.",
+            "zh": "可以。我们是依法注册、合规运营的人力资源与科技项目咨询机构。具体可提供的核验信息视申报赛道而定：针对公开的学者类赛道，我们可提供官方申报入口或公开政策参考；针对部分实行保密管理、仅限线下递交的企业/产业类赛道，我们将在合规范围内提供项目说明及我司的企业资质文件，供您进行独立核验。"
           }
         },
         {
@@ -114,9 +114,9 @@
             "zh": "我可以通过官方系统直接申报吗？完整的申报周期大概多长？"
           },
           "answer": {
-            "en": "While government talent programs maintain official declaration portals, enterprise-backed tracks require sponsorship and co-submission by an eligible domestic host enterprise. We bridge this gap by handling enterprise matching, compliance review, and dossier formatting. A typical cycle—from initial technical alignment and enterprise matching to formal submission and review—spans approximately 2 to 4 months depending on the specific program window.",
-            "fr": "Bien que les programmes disposent de portails officiels de dépôt, les volets adossés aux entreprises exigent le parrainage et la co-soumission d’une entreprise d’accueil nationale éligible. Nous assurons ce lien en gérant l’appariement, la revue de conformité et la structuration du dossier. Un cycle complet — de l’alignement technique initial à l’évaluation — s’étend généralement sur 2 à 4 mois selon la fenêtre du programme.",
-            "zh": "虽然政府人才计划均设有官方申报系统，但企业依托类赛道必须由符合资质的国内用人企业作为依托主体联合申报。我们通过承接企业精准匹配、合规性预审及申报书规范化编排，为您打通这一关键环节。从初步技术对接、依托企业匹配到正式递交评审，标准周期通常为 2 至 4 个月（视具体申报窗口而定）。"
+            "en": "Certain public academic tracks offer direct online application portals, whereas most enterprise-backed tracks operate under strict confidentiality and require offline co-submission sponsored by an eligible domestic host enterprise. We bridge this gap by handling enterprise matching, compliance review, and dossier formatting. A typical cycle—from initial technical alignment and enterprise matching to formal submission and review—spans approximately 2 to 4 months depending on the specific program window.",
+            "fr": "Certains volets académiques publics disposent d’un portail de dépôt en ligne, tandis que la majorité des volets adossés aux entreprises relèvent d’une gestion confidentielle et exigent un dépôt hors ligne conjointement par une entreprise d’accueil nationale éligible. Nous assurons ce lien en gérant l’appariement, la revue de conformité et la structuration du dossier. Un cycle complet — de l’alignement technique initial à l’évaluation — s’étend généralement sur 2 à 4 mois selon la fenêtre du programme.",
+            "zh": "部分公开的学者赛道设有官方线上申报入口，而多数企业依托类赛道实行保密管理，需由符合资质的国内依托企业线下联合递交申报材料。我们通过承接企业精准匹配、合规性预审及申报书规范化编排，为您打通这一关键环节。从初步技术对接、依托企业匹配到正式递交评审，标准周期通常为 2 至 4 个月（视具体申报窗口而定）。"
           }
         }
       ]
@@ -137,9 +137,9 @@
             "zh": "为什么后续需要提交敏感材料？你们如何保障我的个人数据安全？"
           },
           "answer": {
-            "en": "We operate on a strict \"minimal-data-first\" principle. Initial discussions require only a public CV or high-level academic profile. Formal identity, degree, or patent verification documents are requested only after you have reviewed the official program terms, spoken with the host enterprise, and decided to proceed. All sensitive files are submitted directly through our segregated, compliance-officer-only channel (docs@guicaitalent.com) under a binding NDA and GDPR-aligned data handling protocols—never shared with unauthorized third parties.",
-            "fr": "Nous appliquons un principe strict de « minimisation des données dès le départ ». Les premiers échanges ne nécessitent qu’un CV public ou un aperçu académique. Les justificatifs officiels d’identité, de diplômes ou de brevets ne sont demandés qu’après examen des conditions officielles, entretien avec l’entreprise d’accueil et décision de poursuivre. Tous les fichiers sensibles transitent par notre canal isolé réservé au responsable conformité (docs@guicaitalent.com), sous accord de confidentialité (NDA) et protocoles alignés sur le RGPD — sans jamais être partagés avec des tiers non autorisés.",
-            "zh": "我们严格执行“最小必要数据优先”原则。初期沟通仅需公开简历或宏观学术背景概览；正式的身份、学位或专利核验材料，仅在您审阅官方项目条款、与依托企业完成沟通并决定正式推进后才会按需提供。所有敏感文件均通过独立隔离的合规专员专属通道（docs@guicaitalent.com）递交，受具有法律约束力的保密协议（NDA）及对标 GDPR 的数据处理规范保护，绝不向任何未经授权的第三方泄露。"
+            "en": "We operate on a strict \"minimal-data-first\" principle. Initial discussions require only a public CV or high-level academic profile. Formal identity, degree, or patent verification documents are requested only after you have reviewed the program details, confirmed mutual matching intent with the host enterprise, and decided to initiate formal filing. All sensitive files are submitted directly through our segregated, compliance-officer-only channel (docs@guicaitalent.com) under a binding NDA and GDPR-aligned data handling protocols—never shared with unauthorized third parties.",
+            "fr": "Nous appliquons un principe strict de « minimisation des données dès le départ ». Les premiers échanges ne nécessitent qu’un CV public ou un aperçu académique. Les justificatifs officiels d’identité, de diplômes ou de brevets ne sont demandés qu’après examen des informations du programme, confirmation de l’intention d’appariement avec l’entreprise d’accueil et décision de lancer le dépôt officiel. Tous les fichiers sensibles transitent par notre canal isolé réservé au responsable conformité (docs@guicaitalent.com), sous accord de confidentialité (NDA) et protocoles alignés sur le RGPD — sans jamais être partagés avec des tiers non autorisés.",
+            "zh": "我们严格执行“最小必要数据优先”原则。初期沟通仅需公开简历或宏观学术背景概览；正式的身份、学位或专利核验材料，仅在您审阅项目信息、确认依托企业匹配意向并决定正式启动申报后才会按需提供。所有敏感文件均通过独立隔离的合规专员专属通道（docs@guicaitalent.com）递交，受具有法律约束力的保密协议（NDA）及对标 GDPR 的数据处理规范保护，绝不向任何未经授权的第三方泄露。"
           }
         }
       ]
