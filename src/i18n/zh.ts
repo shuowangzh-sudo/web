@@ -201,7 +201,7 @@ export const zh: Dictionary = {
       {
         dimension: '到岗要求',
         fullTime: '签署全职工作合同（通常 3–5 年周期）',
-        flexible: '按项目或短期来华交流合作（通常每年累计 1–3 个月）',
+        flexible: '按项目或短期来华交流合作',
       },
       {
         dimension: '政策与资金支持',

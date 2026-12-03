@@ -201,7 +201,7 @@ export const fr: Dictionary = {
       {
         dimension: 'Présence sur place',
         fullTime: 'Contrat à temps plein (généralement 3 à 5 ans)',
-        flexible: 'Missions par projet ou séjours annuels courts (1 à 3 mois/an)',
+        flexible: 'Missions par projet ou séjours annuels courts',
       },
       {
         dimension: 'Financements & aides',

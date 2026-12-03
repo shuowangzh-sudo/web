@@ -201,7 +201,7 @@ export const en: Dictionary = {
       {
         dimension: 'On-Site Commitment',
         fullTime: 'Full-time employment contract (typically 3–5 years)',
-        flexible: 'Project-based or scheduled annual visits (typically 1–3 months/year)',
+        flexible: 'Project-based or scheduled annual visits',
       },
       {
         dimension: 'Grant & Package Structure',
