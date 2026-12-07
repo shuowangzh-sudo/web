@@ -142,7 +142,7 @@ export const fr: Dictionary = {
     casesTitle: 'Parcours types de chercheurs accompagnés',
     casesDesc:
       'Sélection de candidatures nationales accompagnées en semi-conducteurs, matériaux, industrie de pointe et sciences de la vie. Tous les profils sont strictement anonymisés.',
-    casesBadge: 'Programme national · Vérifié',
+    casesBadge: 'Programme national',
     casesFieldLabels: {
       scholar: 'Profil du chercheur',
       host: 'Institution d’accueil',
@@ -150,7 +150,7 @@ export const fr: Dictionary = {
     },
     casesHelperNote:
       'Norme de confidentialité : les noms des chercheurs, employeurs actuels et entités d’accueil sont strictement anonymisés conformément à notre politique NDA.',
-    casesShowMore: 'Voir les 9 études de cas',
+    casesShowMore: 'Voir plus d’études de cas',
     casesShowLess: 'Afficher moins de cas',
     faqEyebrow: 'Questions fréquentes',
     faqTitle: 'Les premières questions des chercheurs internationaux',

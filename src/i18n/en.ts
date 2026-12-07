@@ -142,7 +142,7 @@ export const en: Dictionary = {
     casesTitle: 'Representative Scholar Outcomes',
     casesDesc:
       'Representative national-level talent placements across semiconductors, materials, advanced manufacturing, and life sciences. All profiles are strictly anonymized to protect scholar and institutional confidentiality.',
-    casesBadge: 'National Award · Verified',
+    casesBadge: 'National Award',
     casesFieldLabels: {
       scholar: 'Scholar Profile',
       host: 'Host Institution',
@@ -150,7 +150,7 @@ export const en: Dictionary = {
     },
     casesHelperNote:
       'Confidentiality Standard: Scholar names, current employers, and host entity identities are strictly de-identified in accordance with our executive NDA policy.',
-    casesShowMore: 'View All 9 Case Studies',
+    casesShowMore: 'View More Case Studies',
     casesShowLess: 'Show Fewer Cases',
     faqEyebrow: 'Candid Answers',
     faqTitle: 'What International Scholars Ask First',

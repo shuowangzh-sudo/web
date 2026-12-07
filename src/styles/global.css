@@ -1,41 +1,57 @@
 @import "tailwindcss";
 
 @theme {
-  /* Institutional Editorial Palette */
-  --color-navy-950: #081829;
-  --color-navy-900: #0F2942;
-  --color-navy-800: #173A5C;
-  --color-navy-700: #224E7A;
-  --color-navy-100: #E6EEF5;
-  --color-navy-50: #F2F6FA;
+  /* Editorial palette: ink navy + warm paper + bronze (token names kept for compatibility) */
+  --color-navy-950: #0B1B2B;
+  --color-navy-900: #10263B;
+  --color-navy-800: #1B3752;
+  --color-navy-700: #2C4A68;
+  --color-navy-100: #E7E4DC;
+  --color-navy-50: #F1EEE7;
 
-  --color-gold-600: #9E7420;
-  --color-gold-500: #B88A2E;
-  --color-gold-400: #CDA44E;
-  --color-gold-100: #F7F1E3;
+  --color-gold-600: #7E5F28;
+  --color-gold-500: #8C6A2F;
+  --color-gold-400: #B79556;
+  --color-gold-100: #EFE8D8;
 
-  --color-teal-700: #0D645D;
-  --color-teal-600: #0F766E;
-  --color-teal-50: #EFF8F7;
+  /* Teal retired from the visual language: mapped to muted ink/bronze neutrals */
+  --color-teal-700: #7E5F28;
+  --color-teal-600: #8C6A2F;
+  --color-teal-50: #F1EEE7;
 
-  --color-surface-50: #F8FAFC;
-  --color-surface-100: #F1F5F9;
-  --color-ink-900: #0F172A;
-  --color-ink-700: #334155;
-  --color-ink-500: #64748B;
-  --color-ink-400: #94A3B8;
-  --color-border-200: #E2E8F0;
+  --color-surface-50: #FAF8F4;
+  --color-surface-100: #F3F0E9;
+  --color-ink-900: #14202C;
+  --color-ink-700: #3F4A55;
+  --color-ink-500: #6C737B;
+  --color-ink-400: #989CA1;
+  --color-border-200: #DDD8CC;
 
   /* Typography */
-  --font-sans: "Plus Jakarta Sans", "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-serif: "Newsreader", "Source Serif 4", "Noto Serif SC", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Newsreader", "Noto Serif SC", Georgia, "Times New Roman", serif;
+
+  /* Sharp, restrained geometry: near-square corners, no soft shadows */
+  --radius-xs: 0px;
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 2px;
+  --radius-2xl: 2px;
+  --radius-3xl: 2px;
+  --shadow-2xs: none;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: 0 1px 0 rgba(16, 38, 59, 0.08);
+  --shadow-lg: 0 12px 32px -16px rgba(16, 38, 59, 0.28);
+  --shadow-xl: 0 12px 32px -16px rgba(16, 38, 59, 0.28);
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
     color: var(--color-ink-900);
-    background-color: #ffffff;
+    background-color: var(--color-surface-50);
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -43,8 +59,12 @@
 
   h1, h2, .font-editorial {
     font-family: var(--font-serif);
-    letter-spacing: -0.015em;
+    letter-spacing: -0.02em;
+    font-weight: 400;
+    text-wrap: balance;
   }
+
+  p, li { text-wrap: pretty; }
 
   /* Prevent CJK font stretching on Chinese locale */
   html[lang="zh-CN"] h1,
@@ -59,12 +79,46 @@
   }
 }
 
-/* Subtle institutional grid background utility */
-.bg-editorial-grid {
-  background-image:
-    linear-gradient(to right, rgba(15, 41, 66, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(15, 41, 66, 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
+/* Retired grid texture: kept as a no-op so legacy markup stays valid */
+.bg-editorial-grid { background-image: none; }
+
+/* Editorial eyebrow: small caps label with a leading hairline */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold-500);
+}
+.eyebrow::before {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+}
+html[lang="zh-CN"] .eyebrow { letter-spacing: 0.12em; }
+
+/* Underline link that draws in from the left */
+.link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.35s ease, color 0.2s ease;
+  padding-bottom: 2px;
+}
+.link-draw:hover, .link-draw:focus-visible { background-size: 100% 1px; }
+
+/* Gentle reveal on scroll (progressive enhancement; no-JS stays visible) */
+.js .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
 }
 
 /* Smooth details/summary accordion marker reset */

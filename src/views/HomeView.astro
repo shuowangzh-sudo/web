@@ -23,6 +23,12 @@ const featuredFaqs = faqData.categories
     q: item.question[locale],
     a: item.answer[locale],
   }));
+
+const logoBase = 'w-auto max-w-full object-contain transition-all duration-300';
+const logoWhite =
+  'opacity-100 [filter:brightness(0)_saturate(100%)_invert(13%)_sepia(37%)_saturate(1580%)_hue-rotate(179deg)_brightness(90%)_contrast(98%)] group-hover:[filter:brightness(0)_saturate(100%)_invert(14%)_sepia(68%)_saturate(2950%)_hue-rotate(346deg)_brightness(82%)_contrast(98%)]';
+const logoColor =
+  'grayscale contrast-125 brightness-90 opacity-100 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100';
 ---
 
 <BaseLayout
@@ -31,179 +37,154 @@ const featuredFaqs = faqData.categories
   title={t.meta.homeTitle}
   description={t.meta.homeDesc}
 >
-  <!-- 1. HERO SECTION -->
-  <section class="relative overflow-hidden bg-surface-50 bg-editorial-grid border-b border-border-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 lg:py-32">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-border-200 shadow-2xs">
-            <span class="w-2 h-2 rounded-full bg-gold-500"></span>
-            <span class="text-xs font-semibold uppercase tracking-[0.12em] text-navy-900">
-              {t.home.eyebrow}
-            </span>
-          </div>
+  <!-- 1. HERO: left-aligned editorial masthead -->
+  <section class="border-b border-border-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 lg:pt-28 pb-16 lg:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-end">
+        <div class="lg:col-span-8">
+          <p class="eyebrow">{t.home.eyebrow}</p>
 
-          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.35rem] font-medium text-navy-950 leading-[1.12]">
+          <h1 class="mt-8 font-editorial text-[2.25rem] sm:text-5xl lg:text-[3.6rem] text-navy-950 leading-[1.06]">
             {t.home.h1}
           </h1>
 
-          <p class="text-base sm:text-lg text-ink-700 leading-relaxed max-w-2xl">
+          <p class="mt-8 text-base sm:text-lg text-ink-700 leading-[1.8] max-w-2xl">
             {t.home.lead}
           </p>
 
-          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+          <div class="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <a
               href={getLocalizedPath(locale, 'contact')}
-              class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-sm sm:text-base font-semibold shadow-sm transition-colors"
+              class="inline-flex items-center justify-center px-7 py-3.5 bg-navy-950 hover:bg-gold-600 text-white text-sm font-medium tracking-wide transition-colors"
             >
               {t.home.primaryCta}
-              <svg class="w-4 h-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              <svg class="w-4 h-4 ml-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="square" d="M3 12h18m-6-6l6 6-6 6" />
               </svg>
             </a>
             <a
               href={getLocalizedPath(locale, 'services')}
-              class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-white hover:bg-navy-50 text-navy-900 border border-border-200 text-sm sm:text-base font-semibold transition-colors"
+              class="link-draw text-sm font-medium text-navy-950 hover:text-gold-600"
             >
               {t.home.secondaryCta}
             </a>
           </div>
 
-          <p class="pt-2 text-xs sm:text-sm text-ink-500 flex items-center gap-2">
-            <svg class="w-4 h-4 text-teal-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-            </svg>
+          <p class="mt-10 text-xs sm:text-sm text-ink-500 flex items-center gap-3 max-w-xl">
+            <span class="w-6 h-px bg-gold-500 shrink-0"></span>
             <span>{t.home.trustBadge}</span>
           </p>
         </div>
 
-        <div class="lg:col-span-5">
-          <div class="relative rounded-2xl overflow-hidden border border-border-200 shadow-lg bg-navy-900">
+        <div class="lg:col-span-4">
+          <figure class="relative">
             <img
               src="/images/hero-research.jpg"
               alt="Modern scientific research institute atrium"
               width="800"
               height="600"
-              class="w-full h-[320px] sm:h-[380px] lg:h-[420px] object-cover"
+              class="w-full h-[300px] sm:h-[380px] lg:h-[440px] object-cover"
               loading="eager"
             />
-            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/35 via-transparent to-transparent pointer-events-none"></div>
-          </div>
+            <span class="absolute -left-3 -bottom-3 w-16 h-16 border-l border-b border-gold-500 pointer-events-none" aria-hidden="true"></span>
+          </figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. TRUST METRICS BAR -->
-  <section class="bg-white border-b border-border-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+  <!-- 2. TRUST METRICS: hairline-divided ledger -->
+  <section class="border-b border-border-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 divide-x divide-border-200 border-x border-border-200">
         {t.home.metrics.map((m) => (
-          <div class="border-l-2 border-gold-500 pl-5">
-            <p class="font-editorial text-3xl sm:text-4xl font-semibold text-navy-900">
-              {m.value}
-            </p>
-            <p class="mt-1.5 text-sm font-semibold text-ink-900">{m.label}</p>
-            <p class="mt-0.5 text-xs text-ink-500 leading-relaxed">{m.sub}</p>
+          <div class="px-5 sm:px-8 py-10 reveal">
+            <p class="font-editorial text-4xl sm:text-5xl text-navy-950 leading-none">{m.value}</p>
+            <p class="mt-4 text-sm font-semibold text-ink-900">{m.label}</p>
+            <p class="mt-1 text-xs text-ink-500 leading-relaxed">{m.sub}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- 3. CORE SERVICES -->
-  <section class="py-20 lg:py-24 bg-white">
+  <!-- 3. CORE SERVICES: asymmetric header + ruled columns -->
+  <section class="py-20 lg:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl">
-        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-          {t.home.servicesEyebrow}
-        </p>
-        <h2 class="mt-2 font-editorial text-3xl sm:text-4xl font-medium text-navy-950 leading-tight">
-          {t.home.servicesTitle}
-        </h2>
-        <p class="mt-4 text-base text-ink-700 leading-relaxed">
-          {t.home.servicesDesc}
-        </p>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+        <div class="lg:col-span-5 reveal">
+          <p class="eyebrow">{t.home.servicesEyebrow}</p>
+          <h2 class="mt-6 text-3xl sm:text-4xl lg:text-[2.75rem] text-navy-950 leading-[1.12]">
+            {t.home.servicesTitle}
+          </h2>
+        </div>
+        <div class="lg:col-span-6 lg:col-start-7 lg:pt-10 reveal">
+          <p class="text-base text-ink-700 leading-[1.8]">{t.home.servicesDesc}</p>
+        </div>
       </div>
 
-      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-3 border-t border-navy-950">
         {t.home.servicesCards.map((card) => (
-          <article class="flex flex-col justify-between p-7 rounded-2xl border border-border-200 bg-surface-50/70 hover:bg-white hover:border-navy-700/30 hover:shadow-md transition-all">
-            <div>
-              <span class="inline-block text-xs font-semibold tracking-widest text-gold-600 bg-gold-100 px-2.5 py-1 rounded-md">
-                {card.num}
-              </span>
-              <h3 class="mt-5 text-xl font-semibold text-navy-900 leading-snug">
-                {card.title}
-              </h3>
-              <p class="mt-3 text-sm text-ink-700 leading-relaxed">
-                {card.desc}
-              </p>
-              <ul class="mt-5 space-y-2.5 border-t border-border-200 pt-5">
-                {card.bullets.map((b) => (
-                  <li class="flex items-start gap-2.5 text-sm text-ink-700">
-                    <svg class="w-4 h-4 text-teal-600 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                    </svg>
-                    <span>{b}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <article class="group py-10 md:px-8 md:first:pl-0 md:last:pr-0 border-b md:border-b-0 md:border-l md:first:border-l-0 border-border-200 reveal">
+            <span class="font-editorial text-5xl text-gold-400 leading-none">{card.num}</span>
+            <h3 class="mt-6 text-xl font-semibold text-navy-950 leading-snug">{card.title}</h3>
+            <p class="mt-4 text-sm text-ink-700 leading-[1.8]">{card.desc}</p>
+            <ul class="mt-6 divide-y divide-border-200 border-t border-border-200">
+              {card.bullets.map((b) => (
+                <li class="py-3 text-sm text-ink-700 flex items-start gap-3">
+                  <span class="mt-[0.65em] w-3 h-px bg-gold-500 shrink-0"></span>
+                  <span>{b}</span>
+                </li>
+              ))}
+            </ul>
           </article>
         ))}
       </div>
 
-      <div class="mt-10">
+      <div class="mt-4 pt-8 border-t border-border-200">
         <a
           href={getLocalizedPath(locale, 'services')}
-          class="inline-flex items-center gap-2 text-sm font-semibold text-navy-900 hover:text-gold-600 transition-colors"
+          class="link-draw inline-flex items-center gap-3 text-sm font-medium text-navy-950 hover:text-gold-600"
         >
           <span>{t.home.servicesLink}</span>
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="square" d="M3 12h18m-6-6l6 6-6 6" />
           </svg>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- 4. STRATEGIC PARTNERS -->
-  <section class="py-20 sm:py-24 lg:py-28 bg-surface-50 border-y border-border-200">
+  <!-- 4. STRATEGIC PARTNERS: hairline logo wall -->
+  <section class="py-20 lg:py-28 bg-surface-100 border-y border-border-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl">
-        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-          {t.home.partnersEyebrow}
-        </p>
-        <h2 class="mt-2 font-editorial text-3xl sm:text-4xl font-medium text-navy-950 leading-tight">
-          {t.home.partnersTitle}
-        </h2>
-        <p class="mt-3 text-base text-ink-700 leading-relaxed">
-          {t.home.partnersDesc}
-        </p>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+        <div class="lg:col-span-5 reveal">
+          <p class="eyebrow">{t.home.partnersEyebrow}</p>
+          <h2 class="mt-6 text-3xl sm:text-4xl lg:text-[2.75rem] text-navy-950 leading-[1.12]">
+            {t.home.partnersTitle}
+          </h2>
+        </div>
+        <div class="lg:col-span-6 lg:col-start-7 lg:pt-10 reveal">
+          <p class="text-base text-ink-700 leading-[1.8]">{t.home.partnersDesc}</p>
+        </div>
       </div>
 
-      <div class="mt-12 space-y-12">
-        <!-- Academic & Research Labs -->
+      <div class="mt-14 space-y-14">
         <div>
-          <h3 class="text-xs font-semibold uppercase tracking-[0.12em] text-ink-500 mb-5">
+          <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-ink-500 pb-4 border-b border-navy-950">
             {t.home.partnersAcademic}
           </h3>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-l border-border-200">
             {academicPartners.map((partner) => (
-              <div class="group rounded-2xl bg-white border border-border-200 overflow-hidden shadow-2xs hover:-translate-y-0.5 hover:shadow-md hover:border-navy-700/30 transition-all duration-300 flex flex-col">
-                <div class="relative isolate h-28 px-5 py-4 flex items-center justify-center bg-white border-b border-border-200/70">
+              <div class="group bg-white border-r border-b border-border-200 flex flex-col transition-colors duration-300 hover:bg-surface-50">
+                <div class="relative isolate h-28 px-5 py-4 flex items-center justify-center bg-white">
                   <img
                     src={partner.logoUrl}
                     alt={partner.name[locale]}
                     width="240"
                     height="96"
-                    class:list={[
-                      'max-h-18 w-auto max-w-full object-contain transition-all duration-300',
-                      partner.isWhiteTextPng
-                        ? 'opacity-100 [filter:brightness(0)_saturate(100%)_invert(13%)_sepia(37%)_saturate(1580%)_hue-rotate(179deg)_brightness(90%)_contrast(98%)] group-hover:[filter:brightness(0)_saturate(100%)_invert(14%)_sepia(68%)_saturate(2950%)_hue-rotate(346deg)_brightness(82%)_contrast(98%)]'
-                        : 'grayscale contrast-125 brightness-90 opacity-100 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100',
-                    ]}
+                    class:list={[logoBase, 'max-h-18', partner.isWhiteTextPng ? logoWhite : logoColor]}
                     loading="lazy"
                   />
                   {!partner.isWhiteTextPng && (
@@ -213,39 +194,29 @@ const featuredFaqs = faqData.categories
                     />
                   )}
                 </div>
-                <div class="p-4 flex-1">
-                  <p class="text-sm font-semibold text-navy-900 leading-snug">
-                    {partner.name[locale]}
-                  </p>
-                  <p class="text-xs text-ink-500 mt-1 leading-relaxed">
-                    {partner.subtitle[locale]}
-                  </p>
+                <div class="px-5 pb-5 flex-1">
+                  <p class="text-sm font-semibold text-navy-950 leading-snug">{partner.name[locale]}</p>
+                  <p class="text-xs text-ink-500 mt-1 leading-relaxed">{partner.subtitle[locale]}</p>
                 </div>
               </div>
             ))}
           </div>
         </div>
 
-        <!-- Enterprise & Industry R&D -->
         <div>
-          <h3 class="text-xs font-semibold uppercase tracking-[0.12em] text-ink-500 mb-5">
+          <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-ink-500 pb-4 border-b border-navy-950">
             {t.home.partnersEnterprise}
           </h3>
-          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 border-l border-border-200">
             {enterprisePartners.map((partner) => (
-              <div class="group rounded-2xl bg-white border border-border-200 overflow-hidden shadow-2xs hover:-translate-y-0.5 hover:shadow-md hover:border-navy-700/30 transition-all duration-300 flex flex-col">
-                <div class="relative isolate h-24 sm:h-28 px-4 py-3.5 flex items-center justify-center bg-white border-b border-border-200/70">
+              <div class="group bg-white border-r border-b border-border-200 flex flex-col transition-colors duration-300 hover:bg-surface-50">
+                <div class="relative isolate h-24 sm:h-28 px-4 py-3.5 flex items-center justify-center bg-white">
                   <img
                     src={partner.logoUrl}
                     alt={partner.name[locale]}
                     width="240"
                     height="96"
-                    class:list={[
-                      'max-h-16 sm:max-h-18 w-auto max-w-full object-contain transition-all duration-300',
-                      partner.isWhiteTextPng
-                        ? 'opacity-100 [filter:brightness(0)_saturate(100%)_invert(13%)_sepia(37%)_saturate(1580%)_hue-rotate(179deg)_brightness(90%)_contrast(98%)] group-hover:[filter:brightness(0)_saturate(100%)_invert(14%)_sepia(68%)_saturate(2950%)_hue-rotate(346deg)_brightness(82%)_contrast(98%)]'
-                        : 'grayscale contrast-125 brightness-90 opacity-100 group-hover:grayscale-0 group-hover:contrast-100 group-hover:brightness-100',
-                    ]}
+                    class:list={[logoBase, 'max-h-16 sm:max-h-18', partner.isWhiteTextPng ? logoWhite : logoColor]}
                     loading="lazy"
                   />
                   {!partner.isWhiteTextPng && (
@@ -255,13 +226,9 @@ const featuredFaqs = faqData.categories
                     />
                   )}
                 </div>
-                <div class="p-3.5 sm:p-4 flex-1">
-                  <p class="text-xs sm:text-sm font-semibold text-navy-900 leading-snug">
-                    {partner.name[locale]}
-                  </p>
-                  <p class="text-[11px] sm:text-xs text-ink-500 mt-1 leading-relaxed">
-                    {partner.subtitle[locale]}
-                  </p>
+                <div class="px-4 pb-4 flex-1">
+                  <p class="text-xs sm:text-sm font-semibold text-navy-950 leading-snug">{partner.name[locale]}</p>
+                  <p class="text-[11px] sm:text-xs text-ink-500 mt-1 leading-relaxed">{partner.subtitle[locale]}</p>
                 </div>
               </div>
             ))}
@@ -271,103 +238,88 @@ const featuredFaqs = faqData.categories
     </div>
   </section>
 
-  <!-- 5. FOUR-STEP PROCESS TIMELINE -->
-  <section class="py-20 lg:py-24 bg-white">
+  <!-- 5. PROCESS: numbered editorial sequence -->
+  <section class="py-20 lg:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl">
-        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-          {t.home.processEyebrow}
-        </p>
-        <h2 class="mt-2 font-editorial text-3xl sm:text-4xl font-medium text-navy-950 leading-tight">
-          {t.home.processTitle}
-        </h2>
-        <p class="mt-3 text-base text-ink-700 leading-relaxed">
-          {t.home.processDesc}
-        </p>
-      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+        <div class="lg:col-span-5 reveal">
+          <p class="eyebrow">{t.home.processEyebrow}</p>
+          <h2 class="mt-6 text-3xl sm:text-4xl lg:text-[2.75rem] text-navy-950 leading-[1.12]">
+            {t.home.processTitle}
+          </h2>
+          <p class="mt-6 text-base text-ink-700 leading-[1.8]">{t.home.processDesc}</p>
+        </div>
 
-      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {t.home.processSteps.map((s) => (
-          <div class="relative p-6 rounded-2xl border border-border-200 bg-white">
-            <span class="text-xs font-bold uppercase tracking-[0.14em] text-teal-700 bg-teal-50 px-2.5 py-1 rounded-md">
-              {s.step}
-            </span>
-            <h3 class="mt-4 text-lg font-semibold text-navy-900 leading-snug">
-              {s.title}
-            </h3>
-            <p class="mt-2.5 text-sm text-ink-700 leading-relaxed">
-              {s.desc}
-            </p>
-          </div>
-        ))}
+        <ol class="lg:col-span-7 border-t border-navy-950 divide-y divide-border-200">
+          {t.home.processSteps.map((s, i) => (
+            <li class="py-8 grid grid-cols-[3.5rem_1fr] sm:grid-cols-[5rem_1fr] gap-4 reveal">
+              <span class="font-editorial text-4xl sm:text-5xl text-gold-400 leading-none">0{i + 1}</span>
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-600">{s.step}</p>
+                <h3 class="mt-2 text-lg sm:text-xl font-semibold text-navy-950 leading-snug">{s.title}</h3>
+                <p class="mt-3 text-sm text-ink-700 leading-[1.8] max-w-xl">{s.desc}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </div>
     </div>
   </section>
 
-  <!-- 6. REPRESENTATIVE ANONYMIZED CASE STUDIES -->
-  <section class="py-20 bg-surface-50 border-y border-border-200">
+  <!-- 6. CASE STUDIES: ruled dossier entries -->
+  <section class="py-20 lg:py-28 bg-surface-100 border-y border-border-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <div class="max-w-2xl">
-          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-            {t.home.casesEyebrow}
-          </p>
-          <h2 class="mt-2 font-editorial text-3xl sm:text-4xl font-medium text-navy-950 leading-tight">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+        <div class="lg:col-span-5 reveal">
+          <p class="eyebrow">{t.home.casesEyebrow}</p>
+          <h2 class="mt-6 text-3xl sm:text-4xl lg:text-[2.75rem] text-navy-950 leading-[1.12]">
             {t.home.casesTitle}
           </h2>
-          <p class="mt-3 text-base text-ink-700 leading-relaxed">
-            {t.home.casesDesc}
-          </p>
+        </div>
+        <div class="lg:col-span-6 lg:col-start-7 lg:pt-10 reveal">
+          <p class="text-base text-ink-700 leading-[1.8]">{t.home.casesDesc}</p>
         </div>
       </div>
 
-      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-0">
         {CASE_STUDIES.map((item, idx) => (
           <article
             data-extra-case={idx >= 3 ? 'true' : undefined}
             class:list={[
-              'flex-col justify-between p-6 rounded-2xl bg-white border border-border-200 shadow-2xs hover:shadow-md hover:border-navy-700/30 transition-all',
+              'flex-col justify-between py-8 border-t border-navy-950',
               idx >= 3 ? 'hidden' : 'flex',
             ]}
           >
             <div>
               <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-bold tracking-widest text-navy-900 bg-navy-50 px-2.5 py-1 rounded">
-                  {item.slotCode}
-                </span>
-                <span class="text-[11px] font-semibold text-teal-700 bg-teal-50 px-2.5 py-1 rounded-full">
+                <span class="text-xs font-semibold tracking-[0.16em] text-navy-950">{item.slotCode}</span>
+                <span class="text-[11px] font-medium uppercase tracking-[0.12em] text-gold-600">
                   {t.home.casesBadge}
                 </span>
               </div>
 
-              <h3 class="mt-4 text-base font-semibold text-navy-950 leading-snug">
+              <h3 class="mt-5 font-editorial text-xl text-navy-950 leading-snug">
                 {item.discipline[locale]}
               </h3>
 
-              <dl class="mt-4 space-y-3 text-sm">
-                <div class="p-3 rounded-lg bg-surface-50 border border-border-200/80">
-                  <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-500">
+              <dl class="mt-6 divide-y divide-border-200 border-t border-border-200 text-sm">
+                <div class="py-3.5">
+                  <dt class="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-500">
                     {t.home.casesFieldLabels.scholar}
                   </dt>
-                  <dd class="mt-1 text-xs sm:text-sm text-ink-700 leading-relaxed">
-                    {item.scholarProfile[locale]}
-                  </dd>
+                  <dd class="mt-1.5 text-sm text-ink-700 leading-relaxed">{item.scholarProfile[locale]}</dd>
                 </div>
-                <div class="p-3 rounded-lg bg-surface-50 border border-border-200/80">
-                  <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-500">
+                <div class="py-3.5">
+                  <dt class="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-500">
                     {t.home.casesFieldLabels.host}
                   </dt>
-                  <dd class="mt-1 text-xs sm:text-sm text-ink-700 leading-relaxed">
-                    {item.hostPlatform[locale]}
-                  </dd>
+                  <dd class="mt-1.5 text-sm text-ink-700 leading-relaxed">{item.hostPlatform[locale]}</dd>
                 </div>
-                <div class="p-3 rounded-lg bg-navy-50/60 border border-navy-100">
-                  <dt class="text-[11px] font-semibold uppercase tracking-wider text-navy-800">
+                <div class="py-3.5">
+                  <dt class="text-[11px] font-semibold uppercase tracking-[0.14em] text-gold-600">
                     {t.home.casesFieldLabels.outcome}
                   </dt>
-                  <dd class="mt-1 text-xs sm:text-sm font-medium text-navy-900 leading-relaxed">
-                    {item.outcome[locale]}
-                  </dd>
+                  <dd class="mt-1.5 text-sm font-medium text-navy-950 leading-relaxed">{item.outcome[locale]}</dd>
                 </div>
               </dl>
             </div>
@@ -376,32 +328,32 @@ const featuredFaqs = faqData.categories
       </div>
 
       {CASE_STUDIES.length > 3 && (
-        <div class="mt-8 flex justify-center">
+        <div class="mt-6 pt-8 border-t border-border-200">
           <button
             type="button"
             id="toggle-cases-btn"
             aria-expanded="false"
             data-show-more={t.home.casesShowMore}
             data-show-less={t.home.casesShowLess}
-            class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white hover:bg-navy-50 text-navy-900 border border-border-200 hover:border-navy-700/30 text-sm font-semibold shadow-2xs transition-colors cursor-pointer"
+            class="link-draw inline-flex items-center gap-3 text-sm font-medium text-navy-950 hover:text-gold-600 cursor-pointer"
           >
             <span id="toggle-cases-label">{t.home.casesShowMore}</span>
             <svg
               id="toggle-cases-chevron"
-              class="w-4 h-4 text-ink-500 transition-transform duration-200"
+              class="w-4 h-4 transition-transform duration-200"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
-              stroke-width="2"
+              stroke-width="1.5"
               aria-hidden="true"
             >
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              <path stroke-linecap="square" d="M5 9l7 7 7-7" />
             </svg>
           </button>
         </div>
       )}
 
-      <p class="mt-6 text-xs text-ink-500 text-center">
+      <p class="mt-6 text-xs text-ink-500 max-w-2xl leading-relaxed">
         {t.home.casesHelperNote}
       </p>
     </div>
@@ -432,64 +384,61 @@ const featuredFaqs = faqData.categories
     });
   </script>
 
-  <!-- 7. KEY FAQ PREVIEW + FINAL CTA -->
-  <section class="py-20 lg:py-24 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-        <div>
-          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-gold-600">
-            {t.home.faqEyebrow}
-          </p>
-          <h2 class="mt-2 font-editorial text-3xl sm:text-4xl font-medium text-navy-950">
+  <!-- 7. FAQ PREVIEW -->
+  <section class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+        <div class="lg:col-span-4 reveal">
+          <p class="eyebrow">{t.home.faqEyebrow}</p>
+          <h2 class="mt-6 text-3xl sm:text-4xl text-navy-950 leading-[1.12]">
             {t.home.faqTitle}
           </h2>
+          <a
+            href={getLocalizedPath(locale, 'insights')}
+            class="link-draw mt-8 inline-block text-sm font-medium text-navy-950 hover:text-gold-600 whitespace-nowrap"
+          >
+            {t.home.faqAllLink} &rarr;
+          </a>
         </div>
-        <a
-          href={getLocalizedPath(locale, 'insights')}
-          class="text-sm font-semibold text-navy-900 hover:text-gold-600 transition-colors whitespace-nowrap"
-        >
-          {t.home.faqAllLink} &rarr;
-        </a>
+        <div class="lg:col-span-8">
+          <FaqAccordion items={featuredFaqs} />
+        </div>
       </div>
-
-      <FaqAccordion items={featuredFaqs} />
     </div>
   </section>
 
   <!-- FINAL CONVERSION BANNER -->
-  <section class="bg-navy-900 text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-10">
-        <div class="max-w-2xl">
-          <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-white leading-tight">
+  <section class="bg-navy-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-end">
+        <div class="lg:col-span-8">
+          <span class="block w-12 h-px bg-gold-400 mb-8"></span>
+          <h2 class="font-editorial text-3xl sm:text-5xl text-white leading-[1.1]">
             {t.home.finalCtaTitle}
           </h2>
-          <p class="mt-4 text-base text-slate-300 leading-relaxed">
+          <p class="mt-6 text-base text-slate-300 leading-[1.8] max-w-2xl">
             {t.home.finalCtaDesc}
           </p>
-          <p class="mt-4 text-sm text-slate-300">
+          <p class="mt-6 text-sm">
             <a
               href={`mailto:${SITE_CONFIG.email}`}
-              class="inline-flex items-center gap-2 font-medium text-gold-400 hover:text-white transition-colors"
+              class="link-draw inline-flex items-center gap-2 font-medium text-gold-400 hover:text-white"
             >
-              <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-              </svg>
               <span>{SITE_CONFIG.email}</span>
             </a>
           </p>
         </div>
-        <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 shrink-0">
+        <div class="lg:col-span-4 flex flex-col gap-3">
           <a
             href={getLocalizedPath(locale, 'contact')}
-            class="inline-flex items-center justify-center px-6 py-3.5 min-h-[48px] rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 text-sm sm:text-base font-semibold transition-colors"
+            class="inline-flex items-center justify-center px-7 py-4 min-h-[52px] bg-gold-500 hover:bg-gold-400 text-navy-950 text-sm font-semibold tracking-wide transition-colors"
           >
             {t.home.finalCtaPrimary}
           </a>
           <button
             type="button"
             data-whatsapp-trigger
-            class="inline-flex items-center justify-center px-6 py-3.5 min-h-[48px] rounded-lg bg-white/10 hover:bg-white/15 border border-white/20 text-white text-sm sm:text-base font-semibold transition-colors cursor-pointer"
+            class="inline-flex items-center justify-center px-7 py-4 min-h-[52px] border border-white/30 hover:border-white text-white text-sm font-medium tracking-wide transition-colors cursor-pointer"
           >
             {t.home.finalCtaSecondary}
           </button>

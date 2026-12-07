@@ -142,7 +142,7 @@ export const zh: Dictionary = {
     casesTitle: '海外高层次专家申报成果精选',
     casesDesc:
       '以下精选案例涵盖半导体、先进材料、高端装备与生物医药等核心赛道，均已按严格保密规范对专家姓名、任职企业及依托单位做脱敏处理。',
-    casesBadge: '国家级人才 · 已脱敏',
+    casesBadge: '国家级人才',
     casesFieldLabels: {
       scholar: '专家背景',
       host: '落地依托单位',
@@ -150,7 +150,7 @@ export const zh: Dictionary = {
     },
     casesHelperNote:
       '保密声明：为严格保护学者个人及依托机构隐私，所有对外展示案例均仅保留学科方向、院校/企业层级与获批类别。',
-    casesShowMore: '查看更多案例（共 9 组）',
+    casesShowMore: '查看更多案例',
     casesShowLess: '收起部分案例',
     faqEyebrow: '高频答疑',
     faqTitle: '海外学者最先关心的核心问题',
