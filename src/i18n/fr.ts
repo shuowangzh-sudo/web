@@ -420,6 +420,10 @@ export const fr: Dictionary = {
       errorTitle: 'Information d’envoi',
       errorFallback:
         'Le service de formulaire automatique est momentanément indisponible. Vous pouvez écrire directement à contact@guicaitalent.com ou nous contacter sur WhatsApp.',
+      turnstileRequiredError: 'Veuillez compléter la vérification de sécurité avant l’envoi.',
+      turnstileUnavailableError:
+        'La vérification de sécurité est momentanément indisponible. Veuillez écrire à contact@guicaitalent.com ou nous contacter sur WhatsApp.',
+      turnstileFailedError: 'La vérification de sécurité a expiré ou échoué. Veuillez réessayer.',
     },
     direct: {
       title: 'Canaux directs',

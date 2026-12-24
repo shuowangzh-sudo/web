@@ -420,6 +420,10 @@ export const zh: Dictionary = {
       errorTitle: '提交提示',
       errorFallback:
         '当前自动表单接口暂未配置或连接受限，请直接发送邮件至 contact@guicaitalent.com 或扫描右侧 WhatsApp 二维码联系顾问。',
+      turnstileRequiredError: '请先完成上方人机安全验证后再提交。',
+      turnstileUnavailableError:
+        '安全验证组件暂不可用，请直接发送邮件至 contact@guicaitalent.com 或通过右侧 WhatsApp 联系我们。',
+      turnstileFailedError: '人机安全验证已过期或未通过，请重新验证后再提交。',
     },
     direct: {
       title: '顾问直连通道',

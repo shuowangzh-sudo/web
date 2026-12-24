@@ -204,6 +204,9 @@ export interface Dictionary {
       successDesc: string;
       errorTitle: string;
       errorFallback: string;
+      turnstileRequiredError: string;
+      turnstileUnavailableError: string;
+      turnstileFailedError: string;
     };
     direct: {
       title: string;

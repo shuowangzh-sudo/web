@@ -7,17 +7,55 @@
  *   RESEND_API_KEY       - Your Resend API key (https://resend.com)
  *   ASSESSMENT_TO_EMAIL  - Destination mailbox (defaults to contact@guicaitalent.com)
  *   ASSESSMENT_FROM_EMAIL - Verified sender address (e.g. advisory@guicaitalent.com)
+ *   TURNSTILE_SECRET_KEY - Cloudflare Turnstile Secret Key for server-side verification
  */
 
 interface Env {
   RESEND_API_KEY?: string;
   ASSESSMENT_TO_EMAIL?: string;
   ASSESSMENT_FROM_EMAIL?: string;
+  TURNSTILE_SECRET_KEY?: string;
 }
 
 const MAX_CV_BYTES = 5 * 1024 * 1024; // 5 MB
 const ALLOWED_EXTENSIONS = ['.pdf', '.doc', '.docx'];
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const MIN_SUBMIT_INTERVAL_MS = 2000;
+const TURNSTILE_VERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+const SPAM_TEST_WORDS = new Set([
+  'test',
+  'test user',
+  'testing',
+  'tester',
+  'demo',
+  'sample',
+  'asdf',
+  'asdfgh',
+  'qwerty',
+  'none',
+  'n/a',
+  'na',
+  'null',
+  'undefined',
+  'foo',
+  'bar',
+  'baz',
+  'xxx',
+  'zzz',
+  '123',
+  '1234',
+  '12345',
+  '123456',
+]);
+
+function isMeaninglessTestValue(value: string): boolean {
+  const normalized = value.trim().toLowerCase().replace(/\s+/g, ' ');
+  if (!normalized) return false;
+  if (SPAM_TEST_WORDS.has(normalized)) return true;
+  if (/^test[\s_-]*(user)?[\s_-]*\d*$/.test(normalized)) return true;
+  if (/^(.)\1{2,}$/.test(normalized)) return true;
+  return false;
+}
 
 function arrayBufferToBase64(buffer: ArrayBuffer): string {
   const bytes = new Uint8Array(buffer);
@@ -44,10 +82,59 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   try {
     const formData = await request.formData();
 
-    // Honeypot spam check
-    const honeypot = String(formData.get('website') || '').trim();
+    // 1. Honeypot & submission timing check (silent 200 OK to avoid tipping off bots)
+    const honeypot = String(
+      formData.get('company_website') || formData.get('website') || ''
+    ).trim();
     if (honeypot) {
       return Response.json({ ok: true }, { status: 200 });
+    }
+
+    const loadedAtRaw = String(formData.get('formLoadedAt') || '').trim();
+    const loadedAt = Number(loadedAtRaw);
+    const elapsedMs = Date.now() - loadedAt;
+    if (!loadedAtRaw || !Number.isFinite(loadedAt) || elapsedMs < MIN_SUBMIT_INTERVAL_MS) {
+      return Response.json({ ok: true }, { status: 200 });
+    }
+
+    // 2. Cloudflare Turnstile server-side verification (before Resend)
+    if (!env.TURNSTILE_SECRET_KEY) {
+      return Response.json(
+        {
+          error:
+            'Security verification is not configured on this environment. Please contact contact@guicaitalent.com directly.',
+        },
+        { status: 503 }
+      );
+    }
+
+    const turnstileToken = String(formData.get('cf-turnstile-response') || '').trim();
+    if (!turnstileToken) {
+      return Response.json(
+        { error: 'Please complete the security verification before submitting.' },
+        { status: 400 }
+      );
+    }
+
+    const verifyBody = new URLSearchParams();
+    verifyBody.set('secret', env.TURNSTILE_SECRET_KEY);
+    verifyBody.set('response', turnstileToken);
+    const clientIp = request.headers.get('CF-Connecting-IP');
+    if (clientIp) {
+      verifyBody.set('remoteip', clientIp);
+    }
+
+    const verifyResp = await fetch(TURNSTILE_VERIFY_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: verifyBody.toString(),
+    });
+    const verifyData = (await verifyResp.json().catch(() => null)) as { success?: boolean } | null;
+    if (!verifyResp.ok || !verifyData?.success) {
+      return Response.json(
+        { error: 'Security verification failed. Please refresh and try again.' },
+        { status: 403 }
+      );
     }
 
     const fullName = String(formData.get('fullName') || '').trim();
@@ -80,6 +167,15 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
         { error: 'Privacy & Data Protection Policy consent is required before submission.' },
         { status: 400 }
       );
+    }
+
+    // 3. Basic spam content filter (all three core fields are meaningless test words)
+    if (
+      isMeaninglessTestValue(fullName) &&
+      isMeaninglessTestValue(country) &&
+      isMeaninglessTestValue(discipline)
+    ) {
+      return Response.json({ ok: true }, { status: 200 });
     }
 
     // Optional CV file validation & encoding

@@ -420,6 +420,10 @@ export const en: Dictionary = {
       errorTitle: 'Direct Submission Alternative',
       errorFallback:
         'Our automated intake endpoint is temporarily unavailable. Please email your inquiry directly to contact@guicaitalent.com or reach us via WhatsApp.',
+      turnstileRequiredError: 'Please complete the security verification before submitting.',
+      turnstileUnavailableError:
+        'Security verification is temporarily unavailable. Please email contact@guicaitalent.com directly or reach us via WhatsApp.',
+      turnstileFailedError: 'Security verification expired or failed. Please try again.',
     },
     direct: {
       title: 'Direct Advisory Desk',
